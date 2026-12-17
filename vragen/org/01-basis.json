@@ -1,0 +1,684 @@
+[
+  {
+    "id": "org-001",
+    "les": "1.1",
+    "kennis": [
+      "Organisatie en bedrijfskunde"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is effectiviteit?",
+    "opties": [
+      "Het juiste doen om doelen te bereiken",
+      "Taken zo goedkoop mogelijk uitvoeren",
+      "Zo veel mogelijk produceren in zo weinig mogelijk tijd",
+      "Medewerkers autonomie geven"
+    ],
+    "uitleg": "Efficiency is taken doeltreffend en kosteneffectief uitvoeren: de dingen goed doen, tegenover de goede dingen doen.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-002",
+    "les": "1.1",
+    "kennis": [
+      "Treacy en Wiersema"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een prijsvechter stuurt op de laagste kosten in de branche en gestroomlijnde processen. Welke discipline van Treacy en Wiersema is dit?",
+    "opties": [
+      "Operational excellence",
+      "Product leadership",
+      "Customer intimacy",
+      "Differentiatie"
+    ],
+    "uitleg": "Product leadership draait om innovatie en R&D; customer intimacy om het aanbod aanpassen aan de klantbehoefte.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-003",
+    "les": "1.1",
+    "kennis": [
+      "F-, P-, M- en G-indeling"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een bedrijf heeft de afdelingen Inkoop, Productie en Verkoop. Welke indeling is dit?",
+    "opties": [
+      "F-indeling (interne differentiatie)",
+      "P-indeling (interne specialisatie)",
+      "M-indeling (interne specialisatie)",
+      "G-indeling (interne differentiatie)"
+    ],
+    "uitleg": "Bij de F-indeling groepeer je naar bijdrage aan het totale product; afdelingen zijn van elkaar afhankelijk. P, M en G zijn interne specialisatie (product, markt, geografisch).",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-004",
+    "les": "1.1",
+    "kennis": [
+      "Organisatiestructuren"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat kenmerkt een lijn-staforganisatie?",
+    "opties": [
+      "Stafafdelingen adviseren, de lijn houdt de beslissingsbevoegdheid",
+      "Medewerkers rapporteren aan twee leidinggevenden",
+      "Er is geen hiërarchie; teams sturen zichzelf",
+      "Teams worden na afloop van een project ontbonden"
+    ],
+    "uitleg": "A is de matrixorganisatie, B de holacratische organisatie, D de projectorganisatie.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-005",
+    "les": "1.2",
+    "kennis": [
+      "Informatievoorziening"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "\"37\" is een gegeven. Wat is \"De Python-achtbaan stond op 3 mei 37 minuten stil\" op de informatieladder?",
+    "opties": [
+      "Informatie",
+      "Gegevens",
+      "Kennis",
+      "Wijsheid"
+    ],
+    "uitleg": "Gegevens die in verband zijn gebracht en gekoppeld aan een situatie. Kennis ontstaat pas als je er een beslissing mee kunt nemen, bijvoorbeeld door stilstand te vergelijken.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "org-006",
+    "les": "1.2",
+    "kennis": [
+      "Informatievoorziening"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Uit welke drie onderdelen bestaat ICT volgens de reader?",
+    "opties": [
+      "Hardware, software en humanware",
+      "Gegevens, informatie en kennis",
+      "Infrastructuur, functionaliteit en governance",
+      "People, planet en profit"
+    ],
+    "uitleg": "ICT is het HOE; informatievoorziening het WAT en communicatie het WAAROM. B zijn de taken van de IT-afdeling.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "org-007",
+    "les": "1.3",
+    "kennis": [
+      "IT-afdeling en IT-besturing"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "De IT-afdeling onderscheidt Change en Run. Wat is Run?",
+    "opties": [
+      "Het onderhouden van bestaande IT-diensten",
+      "Het ontwikkelen van nieuwe IT-diensten",
+      "Het opstellen van regels voor IT-gebruik",
+      "Het uitvoeren van een business case"
+    ],
+    "uitleg": "Change is de ontwikkeling van diensten. De IT-afdeling is in het organogram doorgaans een stafafdeling.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "org-008",
+    "les": "1.3",
+    "kennis": [
+      "Business case"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welk begrip uit de business case evalueert de totale kosten over de hele levenscyclus, inclusief vervanging en upgrades?",
+    "opties": [
+      "TCO",
+      "ROI",
+      "KPI",
+      "Kosten-batenanalyse"
+    ],
+    "uitleg": "Total Cost of Ownership. ROI (Return on Investment) zet de opbrengst af tegen de investering.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "org-009",
+    "les": "1.4",
+    "kennis": [
+      "Bedrijfsprocessen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat voor proces is de salarisadministratie van een pretpark?",
+    "opties": [
+      "Ondersteunend proces",
+      "Primair proces",
+      "Bestuurlijk proces",
+      "Natuurlijk proces"
+    ],
+    "uitleg": "Het zorgt dat het primaire proces kan blijven draaien en zit vaak in stafdiensten. Primair voegt direct waarde toe aan het product of de dienst.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-010",
+    "les": "1.4",
+    "kennis": [
+      "Stakeholderanalyse"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een stakeholder heeft een groot belang maar weinig invloed. Welke strategie past volgens de reader?",
+    "opties": [
+      "Informeren en betrekken",
+      "Negeren",
+      "Laten meebeslissen over alles",
+      "Alleen achteraf inlichten"
+    ],
+    "uitleg": "In de belang-invloedmatrix bepaalt het kwadrant de strategie. De stappen: identificeren, categoriseren, strategie bepalen.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-011",
+    "les": "1.4",
+    "kennis": [
+      "Procesmanagement"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "In welke fase van procesmanagement train je medewerkers, update je systemen en communiceer je de veranderingen?",
+    "opties": [
+      "Implementeren",
+      "Ontwerpen",
+      "Afstemmen",
+      "Bijsturen"
+    ],
+    "uitleg": "De zes fasen: herkennen, analyseren, ontwerpen, implementeren, afstemmen (monitoren), bijsturen (continu verbeteren).",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-012",
+    "les": "1.4",
+    "kennis": [
+      "Waardeketen van Porter"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke activiteit is in de waardeketen van Porter een ondersteunende activiteit?",
+    "opties": [
+      "HR-management",
+      "Productie",
+      "Distributie",
+      "After-sales service"
+    ],
+    "uitleg": "Primair zijn inkoop, productie, marketing, distributie en after-sales service. Ondersteunend zijn onder meer HR-management en technologische ontwikkeling.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-013",
+    "les": "1.4",
+    "kennis": [
+      "KSF en KPI"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "\"Storingen zijn gemiddeld binnen 30 minuten opgelost.\" Wat is dit?",
+    "opties": [
+      "Een KPI",
+      "Een KSF",
+      "Een GAP",
+      "Een trigger"
+    ],
+    "uitleg": "Een KPI is een meetbare waarde die prestaties afzet tegen een vooraf bepaald doel. Een KSF is een cruciaal element voor succes op lange termijn, zoals een kerncompetentie.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-014",
+    "les": "1.4",
+    "kennis": [
+      "IST, SOLL en GAP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is de GAP in de bedrijfskundige probleemaanpak?",
+    "opties": [
+      "Het verschil tussen de huidige en de gewenste situatie",
+      "De huidige situatie",
+      "De gewenste situatie",
+      "De groep probleemeigenaren"
+    ],
+    "uitleg": "IST is de huidige situatie, SOLL de gewenste. Daarna bepaal je de probleemeigenaren.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-015",
+    "les": "1.4",
+    "kennis": [
+      "Ishikawa-diagram"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In een Ishikawa-diagram noteer je de oorzaak \"het meldsysteem geeft storingen niet door\". Onder welke categorie hoort die?",
+    "opties": [
+      "Machines",
+      "Methoden",
+      "Metingen",
+      "Milieu"
+    ],
+    "uitleg": "Machines omvat apparatuur, gereedschap én informatiesystemen. Methoden gaat over hoe het proces wordt uitgevoerd: regels, procedures en voorschriften.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-016",
+    "les": "1.4",
+    "kennis": [
+      "Bedrijfsprocessen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is de trigger van een proces?",
+    "opties": [
+      "Wat het proces laat starten",
+      "Wat de klant of afnemer wil ontvangen",
+      "De eisen die de organisatie aan het proces stelt",
+      "De activiteiten binnen het proces"
+    ],
+    "uitleg": "De trigger is niet altijd gelijk aan de invoer. A is de gewenste uitvoer, D de doorvoer. In BPMN wordt de trigger het startevent.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-017",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Gateways"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "In een BPMN-diagram staat een gateway zonder symbool erin. Wat voor gateway is dat?",
+    "opties": [
+      "Exclusive gateway",
+      "Parallel gateway",
+      "Inclusive gateway",
+      "Event-based gateway"
+    ],
+    "uitleg": "De exclusive gateway (XOR) is de standaard: de flow gaat naar exact één uitgaande stroom.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-018",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Gateways"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat doet een parallel gateway waar stromen samenkomen?",
+    "opties": [
+      "Wachten tot alle inkomende stromen binnen zijn",
+      "Verdergaan zodra één inkomende stroom klaar is",
+      "De langzaamste stroom afbreken",
+      "Kiezen welke stroom mag doorgaan"
+    ],
+    "uitleg": "B is het gedrag van een exclusive gateway. Bij splitsen activeert een parallel gateway alle uitgaande stromen tegelijk.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-019",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Gateways"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Na een inspectie kan er een reparatie nodig zijn, een onderdeel besteld moeten worden, of allebei. Welke gateway gebruik je?",
+    "opties": [
+      "Inclusive gateway",
+      "Exclusive gateway",
+      "Parallel gateway",
+      "Event-based gateway"
+    ],
+    "uitleg": "Bij een inclusive gateway (OR) worden één of meer stromen geactiveerd; de voorwaarden mogen overlappen. Exclusive kiest er precies één, parallel altijd alle.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-020",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Gateways",
+      "BPMN - Events"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Het proces gaat verder zodra de leverancier antwoordt, óf zodra er vijf werkdagen verstreken zijn — wat het eerst gebeurt. Welke gateway hoort hierbij?",
+    "opties": [
+      "Event-based gateway",
+      "Exclusive gateway",
+      "Parallel gateway",
+      "Inclusive gateway"
+    ],
+    "uitleg": "De route hangt af van de gebeurtenis die optreedt, niet van gegevens die al bekend zijn. Na de gateway volgen intermediate events of receive tasks; de andere stromen vervallen.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-021",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Pools en swimlanes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Lake Side Mania en een externe onderdelenleverancier komen in één BPMN-model. Hoe modelleer je dat?",
+    "opties": [
+      "Als twee pools, omdat het verschillende organisaties zijn",
+      "Als twee swimlanes binnen één pool",
+      "Als één pool zonder lanes",
+      "Als een subproces binnen de lane van de monteur"
+    ],
+    "uitleg": "Een verantwoordelijke krijgt een eigen pool als hij in een andere organisatie werkt of fysiek gescheiden is. Afdelingen en rollen binnen één organisatie zijn swimlanes.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-022",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Pools en swimlanes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waarmee verbind je in BPMN twee pools met elkaar?",
+    "opties": [
+      "Met een message flow",
+      "Met een sequence flow",
+      "Met een associatie",
+      "Met een gateway"
+    ],
+    "uitleg": "Een sequence flow loopt alleen binnen een pool. Associaties verbinden data objects met taken.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-023",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Pools en swimlanes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wanneer teken je een pool als black box?",
+    "opties": [
+      "Als je van de actor alleen de input en output hoeft te kennen",
+      "Als de actor geen berichten uitwisselt",
+      "Als de pool meer dan één startevent heeft",
+      "Als het proces nog niet af is"
+    ],
+    "uitleg": "De pool wordt niet uitgewerkt, zodat de focus op de processen in de andere pools ligt. Berichten lopen er juist wel naartoe.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-024",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Events"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Op een taak zit een boundary event met een gestreepte rand. Wat betekent dat?",
+    "beeld": "boundary-bericht.png",
+    "opties": [
+      "De taak loopt door terwijl het event wordt afgehandeld",
+      "De taak wordt afgebroken zodra het event optreedt",
+      "Het event is een throw-event",
+      "De taak is optioneel"
+    ],
+    "uitleg": "Gestreept is non-interrupting. Bij een doorgetrokken rand is het event interrupting en wordt de taak afgebroken.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-025",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Events"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Welke uitspraak over throw- en catch-events is juist?",
+    "opties": [
+      "Een startevent kan nooit een throw-event zijn",
+      "Een eindevent is altijd een catch-event",
+      "Intermediate events zijn altijd catch-events",
+      "Een startevent kan zowel throw als catch zijn"
+    ],
+    "uitleg": "Een startevent ontvangt (catch), een eindevent werpt (throw). Intermediate events kunnen beide zijn.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-026",
+    "les": "2.3",
+    "kennis": [
+      "BPMN - Taaktypes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Een taak haalt automatisch sensordata op via de API van een externe applicatie. Welk taaktype is dit?",
+    "opties": [
+      "Service task",
+      "Script task",
+      "User task",
+      "Business rule task"
+    ],
+    "uitleg": "Een service task roept een externe applicatie of webservice aan. Een script task draait binnen de engine zelf.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-027",
+    "les": "2.3",
+    "kennis": [
+      "BPMN - Taaktypes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Een monteur vervangt een lager aan de attractie; de process engine ondersteunt daarbij niet. Welk taaktype is dit?",
+    "opties": [
+      "Manual task",
+      "User task",
+      "Send task",
+      "Script task"
+    ],
+    "uitleg": "Bij een user task voert een mens de taak uit mét ondersteuning van de engine, zoals gegevens invoeren of iets akkoorderen.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-028",
+    "les": "2.3",
+    "kennis": [
+      "BPMN - Data objecten en data stores"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Het onderhoudssysteem bewaart storingsmeldingen, ook nadat het proces is afgelopen. Hoe modelleer je dat?",
+    "opties": [
+      "Als data store",
+      "Als data object",
+      "Als message flow",
+      "Als business rule task"
+    ],
+    "uitleg": "Een data store blijft bestaan na het proces en is onderdeel van de informatievoorziening. Een data object is tijdelijke informatie tijdens het proces, zoals een formulier of e-mail.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-029",
+    "les": "2.2",
+    "kennis": [
+      "Functiescheiding"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Onder welke categorie van functiescheiding vallen de magazijnmeester en de kassier?",
+    "opties": [
+      "Bewarend",
+      "Beschikkend",
+      "Registrerend",
+      "Controlerend"
+    ],
+    "uitleg": "Bewaren is zorgen voor de opslag van goederen en geldmiddelen. In de relatiematrix noteer je dat met de letter **w**.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-030",
+    "les": "2.2",
+    "kennis": [
+      "Functiescheiding"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wanneer is controletechnische functiescheiding doorgevoerd?",
+    "opties": [
+      "Als registreren en controleren niet bij dezelfde actor liggen, en ook niet bij de actor die beschikt, bewaart of uitvoert",
+      "Als elke medewerker zijn eigen werk controleert",
+      "Als elke activiteit in een eigen pool staat",
+      "Als alle beschikkende taken bij één functionaris liggen"
+    ],
+    "uitleg": "Zelfcontrole (A) valt niet onder controleren. Het klassieke risico: één inkoper die bestelt, bewaart én registreert.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-031",
+    "les": "2.3",
+    "kennis": [
+      "Processen optimaliseren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke optimalisatiemethode staat voor continue verbetering in kleine, incrementele stappen, met werknemers van alle niveaus?",
+    "opties": [
+      "Kaizen",
+      "Process mining",
+      "Six Sigma (DMAIC)",
+      "Lean management"
+    ],
+    "uitleg": "Process mining zoekt bottlenecks in event logs, Six Sigma is datagedreven en richt zich op minder fouten, Lean op het elimineren van verspilling.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-032",
+    "les": "3.1",
+    "kennis": [
+      "Implementatietraject"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "In welke fase van een implementatieproject overtuig je mensen van de verandering, benoem je de positieve effecten en wordt weerstand \"gezien, maar niet meegegaan\"?",
+    "opties": [
+      "Acceptatie",
+      "Oriëntatie",
+      "Inzicht",
+      "Behoud van verandering"
+    ],
+    "uitleg": "De vijf fasen: oriëntatie, inzicht (waarom is het nodig), acceptatie, verandering, behoud van verandering.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "org-033",
+    "les": "Knoster",
+    "kennis": [
+      "Model van Knoster"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een bonusstructuur en een \"medewerker van de maand\"-award horen bij welk element van Knoster?",
+    "opties": [
+      "Prikkels",
+      "Middelen",
+      "Consensus",
+      "Vaardigheden"
+    ],
+    "uitleg": "Prikkels zijn de beloningen en consequenties die de verandering aantrekkelijk maken. Ontbreken ze, dan ontstaat weerstand.",
+    "bron": "Reader Model van Knoster"
+  },
+  {
+    "id": "org-034",
+    "les": "3.2",
+    "kennis": [
+      "Projectmanagement"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wat is een kenmerk van een project?",
+    "opties": [
+      "Het is tijdelijk, met een duidelijk begin- en eindpunt en een uniek doel",
+      "Het hoort bij de reguliere operationele activiteiten",
+      "Het wordt door één afdeling uitgevoerd",
+      "Het heeft geen vast budget"
+    ],
+    "uitleg": "Verder: vastgestelde tijdlijnen en budgetten met mijlpalen, en een multidisciplinair team. Het implementatieplan is een specifieke versie van een projectplan.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "org-035",
+    "les": "3.2",
+    "kennis": [
+      "Risicoanalyse"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Een risico heeft kans 4 en impact 3 op een schaal van 1 tot 5. Wat is de risicoscore?",
+    "opties": [
+      "12",
+      "7",
+      "1",
+      "4"
+    ],
+    "uitleg": "Risico = kans × impact. De risicomatrix laat daarmee zien welke risico's prioriteit hebben.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "org-036",
+    "les": "3.2",
+    "kennis": [
+      "Risicoanalyse"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Het park sluit een verzekering af tegen uitval van een attractie. Welke mitigatiestrategie is dit?",
+    "opties": [
+      "Overdragen",
+      "Vermijden",
+      "Verminderen",
+      "Accepteren"
+    ],
+    "uitleg": "Je legt het risico bij een andere partij, via een verzekering of uitbesteding. Bij accepteren onderneem je geen actie, maar blijf je monitoren.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "org-037",
+    "les": "Knoster",
+    "kennis": [
+      "Model van Knoster"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Bij een verandering ontbreekt het element Consensus. Wat is volgens Knoster het gevolg?",
+    "opties": [
+      "Tegenwerking",
+      "Verwarring",
+      "Frustratie",
+      "Ongerustheid"
+    ],
+    "uitleg": "Tegenwerking in plaats van commitment. Verwarring hoort bij ontbrekende strategie, frustratie bij middelen, ongerustheid bij vaardigheden.",
+    "bron": "Reader Model van Knoster"
+  },
+  {
+    "id": "org-038",
+    "les": "Knoster",
+    "kennis": [
+      "Model van Knoster"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Monteurs moeten met een nieuw onderhoudssysteem werken, maar krijgen geen training. Welk gevolg voorspelt Knoster?",
+    "opties": [
+      "Ongerustheid",
+      "Verwarring",
+      "Tredmolen",
+      "Tegenwerking"
+    ],
+    "uitleg": "Het element Vaardigheden ontbreekt: dat geeft ongerustheid en een gebrek aan vertrouwen in het veranderproces.",
+    "bron": "Reader Model van Knoster"
+  },
+  {
+    "id": "org-039",
+    "les": "Knoster",
+    "kennis": [
+      "Model van Knoster"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een organisatie loopt steeds tegen dezelfde problemen aan zonder vooruitgang te boeken (een \"tredmolen\"). Welk element van Knoster ontbreekt?",
+    "opties": [
+      "Plan van aanpak",
+      "Strategie",
+      "Prikkels",
+      "Middelen"
+    ],
+    "uitleg": "Zonder plan van aanpak is er geen koersvastheid. Het plan integreert de vijf andere elementen in concrete acties, een tijdlijn en verantwoordelijkheden.",
+    "bron": "Reader Model van Knoster"
+  },
+  {
+    "id": "org-040",
+    "les": "Knoster",
+    "kennis": [
+      "Model van Knoster"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Het doel is duidelijk en iedereen wil mee, maar er is geen budget, geen tijd en te weinig personeel. Welk gevolg hoort daarbij volgens Knoster?",
+    "opties": [
+      "Frustratie",
+      "Verwarring",
+      "Weerstand",
+      "Tegenwerking"
+    ],
+    "uitleg": "Het element Middelen ontbreekt (financieel, menselijk, technologisch, fysiek, tijd): dat geeft frustratie en verzet.",
+    "bron": "Reader Model van Knoster"
+  }
+]

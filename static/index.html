@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oefentoets</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Oefentoets</h1>
+      <p class="sub" id="sub">Vragenbank laden…</p>
+    </div>
+    <div class="score" id="score" hidden><b id="goed">0</b> / <em id="gedaan">0</em><span id="pct"></span></div>
+  </header>
+
+  <section id="start" class="card" hidden>
+    <h2 class="q">Hoeveel vragen per architectuurlaag?</h2>
+    <div class="opts" id="vakken"></div>
+    <p class="note" id="vaultmelding"></p>
+    <div class="nav"><span></span><button class="btn pri" id="begin">Toets starten</button></div>
+  </section>
+
+  <div id="toets" hidden>
+    <div class="bar" aria-hidden="true"><i class="g" id="barG"></i><i class="b" id="barB"></i></div>
+    <div class="grid" id="grid"></div>
+    <section class="card" id="card"></section>
+    <div class="tools">
+      <button class="btn pri" id="klaar">Toets afronden en opslaan</button>
+      <button class="btn" id="stop">Toets weggooien</button>
+      <span class="hint">Toetsen: A–D kiest, ← → bladert</span>
+    </div>
+    <p class="note" id="melding"></p>
+  </div>
+
+  <section id="uitslag" class="card" hidden></section>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

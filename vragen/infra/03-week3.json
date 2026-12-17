@@ -1,0 +1,670 @@
+[
+  {
+    "id": "infra-109",
+    "les": "3.1",
+    "kennis": [
+      "Ethernet"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat doet de datalinklaag, en hoe heet het bekendste protocol van die laag?",
+    "opties": [
+      "Frames versturen van apparaat naar apparaat binnen één netwerk; Ethernet (IEEE 802.3)",
+      "Pakketten routeren van netwerk naar netwerk; IP",
+      "Data bij de juiste applicatie afleveren; TCP",
+      "Bits omzetten in een signaal; UTP"
+    ],
+    "uitleg": "De datalinklaag werkt binnen één netwerk, met frames en MAC-adressen. Van netwerk naar netwerk is de netwerklaag.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "infra-110",
+    "les": "3.1",
+    "kennis": [
+      "Ethernet"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarvoor dient de CRC in een ethernetframe?",
+    "opties": [
+      "De ontvanger berekent hem opnieuw om te controleren of het frame goed is overgekomen",
+      "De ontvanger leest er de snelheid van de verbinding uit af",
+      "Hij markeert waar de inhoud van het frame begint",
+      "Hij geeft aan hoe lang het frame is"
+    ],
+    "uitleg": "De CRC is een controlewaarde over adressen, lengte en data. De snelheid aflezen gebeurt met de preamble; het begin van de inhoud markeert de SFD.",
+    "bron": "Reader, §3.1, figuur 38"
+  },
+  {
+    "id": "infra-111",
+    "les": "3.1",
+    "kennis": [
+      "Ethernet"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een ethernetframe begint met 56 bits die afwisselend 1 en 0 zijn. Hoe heet dit deel en wat doet het?",
+    "opties": [
+      "Preamble: de ontvanger leest er de snelheid uit af",
+      "SFD: het markeert het begin van de inhoud",
+      "CRC: het controleert of het frame klopt",
+      "Trailer: het markeert het einde van het frame"
+    ],
+    "uitleg": "De preamble laat de ontvanger zich instellen op het tempo van de zender. Daarna komt de SFD: twee enen achter elkaar, nu begint de inhoud.",
+    "bron": "Reader, §3.1, figuur 38"
+  },
+  {
+    "id": "infra-112",
+    "les": "3.1",
+    "kennis": [
+      "Ethernet"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een bericht gaat via drie routers van een pc naar een server in een ander netwerk. Wat gebeurt er onderweg met het frame?",
+    "opties": [
+      "Elke router pakt de inhoud in een nieuw frame; het IP-pakket blijft hetzelfde",
+      "Het frame blijft van begin tot eind hetzelfde; alleen het IP-adres verandert",
+      "Het frame wordt alleen bij de eerste router vervangen",
+      "Routers sturen het frame ongezien door op basis van het MAC-adres"
+    ],
+    "uitleg": "Een frame geldt binnen één netwerk. Bij elke router begint een nieuw netwerk en dus een nieuw frame, met nieuwe MAC-adressen; het IP-pakket erin reist door.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "infra-113",
+    "les": "3.1",
+    "kennis": [
+      "Ethernet"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom vat het TCP/IP-model de datalinklaag en de fysieke laag samen in één laag?",
+    "opties": [
+      "Ethernet werkt op beide lagen tegelijk",
+      "De fysieke laag bestaat op het internet niet",
+      "Beide lagen gebruiken IP-adressen",
+      "Routers kijken niet verder dan die twee lagen"
+    ],
+    "uitleg": "Ethernet regelt zowel de frames (datalink) als het signaal op de kabel (fysiek). Daarom heet het in TCP/IP samen de network access layer.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "infra-114",
+    "les": "3.1",
+    "kennis": [
+      "MAC-adres"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe is het MAC-adres AA-6A-BA-2B-68-C1 opgebouwd?",
+    "opties": [
+      "De eerste drie paren zijn de code van de fabrikant (OUI), de laatste drie identificeren het apparaat",
+      "De eerste drie paren zijn het netwerkdeel, de laatste drie het hostdeel",
+      "De eerste vier paren zijn het IP-adres, de laatste twee de poort",
+      "Alle zes paren worden willekeurig toegekend bij het opstarten"
+    ],
+    "uitleg": "Een MAC-adres wordt bij de productie toegekend: fabrikant plus volgnummer. Netwerkdeel en hostdeel horen bij een IP-adres.",
+    "bron": "Reader, §3.1, figuur 39"
+  },
+  {
+    "id": "infra-115",
+    "les": "3.1",
+    "kennis": [
+      "MAC-adres"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is het verschil tussen een MAC-adres en een IP-adres?",
+    "opties": [
+      "MAC: fysiek, vast aan de netwerkkaart, geldt binnen één netwerk; IP: logisch, toegewezen, geldt van netwerk naar netwerk",
+      "MAC: logisch en toegewezen; IP: fysiek en ingebrand",
+      "MAC: gebruikt door de router; IP: gebruikt door de switch",
+      "MAC: 32 bits decimaal; IP: 48 bits hexadecimaal"
+    ],
+    "uitleg": "Het MAC-adres hoort bij laag 2 en de switch, het IP-adres bij laag 3 en de router. Een IP-adres kan wijzigen; het MAC-adres zit vast aan de aansluiting.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "infra-116",
+    "les": "3.1",
+    "kennis": [
+      "MAC-adres"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat laten de twee rood omkaderde regels in deze uitvoer zien, en waarom zijn het er twee?",
+    "beeld": "ipconfig.png",
+    "opties": [
+      "MAC-adressen: elke netwerkaansluiting (bekabeld en draadloos) heeft een eigen",
+      "IPv6-adressen: één voor intern en één voor extern verkeer",
+      "MAC-adressen: één van de computer en één van de router",
+      "IPv4-adressen in hexadecimale notatie: één per netwerk"
+    ],
+    "uitleg": "Zes hexadecimale paren is een MAC-adres, ook fysiek adres genoemd. Het is er één per netwerkaansluiting, niet één per apparaat: hier de Ethernet-adapter en een draadloze adapter.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "infra-117",
+    "les": "3.1",
+    "kennis": [
+      "Switch"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe leert een switch op welke aansluiting een apparaat zit?",
+    "opties": [
+      "Hij leest het MAC-adres van de afzender van elk binnenkomend frame en onthoudt de aansluiting",
+      "Hij leest het MAC-adres van de ontvanger van elk frame en onthoudt de aansluiting",
+      "De beheerder vult de tabel met MAC-adressen vooraf in",
+      "Hij vraagt het met een ARP-verzoek aan alle apparaten"
+    ],
+    "uitleg": "Het afzenderadres vertelt de switch wie er op die aansluiting zit. Het ontvangeradres gebruikt hij om te bepalen waar het frame heen moet.",
+    "bron": "Reader, §3.1, figuur 40"
+  },
+  {
+    "id": "infra-118",
+    "les": "3.1",
+    "kennis": [
+      "Switch"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke twee mogelijkheden noemt de reader die een managed switch wel heeft en een unmanaged switch niet?",
+    "opties": [
+      "VLAN en QoS",
+      "Routering en NAT",
+      "DHCP en DNS",
+      "Encryptie en hashing"
+    ],
+    "uitleg": "Met een managed switch maak je logisch gescheiden netwerken (VLAN) en geef je bepaald verkeer voorrang (QoS). Een unmanaged switch stel je niet in.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "infra-119",
+    "les": "3.1",
+    "kennis": [
+      "Switch"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat doe je met QoS op een managed switch?",
+    "opties": [
+      "Bepaald verkeer voorrang geven",
+      "Netwerken logisch van elkaar scheiden",
+      "Verkeer tussen segmenten blokkeren",
+      "Frames op fouten controleren"
+    ],
+    "uitleg": "QoS (Quality of Service) geeft voorrang aan bepaald verkeer. Logisch scheiden is VLAN.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "infra-120",
+    "les": "3.1",
+    "kennis": [
+      "Switch"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk probleem lost een switch op vergeleken met alle apparaten op één gedeelde kabel?",
+    "opties": [
+      "Signalen botsen niet meer en een frame gaat alleen naar de aansluiting van de ontvanger",
+      "Apparaten in verschillende netwerken kunnen elkaar bereiken",
+      "Verkeer van buiten wordt tegengehouden",
+      "Apparaten krijgen automatisch een IP-adres"
+    ],
+    "uitleg": "Op één kabel botsen signalen en ziet iedereen alles. De switch stuurt elk frame naar één aansluiting. Netwerken koppelen doet een router.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "infra-121",
+    "les": "3.1",
+    "kennis": [
+      "ARP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een pc kent het IP-adres van een server in het eigen netwerk, maar kan het frame nog niet versturen. Welk protocol lost dat op, en wat levert het?",
+    "opties": [
+      "ARP: het MAC-adres dat bij het IP-adres hoort",
+      "DNS: het IP-adres dat bij de naam hoort",
+      "NTP: de juiste tijd voor het frame",
+      "SNMP: de aansluiting van de switch waar de server zit"
+    ],
+    "uitleg": "Een frame heeft het MAC-adres van de ontvanger nodig. ARP gaat van IP-adres naar MAC-adres; DNS gaat van naam naar IP-adres.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "infra-122",
+    "les": "3.1",
+    "kennis": [
+      "ARP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Naar wie stuurt een pc een ARP-verzoek, en wie antwoordt?",
+    "opties": [
+      "Naar het broadcastadres, dus iedereen in het netwerk; alleen het apparaat met dat IP-adres antwoordt",
+      "Naar de router; de router antwoordt namens het apparaat",
+      "Naar het apparaat zelf; dat antwoordt met zijn IP-adres",
+      "Naar de switch; de switch antwoordt uit zijn tabel"
+    ],
+    "uitleg": "De pc 'roept' de vraag het netwerk in, zoals 'wie is Sasha?' in de reader. Alleen wie het IP-adres heeft, reageert met zijn MAC-adres.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "infra-123",
+    "les": "3.1",
+    "kennis": [
+      "ARP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom kun je met ARP niet het MAC-adres van een server in een ander netwerk opvragen?",
+    "opties": [
+      "ARP werkt met een broadcast en die blijft binnen het eigen netwerk; verkeer naar buiten gaat via de router",
+      "Servers in andere netwerken hebben geen MAC-adres",
+      "ARP werkt alleen met IPv6-adressen",
+      "De firewall blokkeert ARP altijd"
+    ],
+    "uitleg": "Een MAC-adres geldt alleen binnen één netwerk. Voor een bestemming daarbuiten adresseert de pc het frame aan de router.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "infra-124",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat doet de fysieke laag?",
+    "opties": [
+      "Bits omzetten in een signaal en dat over een medium sturen: koper, glasvezel of de lucht",
+      "Fouten in de overdracht ontdekken en herstellen",
+      "Frames naar de juiste aansluiting sturen",
+      "Bepalen welke route een pakket neemt"
+    ],
+    "uitleg": "De fysieke laag is alleen het signaal op het medium. Fouten ontdekken en herstellen gebeurt in de lagen erboven.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "infra-125",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe schrijf je −5 in 8 bits met de 2-complementmethode?",
+    "opties": [
+      "11111011",
+      "11111010",
+      "10000101",
+      "00000101"
+    ],
+    "uitleg": "5 is 00000101. Alle bits omklappen geeft 11111010, en 1 erbij optellen geeft 11111011. Alleen omklappen is niet genoeg, en alleen het linkerbit op 1 zetten is een andere methode.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "infra-126",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is het verschil tussen ASCII en UTF-8?",
+    "opties": [
+      "UTF-8 gebruikt 1 tot 4 bytes per teken en kan veel meer tekens aan; de ASCII-tekens blijven gelijk",
+      "ASCII gebruikt 1 tot 4 bytes per teken; UTF-8 altijd precies één",
+      "UTF-8 is voor getallen, ASCII voor letters",
+      "ASCII is de opvolger van UTF-8"
+    ],
+    "uitleg": "ASCII past in één byte waarvan het linkerbit altijd 0 is. UTF-8 bouwt daarop voort: dezelfde codes voor de ASCII-tekens, meer bytes voor de rest.",
+    "bron": "Reader, §3.2, figuur 41"
+  },
+  {
+    "id": "infra-127",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom moeten zender en ontvanger op de fysieke laag hun klok gelijkzetten?",
+    "opties": [
+      "Beide moeten weten hoe snel het signaal wisselt en op welk moment er gemeten wordt",
+      "Anders klopt het tijdstempel in het IP-pakket niet",
+      "Anders loopt de TTL van het pakket te snel af",
+      "Anders kan de switch het MAC-adres niet leren"
+    ],
+    "uitleg": "Een bit is een stukje signaal van een bepaalde duur. Meet de ontvanger op het verkeerde moment of in het verkeerde tempo, dan leest hij andere bits.",
+    "bron": "Reader, §3.2, figuur 42"
+  },
+  {
+    "id": "infra-128",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Echte signalen hebben ruis, waardoor een bit verkeerd kan aankomen. Waar wordt dat ontdekt?",
+    "opties": [
+      "In de lagen erboven, met een CRC of checksum",
+      "In de fysieke laag zelf, door het signaal twee keer te sturen",
+      "Alleen in de applicatie, door de gebruiker",
+      "Nergens; netwerken gaan ervan uit dat het signaal klopt"
+    ],
+    "uitleg": "De fysieke laag stuurt alleen het signaal. De datalinklaag controleert met de CRC, de transportlaag met een checksum.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "infra-129",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag",
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een signaal komt binnen bij een switch, een router en een server. Tot welke laag pakt elk van de drie het uit?",
+    "opties": [
+      "Switch tot laag 2, router tot laag 3, server tot laag 7",
+      "Switch tot laag 3, router tot laag 2, server tot laag 7",
+      "Switch tot laag 1, router tot laag 3, server tot laag 4",
+      "Switch tot laag 2, router tot laag 4, server tot laag 7"
+    ],
+    "uitleg": "De switch heeft genoeg aan het MAC-adres (laag 2), de router aan het IP-adres (laag 3). Alleen het eindapparaat pakt uit tot en met de applicatie.",
+    "bron": "Reader, §3.2.4"
+  },
+  {
+    "id": "infra-130",
+    "les": "3.3",
+    "kennis": [
+      "Cloud en on-premise"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat betekent on-premise?",
+    "opties": [
+      "Software en gegevens draaien op eigen hardware op eigen locatie",
+      "Software en gegevens draaien bij één cloudaanbieder",
+      "Software wordt als dienst afgenomen en via de browser gebruikt",
+      "Software draait op virtuele machines"
+    ],
+    "uitleg": "On-premise is het tegenovergestelde van afnemen als dienst via het internet. Virtuele machines kunnen zowel on-premise als in de cloud draaien.",
+    "bron": "Reader, §3.3"
+  },
+  {
+    "id": "infra-131",
+    "les": "3.3",
+    "kennis": [
+      "Cloud en on-premise"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "De definitie van Gartner noemt scalability en elasticity als kenmerken van de cloud. Wat voegt elasticity toe?",
+    "opties": [
+      "Je kunt ook weer makkelijk afschalen als je de capaciteit niet meer nodig hebt",
+      "Je kunt opschalen zonder zelf machines te kopen",
+      "Je betaalt voor gebruik en hebt altijd de nieuwste versie",
+      "Je kunt tussen cloudaanbieders wisselen"
+    ],
+    "uitleg": "Scalability is opschalen, elasticity is meebewegen in beide richtingen. Betalen naar gebruik is het derde kenmerk: as a service.",
+    "bron": "Reader, §3.3"
+  },
+  {
+    "id": "infra-132",
+    "les": "3.3",
+    "kennis": [
+      "Cloud en on-premise"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een organisatie wil volledige grip op haar gegevens en beveiliging en draait software die aan specifieke hardware vastzit. Welke keuze past daar het best bij?",
+    "opties": [
+      "On-premise",
+      "Public cloud",
+      "SaaS",
+      "Multicloud"
+    ],
+    "uitleg": "On-premise houd je data en beveiliging zelf in de hand, en specifieke soft- of hardware is niet altijd naar de cloud te verplaatsen. De prijs: zelf investeren, schalen en updaten.",
+    "bron": "Reader, §3.3"
+  },
+  {
+    "id": "infra-133",
+    "les": "3.3",
+    "kennis": [
+      "Cloud en on-premise"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat verandert er aan de kosten als een organisatie van on-premise naar de cloud gaat?",
+    "opties": [
+      "Ze verschuiven van een investering vooraf naar doorlopend betalen naar gebruik",
+      "Ze worden altijd lager",
+      "Ze verschuiven van doorlopend betalen naar een investering vooraf",
+      "Ze vervallen voor hardware, maar personeel wordt duurder"
+    ],
+    "uitleg": "On-premise koop je hardware en neem je personeel aan vooraf; in de cloud betaal je naar gebruik. Cloud is dus niet vanzelf goedkoper.",
+    "bron": "Reader, §3.3"
+  },
+  {
+    "id": "infra-134",
+    "les": "3.3",
+    "kennis": [
+      "Virtualisatie en hypervisor"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is een hypervisor?",
+    "opties": [
+      "De software die regelt dat meerdere virtuele machines de hardware van één fysieke computer delen",
+      "Het besturingssysteem dat in een virtuele machine draait",
+      "Een server die bepaalt wie welke rechten heeft",
+      "Een dienst waarmee je virtuele servers bij een cloudaanbieder huurt"
+    ],
+    "uitleg": "De hypervisor (virtual machine monitor) verdeelt processor, geheugen, schijf en netwerk over de virtuele machines. Het besturingssysteem in een virtuele machine heet het guest OS.",
+    "bron": "Reader, §3.3"
+  },
+  {
+    "id": "infra-135",
+    "les": "3.3",
+    "kennis": [
+      "Virtualisatie en hypervisor"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk type virtualisatie toont deze figuur, en waaraan zie je dat?",
+    "beeld": "virtualisatie-a.png",
+    "opties": [
+      "Type 2: de hypervisor draait op een gewoon besturingssysteem",
+      "Type 1: de hypervisor draait direct op de hardware",
+      "Type 2: elke virtuele machine heeft een eigen guest OS",
+      "Type 1: er draaien ook gewone applicaties naast de hypervisor"
+    ],
+    "uitleg": "Onder de hypervisor ligt een host operating system; dat is type 2, zoals VirtualBox op je laptop. Een eigen guest OS hebben virtuele machines bij beide typen, dus daaraan zie je het verschil niet.",
+    "bron": "Reader, §3.3, figuur 43"
+  },
+  {
+    "id": "infra-136",
+    "les": "3.3",
+    "kennis": [
+      "Virtualisatie en hypervisor"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Deze opzet wordt vooral in datacenters gebruikt. Waarom?",
+    "beeld": "virtualisatie-b.png",
+    "opties": [
+      "De hypervisor draait direct op de hardware, zonder host OS, zodat er minder resources verloren gaan",
+      "De virtuele machines hebben geen eigen besturingssysteem nodig",
+      "De hypervisor draait als programma op Windows of Linux en is daardoor eenvoudig te installeren",
+      "Elke virtuele machine krijgt zijn eigen fysieke server"
+    ],
+    "uitleg": "Dit is type 1: geen besturingssysteem tussen hypervisor en hardware, dus geen extra laag. Draaien als programma op een gewoon besturingssysteem is type 2.",
+    "bron": "Reader, §3.3, figuur 44"
+  },
+  {
+    "id": "infra-137",
+    "les": "3.3",
+    "kennis": [
+      "Virtualisatie en hypervisor"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe heet het besturingssysteem dat binnen een virtuele machine draait?",
+    "opties": [
+      "Guest OS",
+      "Host OS",
+      "Hypervisor",
+      "Serverbesturingssysteem"
+    ],
+    "uitleg": "De virtuele machine is de gast en heeft een eigen guest OS. Het host OS is het besturingssysteem waarop een type 2-hypervisor draait.",
+    "bron": "Reader, §3.3"
+  },
+  {
+    "id": "infra-138",
+    "les": "3.3",
+    "kennis": [
+      "Clouddiensten"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat doe je bij IaaS zelf nog?",
+    "opties": [
+      "Besturingssystemen, virtuele machines en software installeren en bijhouden",
+      "Alleen je applicatie bouwen en inrichten",
+      "Niets; je gebruikt de software via de browser",
+      "De fysieke servers aanschaffen en aansluiten"
+    ],
+    "uitleg": "Bij Infrastructure as a Service levert de aanbieder transport, opslag en rekenkracht; alles daarboven is van jou, ook de updates en beveiliging van het besturingssysteem.",
+    "bron": "Reader, §3.3, figuur 45"
+  },
+  {
+    "id": "infra-139",
+    "les": "3.3",
+    "kennis": [
+      "Clouddiensten"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een bedrijf gebruikt Office 365 via de browser. Welke clouddienst is dat?",
+    "opties": [
+      "SaaS",
+      "PaaS",
+      "IaaS",
+      "On-premise"
+    ],
+    "uitleg": "Bij Software as a Service regelt de aanbieder alles en gebruik jij alleen de software. Gmail en Netflix zijn andere voorbeelden.",
+    "bron": "Reader, §3.3"
+  },
+  {
+    "id": "infra-140",
+    "les": "3.3",
+    "kennis": [
+      "Clouddiensten"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een ontwikkelteam wil een eigen applicatie bouwen zonder zich met servers en besturingssystemen bezig te houden. Welke clouddienst past daarbij?",
+    "opties": [
+      "PaaS",
+      "IaaS",
+      "SaaS",
+      "Private cloud"
+    ],
+    "uitleg": "Platform as a Service levert infrastructuur, besturingssysteem en basissoftware; jij bouwt de applicatie. Bij IaaS moet je het besturingssysteem zelf beheren, bij SaaS bouw je niets.",
+    "bron": "Reader, §3.3, figuur 45"
+  },
+  {
+    "id": "infra-141",
+    "les": "3.3",
+    "kennis": [
+      "Clouddiensten"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat verandert er als je van IaaS via PaaS naar SaaS gaat?",
+    "opties": [
+      "De aanbieder neemt steeds meer over: je hebt minder te beheren, maar ook minder te zeggen",
+      "Je krijgt steeds meer grip op de infrastructuur",
+      "De dienst verschuift van public naar private cloud",
+      "Je moet steeds meer zelf installeren"
+    ],
+    "uitleg": "IaaS: alleen de infrastructuur van de aanbieder. SaaS: alles van de aanbieder. Minder werk gaat samen met minder zeggenschap.",
+    "bron": "Reader, §3.3, figuur 45"
+  },
+  {
+    "id": "infra-142",
+    "les": "3.3",
+    "kennis": [
+      "Cloud deployment-modellen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat is het verschil tussen een hybrid cloud en multicloud?",
+    "opties": [
+      "Hybrid combineert public en private cloud; multicloud gebruikt meerdere cloudaanbieders tegelijk",
+      "Hybrid gebruikt meerdere aanbieders; multicloud combineert public en private",
+      "Hybrid is voor één organisatie; multicloud voor een groep organisaties",
+      "Hybrid combineert IaaS en SaaS; multicloud combineert alle drie de diensten"
+    ],
+    "uitleg": "Hybrid gaat over het soort cloud (public naast private), multicloud over het aantal aanbieders. Een cloud voor een groep organisaties is een community cloud.",
+    "bron": "Reader, §3.3, figuur 46 en 47"
+  },
+  {
+    "id": "infra-143",
+    "les": "3.3",
+    "kennis": [
+      "Cloud deployment-modellen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke reden voor multicloud heeft te maken met afhankelijkheid van één leverancier?",
+    "opties": [
+      "Het voorkomen van vendor lock-in",
+      "Geografische spreiding voor minder latency",
+      "Per team de best passende oplossing kiezen",
+      "Disaster recovery op twee plekken"
+    ],
+    "uitleg": "Vendor lock-in betekent dat je niet meer weg kunt bij één aanbieder. De andere drie zijn ook redenen voor multicloud, maar gaan over snelheid, keuzevrijheid en continuïteit.",
+    "bron": "Reader, §3.3, figuur 47"
+  },
+  {
+    "id": "infra-144",
+    "les": "3.3",
+    "kennis": [
+      "Cloud deployment-modellen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welk nadeel hoort bij een public cloud?",
+    "opties": [
+      "Groter veiligheidsrisico en gedeelde hardware; minder naar je hand te zetten",
+      "Lastiger schalen en hogere kosten",
+      "Je moet de omgeving zelf beheren",
+      "Verouderde applicaties passen er als enige in"
+    ],
+    "uitleg": "De public cloud is voor iedereen toegankelijk en je deelt de hardware. Lastig schalen, hogere kosten en zelf beheren zijn juist de nadelen van een private cloud.",
+    "bron": "Reader, §3.3, figuur 46"
+  },
+  {
+    "id": "infra-145",
+    "les": "3.3",
+    "kennis": [
+      "Cloud deployment-modellen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een student zegt: 'een private cloud is hetzelfde als on-premise'. Wat klopt daar niet aan?",
+    "opties": [
+      "Een private cloud is voor één organisatie, maar kan ook extern staan",
+      "Een private cloud is altijd van een publieke aanbieder",
+      "Een private cloud deelt de hardware met andere organisaties",
+      "Een private cloud kan geen virtuele machines draaien"
+    ],
+    "uitleg": "Private zegt wie de cloud gebruikt (één organisatie), niet waar hij staat: in het eigen datacenter of extern.",
+    "bron": "Reader, §3.3"
+  },
+  {
+    "id": "infra-146",
+    "les": "3.3",
+    "kennis": [
+      "Cloud deployment-modellen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een aantal ziekenhuizen deelt samen een cloudomgeving die op hun gezamenlijke eisen is ingericht. Welk deployment-model is dit?",
+    "opties": [
+      "Community cloud",
+      "Public cloud",
+      "Hybrid cloud",
+      "Multicloud"
+    ],
+    "uitleg": "Een community cloud is voor een groep organisaties met gedeelde belangen, eisen en kosten. Een public cloud is voor iedereen toegankelijk.",
+    "bron": "Reader, §3.3, figuur 46"
+  },
+  {
+    "id": "infra-147",
+    "les": "3.3",
+    "kennis": [
+      "Cloud deployment-modellen",
+      "Cloud en on-premise"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een organisatie houdt gevoelige gegevens binnen de eigen muren en zet de rest bij een cloudaanbieder. Wat is het nadeel van zo'n hybride opzet?",
+    "opties": [
+      "Het kan snelheid kosten en is lastiger te beheren",
+      "De gevoelige gegevens staan alsnog op gedeelde hardware",
+      "Opschalen is niet meer mogelijk",
+      "Er ontstaat altijd vendor lock-in"
+    ],
+    "uitleg": "Het voordeel is dat je per onderdeel kiest waar het staat; de prijs is dat je twee omgevingen moet beheren en koppelen.",
+    "bron": "Reader, §3.3, figuur 46"
+  }
+]

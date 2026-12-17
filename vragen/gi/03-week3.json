@@ -1,0 +1,258 @@
+[
+  {
+    "id": "gi-081",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Het dashboard noemt een defect \"Error 0x4F in module MNT\" in plaats van \"De remsensor van de Python reageert niet\". Welke heuristiek wordt geschonden?",
+    "opties": [
+      "Overeenstemming tussen systeem en echte wereld",
+      "Zichtbaarheid van systeemstatus",
+      "Flexibiliteit en efficiëntie",
+      "Esthetisch en minimalistisch ontwerp"
+    ],
+    "uitleg": "Spreek de taal van de gebruiker en geen systeemtermen. Dat is de heuristiek met het trefwoord mapping.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-082",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een monteur drukt op Opslaan en ziet daarna niets gebeuren; hij weet niet of de melding verstuurd is. Welke heuristiek ontbreekt?",
+    "opties": [
+      "Zichtbaarheid van systeemstatus",
+      "Gebruikerscontrole en vrijheid",
+      "Herkenning in plaats van herinnering",
+      "Hulp en documentatie"
+    ],
+    "uitleg": "Het systeem houdt de gebruiker op de hoogte met tijdige feedback, zoals een bevestiging of voortgangsbalk.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-083",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Op het ene scherm betekent een rood icoon \"storing\", op het andere \"afgehandeld\". Welke heuristiek wordt geschonden?",
+    "opties": [
+      "Consistentie en standaarden",
+      "Foutpreventie",
+      "Flexibiliteit en efficiëntie",
+      "Herkennen en herstellen van fouten"
+    ],
+    "uitleg": "Gebruikers horen niet te hoeven raden of hetzelfde ook hetzelfde betekent.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-084",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een monteur heeft per ongeluk een taak als afgerond gemarkeerd en kan dat niet terugdraaien. Welke heuristiek had dit opgelost?",
+    "opties": [
+      "Gebruikerscontrole en vrijheid",
+      "Zichtbaarheid van systeemstatus",
+      "Esthetisch en minimalistisch ontwerp",
+      "Overeenstemming tussen systeem en echte wereld"
+    ],
+    "uitleg": "Gebruikers moeten acties ongedaan kunnen maken of opnieuw kunnen proberen.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-085",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een startscherm staat vol met statistieken die de monteur nooit gebruikt, waardoor de open storingen wegvallen. Welke heuristiek wordt geschonden?",
+    "opties": [
+      "Esthetisch en minimalistisch ontwerp",
+      "Hulp en documentatie",
+      "Foutpreventie",
+      "Consistentie en standaarden"
+    ],
+    "uitleg": "Elke overbodige eenheid informatie concurreert met de relevante informatie.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-086",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat zegt de heuristiek hulp en documentatie over uitleg bij een product?",
+    "opties": [
+      "Het product is liefst zonder uitleg bruikbaar; is hulp nodig, dan is die doorzoekbaar en taakgericht",
+      "Elk product hoort een uitgebreide gedrukte handleiding te hebben",
+      "Hulp hoort alleen via een helpdesk beschikbaar te zijn",
+      "Documentatie is overbodig als het ontwerp mooi is"
+    ],
+    "uitleg": "De reader stelt dat geen gebruiker een handleiding leest. Hulp moet daarom vindbaar en op de taak gericht zijn.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-087",
+    "les": "3.2",
+    "kennis": [
+      "Usability testing"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Waarom help je een testpersoon tijdens een usability test zo min mogelijk?",
+    "opties": [
+      "Omdat je anders zelf aan het testen bent en niet meer ziet waar de gebruiker vastloopt",
+      "Omdat de testpersoon dan sneller klaar is",
+      "Omdat helpen de testpersoon onzeker maakt",
+      "Omdat de opname anders te lang wordt"
+    ],
+    "uitleg": "Je observeert waar gebruikers vastlopen. Stuur bij waar nodig, maar help zo min mogelijk.",
+    "bron": "Reader, les 3.2"
+  },
+  {
+    "id": "gi-088",
+    "les": "3.2",
+    "kennis": [
+      "Usability testing"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Welke onderdelen van een testscenario zijn alleen voor de facilitator bedoeld?",
+    "opties": [
+      "De succescriteria en de verwachte stappen",
+      "Het scenario dat wordt voorgelezen",
+      "De naam van de testpersoon",
+      "De achterliggende reden van de taak"
+    ],
+    "uitleg": "Het scenario lees je voor. De succescriteria en verwachte stappen houd je voor jezelf, anders zeg je het antwoord voor.",
+    "bron": "Reader, les 3.2"
+  },
+  {
+    "id": "gi-089",
+    "les": "3.2",
+    "kennis": [
+      "Usability testing"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat zie je bij een test op afstand via Teams of Discord minder goed dan bij een live test?",
+    "opties": [
+      "Alles wat buiten het beeld van de webcam valt",
+      "De schermen van het ontwerp",
+      "De tijd die een taak kost",
+      "De antwoorden op je vragen"
+    ],
+    "uitleg": "Op afstand zie je alleen wat de webcam toont. Live kun je breder observeren, eventueel met eye-tracking.",
+    "bron": "Reader, les 3.2"
+  },
+  {
+    "id": "gi-090",
+    "les": "3.2",
+    "kennis": [
+      "Usability testing"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Hoe bereid je een testpersoon voor op think aloud?",
+    "opties": [
+      "Je legt vooraf uit dat hardop denken onnatuurlijk voelt en wat je ervan verwacht",
+      "Je laat de testpersoon eerst de succescriteria lezen",
+      "Je doet de taak één keer voor",
+      "Je vraagt de testpersoon om alleen te praten als hij vastloopt"
+    ],
+    "uitleg": "Hardop denken is onnatuurlijk. Zonder voorbereiding is de tester meer met de opname bezig dan met de taak.",
+    "bron": "Reader, les 3.2"
+  },
+  {
+    "id": "gi-091",
+    "les": "3.3",
+    "kennis": [
+      "User stories en acceptatiecriteria"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Uit welke drie delen bestaat de kernzin van een user story?",
+    "opties": [
+      "Wie de gebruiker is, wat hij wil en waarom hij dat wil",
+      "Wat het systeem doet, hoe snel en hoe vaak",
+      "De taak, de schatting en de prioriteit",
+      "Het scenario, de stappen en het resultaat"
+    ],
+    "uitleg": "Het format is \"Als een … wil ik …, zodat ik …\": rol, wens en meerwaarde.",
+    "bron": "Reader, les 3.3"
+  },
+  {
+    "id": "gi-092",
+    "les": "3.3",
+    "kennis": [
+      "User stories en acceptatiecriteria",
+      "User persona"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat heb je nodig voordat je user stories kunt schrijven?",
+    "opties": [
+      "Inzicht in wie de gebruikers zijn en waarom ze het product willen gebruiken",
+      "Een volledig technisch ontwerp",
+      "High-fidelity wireframes van alle schermen",
+      "Een goedgekeurde business case"
+    ],
+    "uitleg": "Je schrijft user stories vanuit het perspectief van de gebruiker. Daarvoor gebruik je je user persona's.",
+    "bron": "Reader, les 3.3"
+  },
+  {
+    "id": "gi-093",
+    "les": "3.3",
+    "kennis": [
+      "Product backlog"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Welke vier eigenschappen heeft een bijgewerkte product backlog?",
+    "opties": [
+      "Geprioriteerd, gedetailleerd, veranderlijk en ingeschat",
+      "Volledig, definitief, goedgekeurd en gesloten",
+      "Kort, technisch, vast en genummerd",
+      "Chronologisch, alfabetisch, compleet en afgerond"
+    ],
+    "uitleg": "Het item met de meeste waarde staat bovenaan, de bovenste items zijn gedetailleerd en ingeschat, en de lijst verandert met nieuwe inzichten.",
+    "bron": "Reader, les 3.3"
+  },
+  {
+    "id": "gi-094",
+    "les": "3.3",
+    "kennis": [
+      "Product backlog"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Hoe uitgewerkt zijn items op de product backlog?",
+    "opties": [
+      "Kortetermijnitems volledig, langetermijnitems mogen vaag blijven met een ruwe schatting",
+      "Alle items even gedetailleerd",
+      "Alleen de langetermijnitems zijn volledig uitgewerkt",
+      "Geen enkel item is uitgewerkt tot het team eraan begint"
+    ],
+    "uitleg": "Regelmatig onderhoud (backlog-grooming) houdt de bovenste items scherp. Wat ver weg ligt, mag globaal blijven.",
+    "bron": "Reader, les 3.3"
+  },
+  {
+    "id": "gi-095",
+    "les": "3.3",
+    "kennis": [
+      "Product backlog"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wat is backlog-grooming?",
+    "opties": [
+      "Het regelmatig onderhouden en verfijnen van de backlog",
+      "Het schrappen van alle items die ouder zijn dan een sprint",
+      "Het presenteren van de backlog aan de klant",
+      "Het verdelen van de items over de teamleden"
+    ],
+    "uitleg": "Backlog-grooming heet ook backlogverfijning: items bijwerken, detailleren en opnieuw prioriteren.",
+    "bron": "Reader, les 3.3"
+  }
+]

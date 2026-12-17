@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oefentoets HBO-i</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Oefentoets <span class="tag">HBO-i</span></h1>
+      <p class="sub" id="sub">Vragenbank laden…</p>
+    </div>
+    <div class="score" id="score" hidden><b id="goed">0</b> / <em id="gedaan">0</em><span id="pct"></span></div>
+  </header>
+
+  <div id="start" hidden style="display:flex;flex-direction:column;gap:20px">
+    <section class="card">
+      <h2 class="kop">Waar sta je per beroepstaak?</h2>
+      <p class="note">Architectuurlaag × activiteit over al je opgeslagen toetsen. Klik een cel om precies die beroepstaak te oefenen.</p>
+      <div class="tablewrap" id="profiel"></div>
+      <p class="legenda" id="legenda"></p>
+      <div id="schoolblok" hidden><h3>Uitslag op school (kennismetingen)</h3><div class="tablewrap" id="school"></div></div>
+      <div id="zwakblok" hidden><h3>Zwakste beroepstaken</h3><ul class="zwak" id="zwak"></ul></div>
+    </section>
+    <section class="card">
+      <h2 class="q">Hoeveel vragen per architectuurlaag?</h2>
+      <div>
+        <p class="note" style="margin-bottom:8px">Activiteiten in deze toets</p>
+        <div class="chips" id="chips"></div>
+      </div>
+      <div class="opts" id="vakken"></div>
+      <div id="verdeling" style="display:flex;flex-direction:column;gap:6px">
+        <p class="note">Verdeling over de activiteiten</p>
+        <label class="check"><input type="radio" name="verdeling" value="school"><span>Zoals de kennismeting
+          <small>Per laag dezelfde verhouding als in je kennismetingen op school. Een laag zonder schooluitslag volgt de pool.</small></span></label>
+        <label class="check"><input type="radio" name="verdeling" value="pool" checked><span>Zoals de pool
+          <small>Wat er het meest in de vragenbank zit, komt het meest voor.</small></span></label>
+        <label class="check"><input type="radio" name="verdeling" value="gelijk"><span>Gelijk verdeeld
+          <small>Evenveel vragen per activiteit, zodat elke cel van de matrix iets zegt.</small></span></label>
+      </div>
+      <p class="note" id="vaultmelding"></p>
+      <div class="nav"><button class="btn" id="alles">Keuze herstellen</button><button class="btn pri" id="begin">Toets starten</button></div>
+    </section>
+  </div>
+
+  <div id="toets" hidden>
+    <div class="bar" aria-hidden="true"><i class="g" id="barG"></i><i class="b" id="barB"></i></div>
+    <div class="grid" id="grid"></div>
+    <section class="card" id="card"></section>
+    <div class="tools">
+      <button class="btn pri" id="klaar">Toets afronden en opslaan</button>
+      <button class="btn" id="stop">Toets weggooien</button>
+      <span class="hint">Toetsen: A–D kiest, ← → bladert</span>
+    </div>
+    <p class="note" id="melding"></p>
+  </div>
+
+  <section id="uitslag" class="card" hidden></section>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

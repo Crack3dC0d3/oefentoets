@@ -1,0 +1,887 @@
+[
+  {
+    "id": "infra-057",
+    "les": "2.1",
+    "kennis": [
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoeveel lagen hebben het OSI-model en het TCP/IP-model?",
+    "opties": [
+      "OSI zeven, TCP/IP vier",
+      "OSI vier, TCP/IP zeven",
+      "OSI zeven, TCP/IP vijf",
+      "OSI vijf, TCP/IP vier"
+    ],
+    "uitleg": "Het OSI-model is algemeen en heeft zeven lagen; het TCP/IP-model beschrijft het internet met vier lagen.",
+    "bron": "Reader, §2.1, figuur 27"
+  },
+  {
+    "id": "infra-058",
+    "les": "2.1",
+    "kennis": [
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke OSI-lagen vallen in het TCP/IP-model samen in de applicatielaag?",
+    "opties": [
+      "Applicatie, presentatie en sessie",
+      "Applicatie, presentatie en transport",
+      "Sessie, transport en netwerk",
+      "Datalink en fysiek"
+    ],
+    "uitleg": "De bovenste drie OSI-lagen (7, 6 en 5) lopen in de praktijk door elkaar en zijn in TCP/IP één laag. Datalink en fysiek vallen ook samen, maar dan in de network access layer.",
+    "bron": "Reader, §2.1, figuur 27"
+  },
+  {
+    "id": "infra-059",
+    "les": "2.1",
+    "kennis": [
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Op welke OSI-laag horen codering (UTF-8, JPEG) en encryptie thuis?",
+    "opties": [
+      "Presentatielaag (6)",
+      "Applicatielaag (7)",
+      "Sessielaag (5)",
+      "Transportlaag (4)"
+    ],
+    "uitleg": "De presentatielaag zorgt dat data in een vorm staat die beide kanten begrijpen. De sessielaag zet verbindingen op en houdt ze bij.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "infra-060",
+    "les": "2.1",
+    "kennis": [
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk adres hoort bij welke laag?",
+    "opties": [
+      "Poort bij transport, IP-adres bij netwerk, MAC-adres bij datalink",
+      "Poort bij netwerk, IP-adres bij transport, MAC-adres bij datalink",
+      "Poort bij applicatie, IP-adres bij datalink, MAC-adres bij netwerk",
+      "Poort bij transport, IP-adres bij datalink, MAC-adres bij fysiek"
+    ],
+    "uitleg": "De transportlaag brengt data bij de juiste applicatie (poort), de netwerklaag van netwerk naar netwerk (IP-adres), de datalinklaag van apparaat naar apparaat (MAC-adres).",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "infra-061",
+    "les": "2.1",
+    "kennis": [
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Tot en met welke laag bekijkt een router een bericht dat hij doorstuurt?",
+    "opties": [
+      "Laag 3: hij leest het IP-adres",
+      "Laag 2: hij leest het MAC-adres",
+      "Laag 4: hij leest de poort",
+      "Laag 7: hij leest de inhoud"
+    ],
+    "uitleg": "Een router kiest de route op basis van het IP-adres, dus hij pakt uit tot en met laag 3. Een switch stopt bij laag 2; alleen het eindapparaat gaat tot laag 7.",
+    "bron": "Reader, §3.2.4"
+  },
+  {
+    "id": "infra-062",
+    "les": "2.1",
+    "kennis": [
+      "Encapsulation en PDU's"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat gebeurt er bij encapsulation?",
+    "opties": [
+      "Bij het verzenden voegt elke laag een eigen header toe aan wat hij van boven krijgt",
+      "Bij het ontvangen haalt elke laag een header weg",
+      "Een bericht wordt versleuteld voordat het verstuurd wordt",
+      "Een groot bericht wordt in kleine stukken geknipt"
+    ],
+    "uitleg": "Encapsulation is inpakken, laag voor laag, bij de zender. Het uitpakken bij de ontvanger heet decapsulation.",
+    "bron": "Reader, §2.1, figuur 29"
+  },
+  {
+    "id": "infra-063",
+    "les": "2.1",
+    "kennis": [
+      "Encapsulation en PDU's"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke rij geeft de juiste PDU-naam per laag?",
+    "opties": [
+      "Transport: segment of datagram · netwerk: pakket · datalink: frame",
+      "Transport: pakket · netwerk: segment · datalink: frame",
+      "Transport: frame · netwerk: pakket · datalink: segment",
+      "Transport: datagram · netwerk: frame · datalink: pakket"
+    ],
+    "uitleg": "Segment (TCP) of datagram (UDP) op laag 4, pakket op laag 3, frame op laag 2. Strikt genomen is 'pakket' dus alleen de PDU van de netwerklaag.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "infra-064",
+    "les": "2.1",
+    "kennis": [
+      "Encapsulation en PDU's"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke laag voegt behalve een header ook een trailer toe?",
+    "opties": [
+      "De datalinklaag",
+      "De netwerklaag",
+      "De transportlaag",
+      "De applicatielaag"
+    ],
+    "uitleg": "Het frame krijgt MAC-adressen in de header en een trailer met een controlewaarde. De andere lagen voegen alleen een header toe.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "infra-065",
+    "les": "2.1",
+    "kennis": [
+      "Encapsulation en PDU's"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In het voorbeeld van de pakketdienst kijkt men op Schiphol alleen naar het adres, niet naar de naam of de inhoud. Wat laat dat zien?",
+    "opties": [
+      "Een tussenstation hoeft niets van de hogere lagen te weten",
+      "Elke laag controleert het werk van de laag erboven",
+      "De inhoud van een bericht is onderweg altijd versleuteld",
+      "De naam van de ontvanger staat in de header van de netwerklaag"
+    ],
+    "uitleg": "Het adres staat voor de netwerklaag, de naam voor de transportlaag. Een router onderweg gebruikt alleen wat hij nodig heeft; de rest blijft ingepakt.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "infra-066",
+    "les": "2.1",
+    "kennis": [
+      "HTTP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een browser vraagt een pagina op en krijgt statuscode 404 terug. Wat betekent dat?",
+    "opties": [
+      "De server is bereikt, maar de pagina is niet gevonden",
+      "De server is niet bereikbaar",
+      "De aanvraag is gelukt",
+      "De verbinding is niet versleuteld"
+    ],
+    "uitleg": "Een statuscode staat in de response, dus de server heeft geantwoord. 404 betekent dat de pagina niet bestaat; 200 betekent OK.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "infra-067",
+    "les": "2.1",
+    "kennis": [
+      "HTTP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarvoor dient het Content-Type in een HTTP-response?",
+    "opties": [
+      "Het vertelt de browser hoe hij het antwoord moet tonen, bijvoorbeeld als HTML, JSON of pdf",
+      "Het geeft aan of de aanvraag gelukt is",
+      "Het bevat het pad van de opgevraagde pagina",
+      "Het bepaalt via welke poort het antwoord terugkomt"
+    ],
+    "uitleg": "Of de aanvraag gelukt is, staat in de statuscode. Het pad en de methode staan in de request, niet in de response.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "infra-068",
+    "les": "2.1",
+    "kennis": [
+      "HTTP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is het verschil tussen HTTP en HTTPS, en welke poorten gebruiken ze standaard?",
+    "opties": [
+      "HTTPS is HTTP met encryptie; HTTP gebruikt poort 80, HTTPS poort 443",
+      "HTTPS is HTTP over UDP; HTTP gebruikt poort 80, HTTPS poort 8080",
+      "HTTPS is HTTP met encryptie; HTTP gebruikt poort 443, HTTPS poort 80",
+      "HTTPS is een nieuwere versie van HTTP; beide gebruiken poort 80"
+    ],
+    "uitleg": "De S staat voor de versleuteling. Zonder die versleuteling is het verkeer onderweg mee te lezen.",
+    "bron": "Reader, §2.1 en §2.2, tabel 3"
+  },
+  {
+    "id": "infra-069",
+    "les": "2.1",
+    "kennis": [
+      "HTTP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe heet het patroon waarmee HTTP werkt?",
+    "opties": [
+      "Request-response: de client vraagt, de server antwoordt",
+      "Publish-subscribe: de server stuurt uit zichzelf berichten",
+      "Broadcast: het bericht gaat naar iedereen in het netwerk",
+      "Handshake: beide kanten houden de toestand van de verbinding bij"
+    ],
+    "uitleg": "De client stuurt een request met methode, pad en host; de server antwoordt met een response. HTTP houdt zelf geen toestand van de verbinding bij.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "infra-070",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom past UDP volgens de reader goed bij het doorgeven van sensordata van machines?",
+    "opties": [
+      "Er komen zoveel metingen dat een gemiste meting niet erg is; snelheid telt zwaarder",
+      "UDP stuurt een verloren meting automatisch opnieuw",
+      "UDP garandeert dat de metingen in volgorde aankomen",
+      "UDP versleutelt de metingen onderweg"
+    ],
+    "uitleg": "UDP is snel en simpel, maar stuurt niets opnieuw en bewaakt geen volgorde. Opnieuw sturen en volgorde bewaken doet TCP.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "infra-071",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat zegt het ACK-nummer in een TCP-segment?",
+    "opties": [
+      "Het nummer dat de ontvanger als volgende verwacht",
+      "Het nummer van het laatste segment dat ontvangen is",
+      "Het aantal segmenten dat nog onderweg is",
+      "De lengte van het segment in bytes"
+    ],
+    "uitleg": "ACK is het eerstvolgende volgnummer dat verwacht wordt, niet het nummer dat binnen is. Dat is precies de valkuil bij het lezen van een TCP-uitwisseling.",
+    "bron": "Reader, §2.2, figuur 31"
+  },
+  {
+    "id": "infra-072",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "A stuurt een TCP-segment met SEQ 101 en een lengte van 50. Welk ACK-nummer stuurt B terug als alles is aangekomen?",
+    "opties": [
+      "151",
+      "150",
+      "101",
+      "51"
+    ],
+    "uitleg": "Het volgende volgnummer is het vorige plus de lengte: 101 + 50 = 151. B bevestigt met het nummer dat hij als volgende verwacht.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "infra-073",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is het verschil tussen flow control en congestion control bij TCP?",
+    "opties": [
+      "Flow control: niet sneller dan de ontvanger aankan; congestion control: niet sneller dan het netwerk aankan",
+      "Flow control: niet sneller dan het netwerk aankan; congestion control: niet sneller dan de ontvanger aankan",
+      "Flow control bewaakt de volgorde; congestion control ontdekt beschadigde berichten",
+      "Flow control hoort bij TCP; congestion control hoort bij UDP"
+    ],
+    "uitleg": "Flow kijkt naar de ontvanger, congestion (verstopping) naar het netwerk. Beschadiging ontdekt TCP met de checksum; UDP kent geen van beide controles.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "infra-074",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een TCP-zender krijgt geen bevestiging van een deel van de verstuurde data. Wat doet hij?",
+    "opties": [
+      "Hij stuurt alles na het laatst bevestigde nummer opnieuw",
+      "Hij verbreekt de verbinding en meldt een fout aan de applicatie",
+      "Hij gaat door met het volgende segment",
+      "Hij schakelt over op UDP"
+    ],
+    "uitleg": "Dankzij volgnummers en bevestigingen weet de zender wat er is aangekomen; wat niet bevestigd is, gaat opnieuw. Zo komt alles compleet en in volgorde aan.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "infra-075",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk veld hebben de headers van UDP en TCP allebei, naast de poorten?",
+    "opties": [
+      "Checksum",
+      "Volgnummer (SEQ)",
+      "Bevestigingsnummer (ACK)",
+      "TTL"
+    ],
+    "uitleg": "Beide hebben een checksum om beschadiging te ontdekken. SEQ en ACK heeft alleen TCP; de TTL staat in het IP-pakket, een laag lager.",
+    "bron": "Reader, §2.2, figuur 30 en 31"
+  },
+  {
+    "id": "infra-076",
+    "les": "2.2",
+    "kennis": [
+      "Poorten"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat bepaalt de transportlaag met een poortnummer?",
+    "opties": [
+      "Voor welke applicatie op de computer een bericht bedoeld is",
+      "Bij welke computer in het netwerk een bericht moet aankomen",
+      "Via welke aansluiting van de switch een bericht naar buiten gaat",
+      "Welke route een bericht door het netwerk neemt"
+    ],
+    "uitleg": "Het IP-adres brengt het bericht bij de computer, de poort bij het programma. Een aansluiting van een switch heet ook poort, maar dat is een fysieke aansluiting.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "infra-077",
+    "les": "2.2",
+    "kennis": [
+      "Poorten"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Een beheerder wil veilig op afstand inloggen op een managed switch. Welk protocol en welke poort horen daarbij?",
+    "opties": [
+      "SSH, poort 22",
+      "Telnet, poort 23",
+      "SNMP, poort 161",
+      "FTP, poort 21"
+    ],
+    "uitleg": "SSH is beveiligd inloggen op afstand. Telnet doet hetzelfde, maar onversleuteld; SNMP is voor netwerkbeheer, niet voor inloggen.",
+    "bron": "Reader, §2.2, tabel 3"
+  },
+  {
+    "id": "infra-078",
+    "les": "2.2",
+    "kennis": [
+      "Poorten"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "In een firewallregel moet het vertalen van namen naar IP-adressen worden toegestaan. Welke poort hoort daarbij?",
+    "opties": [
+      "53 (DNS)",
+      "80 (HTTP)",
+      "25 (SMTP)",
+      "123 (NTP)"
+    ],
+    "uitleg": "DNS vertaalt namen naar IP-adressen en gebruikt poort 53. NTP op 123 zet de tijd gelijk; SMTP op 25 verstuurt mail.",
+    "bron": "Reader, §2.2, tabel 3"
+  },
+  {
+    "id": "infra-079",
+    "les": "2.2",
+    "kennis": [
+      "Poorten"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Alle servers moeten hun klok gelijkzetten met een tijdbron. Welk protocol en welke poort gebruik je daarvoor?",
+    "opties": [
+      "NTP, poort 123",
+      "SNMP, poort 161",
+      "DNS, poort 53",
+      "IMAP, poort 143"
+    ],
+    "uitleg": "NTP zet de tijd gelijk. SNMP is voor netwerkbeheer en monitoring, DNS voor namen.",
+    "bron": "Reader, §2.2, tabel 3"
+  },
+  {
+    "id": "infra-080",
+    "les": "2.2",
+    "kennis": [
+      "Poorten"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom staat in elk bericht behalve de poort van de ontvanger ook de poort van de afzender?",
+    "opties": [
+      "Zodat het antwoord terug kan naar de juiste applicatie",
+      "Zodat de router weet via welke uitgang het bericht moet",
+      "Zodat de switch het MAC-adres kan leren",
+      "Zodat de ontvanger kan controleren of het bericht beschadigd is"
+    ],
+    "uitleg": "Het antwoord moet bij hetzelfde programma terugkomen dat de vraag stelde. Routers en switches kijken niet naar poorten; die werken met IP- en MAC-adressen.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "infra-081",
+    "les": "2.2",
+    "kennis": [
+      "Poorten"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke drie mailprotocollen noemt de poortentabel, en wat doen ze?",
+    "opties": [
+      "SMTP verstuurt mail, POP haalt mail op, IMAP beheert mail",
+      "SMTP haalt mail op, POP verstuurt mail, IMAP beheert mail",
+      "SMTP verstuurt mail, SNMP haalt mail op, IMAP beheert mail",
+      "POP verstuurt mail, IMAP haalt mail op, SMTP beheert mail"
+    ],
+    "uitleg": "SMTP (25) is versturen, POP (110) ophalen, IMAP (143) beheren. SNMP lijkt op SMTP maar is voor netwerkbeheer.",
+    "bron": "Reader, §2.2, tabel 3"
+  },
+  {
+    "id": "infra-082",
+    "les": "2.3",
+    "kennis": [
+      "Binaire en hexadecimale getallen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke decimale waarde heeft het binaire getal 10101100?",
+    "opties": [
+      "172",
+      "168",
+      "86",
+      "204"
+    ],
+    "uitleg": "128 + 32 + 8 + 4 = 172. De posities zijn van links naar rechts 128, 64, 32, 16, 8, 4, 2, 1; je telt de waarden op waar een 1 staat.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "infra-083",
+    "les": "2.3",
+    "kennis": [
+      "Binaire en hexadecimale getallen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke decimale waarde heeft 0x2F?",
+    "opties": [
+      "47",
+      "2F",
+      "35",
+      "215"
+    ],
+    "uitleg": "0x betekent hexadecimaal: 2 × 16 + 15 = 47. De F is het cijfer 15.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "infra-084",
+    "les": "2.3",
+    "kennis": [
+      "Binaire en hexadecimale getallen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe schrijf je het binaire getal 11010110 hexadecimaal?",
+    "opties": [
+      "D6",
+      "6D",
+      "B6",
+      "C6"
+    ],
+    "uitleg": "Verdeel in groepjes van vier, beginnend rechts: 1101 = D (13) en 0110 = 6. Samen D6.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "infra-085",
+    "les": "2.3",
+    "kennis": [
+      "Binaire en hexadecimale getallen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is een nibble?",
+    "opties": [
+      "4 bits: 16 waarden, precies één hexadecimaal cijfer",
+      "8 bits: 256 waarden",
+      "2 bits: 4 waarden",
+      "16 bits: één groep van een IPv6-adres"
+    ],
+    "uitleg": "Een nibble is een halve byte. Daarom zijn twee hexadecimale cijfers precies één byte.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "infra-086",
+    "les": "2.3",
+    "kennis": [
+      "Binaire en hexadecimale getallen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is het verschil tussen 1 kB en 1 KiB?",
+    "opties": [
+      "1 kB is 1000 bytes, 1 KiB is 1024 bytes",
+      "1 kB is 1024 bytes, 1 KiB is 1000 bytes",
+      "1 kB is 1000 bits, 1 KiB is 1000 bytes",
+      "Er is geen verschil; het zijn twee schrijfwijzen"
+    ],
+    "uitleg": "kB rekent in decimale stappen van 1000, KiB in binaire stappen van 1024. Het verschil loopt op bij MB/MiB en GB/GiB.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "infra-087",
+    "les": "2.3",
+    "kennis": [
+      "IPv4-adressen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Uit hoeveel bits bestaat een IPv4-adres, en hoe schrijf je het?",
+    "opties": [
+      "32 bits: vier getallen van 0 tot en met 255 met punten ertussen",
+      "32 bits: acht hexadecimale groepen met dubbele punten ertussen",
+      "48 bits: zes hexadecimale paren",
+      "128 bits: vier getallen van 0 tot en met 255 met punten ertussen"
+    ],
+    "uitleg": "Vier bytes, dus 32 bits. Zes hexadecimale paren is een MAC-adres; 128 bits is IPv6.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "infra-088",
+    "les": "2.3",
+    "kennis": [
+      "IPv4-adressen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarvoor dient de TTL in de header van een IP-pakket?",
+    "opties": [
+      "Elk apparaat onderweg trekt er 1 af; bij 0 wordt het pakket weggegooid, zodat het niet eindeloos rondgaat",
+      "Hij geeft aan binnen hoeveel seconden het pakket moet aankomen",
+      "Hij telt hoe vaak het pakket opnieuw verstuurd is",
+      "Hij geeft de volgorde van het pakket binnen het bericht aan"
+    ],
+    "uitleg": "De TTL voorkomt dat een pakket bij een routeringsfout blijft rondcirkelen. Volgorde bewaken gebeurt een laag hoger, met de volgnummers van TCP.",
+    "bron": "Reader, §2.3, figuur 32"
+  },
+  {
+    "id": "infra-089",
+    "les": "2.3",
+    "kennis": [
+      "IPv4-adressen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een IPv4-adres bestaat uit een netwerkdeel en een hostdeel. Wat geldt voor het netwerkdeel?",
+    "opties": [
+      "Het staat links en is voor alle apparaten in hetzelfde netwerk gelijk",
+      "Het staat rechts en is uniek per apparaat",
+      "Het is altijd het eerste van de vier getallen",
+      "Het is vastgelegd door de fabrikant van de netwerkkaart"
+    ],
+    "uitleg": "Links het netwerk (voor iedereen in dat netwerk gelijk), rechts de host (uniek). Waar de grens ligt, bepaalt het subnetmasker.",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "infra-090",
+    "les": "2.3",
+    "kennis": [
+      "IPv6"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarin verschilt een IPv6-adres van een IPv4-adres?",
+    "opties": [
+      "128 bits in acht hexadecimale groepen, tegenover 32 bits in vier decimale getallen",
+      "64 bits in acht hexadecimale groepen, tegenover 32 bits in vier decimale getallen",
+      "128 bits in zes hexadecimale paren, tegenover 48 bits in vier decimale getallen",
+      "128 bits in acht decimale getallen, tegenover 32 bits in vier hexadecimale groepen"
+    ],
+    "uitleg": "IPv6 heeft 128 bits: acht groepen van vier hexadecimale cijfers met dubbele punten ertussen. Het is ontworpen omdat de IPv4-adressen opraken.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "infra-091",
+    "les": "2.3",
+    "kennis": [
+      "IPv6"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is de kortste juiste schrijfwijze van 2001:0db8:0000:0000:0000:0000:0042:0001?",
+    "opties": [
+      "2001:db8::42:1",
+      "2001:db8:42:1",
+      "21:db8::42:1",
+      "2001:0db8::0042:0001"
+    ],
+    "uitleg": "Voorloopnullen mogen weg en één reeks nulgroepen wordt ::. Nullen midden in of aan het eind van een groep (2001) blijven staan; zonder :: is niet te zien dat er groepen zijn weggelaten.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "infra-092",
+    "les": "2.3",
+    "kennis": [
+      "IPv6"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom mag je :: in een IPv6-adres maar één keer gebruiken?",
+    "opties": [
+      "Anders is niet meer te zien hoeveel nulgroepen op welke plek horen",
+      "Anders wordt het adres langer dan 128 bits",
+      "Anders lijkt het op een MAC-adres",
+      "Omdat :: gereserveerd is voor het loopbackadres"
+    ],
+    "uitleg": "Bij één :: kun je uitrekenen hoeveel groepen ontbreken. Bij twee weet je niet hoe je de ontbrekende groepen moet verdelen.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "infra-093",
+    "les": "2.4",
+    "kennis": [
+      "Routering"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is het verschil tussen verbindingsgeoriënteerd en verbindingsloos routeren?",
+    "opties": [
+      "Verbindingsgeoriënteerd: één vaste route voor alle pakketten; verbindingsloos: elk pakket zijn eigen route",
+      "Verbindingsgeoriënteerd: via een kabel; verbindingsloos: draadloos",
+      "Verbindingsgeoriënteerd: met TCP; verbindingsloos: zonder IP-adressen",
+      "Verbindingsgeoriënteerd: binnen één netwerk; verbindingsloos: tussen netwerken"
+    ],
+    "uitleg": "Een vaste route (virtueel circuit) is eenvoudig, maar valt weg als één schakel uitvalt. Het internet werkt verbindingsloos, met datagramroutering.",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "infra-094",
+    "les": "2.4",
+    "kennis": [
+      "Routering"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is een voordeel van verbindingsloos routeren, zoals op het internet?",
+    "opties": [
+      "Een verbroken of drukke route wordt opgevangen, want elk pakket kan een andere weg nemen",
+      "Alle pakketten komen gegarandeerd in volgorde aan",
+      "Routers hebben geen routeringstabel nodig",
+      "Het is eenvoudiger dan een vaste route"
+    ],
+    "uitleg": "Het nadeel is juist dat het complexer is en dat pakketten door elkaar kunnen aankomen. In volgorde aankomen is het sterke punt van een vaste route.",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "infra-095",
+    "les": "2.4",
+    "kennis": [
+      "Routering"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een pakket voor 10.1.2.200 komt bij een router. Welke regel uit de routeringstabel wordt gebruikt?",
+    "code": "10.1.0.0    /16  -> uitgang A\n10.1.2.0    /24  -> uitgang B\n10.1.2.128  /25  -> uitgang C\ndefault          -> uitgang D",
+    "opties": [
+      "10.1.2.128 /25, uitgang C",
+      "10.1.0.0 /16, uitgang A",
+      "10.1.2.0 /24, uitgang B",
+      "De default, uitgang D"
+    ],
+    "uitleg": "Alle drie de regels passen (200 ligt in 128–255), maar de meest precieze wint: het masker met de meeste enen. Niet de eerste passende regel, en de default alleen als niets past.",
+    "bron": "Reader, §2.4, figuur 33"
+  },
+  {
+    "id": "infra-096",
+    "les": "2.4",
+    "kennis": [
+      "Routering"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat doet een router met een pakket waarvan het doeladres bij geen enkele regel in de routeringstabel past?",
+    "opties": [
+      "Hij stuurt het naar de default-uitgang",
+      "Hij stuurt het terug naar de afzender",
+      "Hij stuurt het naar alle uitgangen tegelijk",
+      "Hij stuurt een ARP-verzoek naar het doeladres"
+    ],
+    "uitleg": "De default-route vangt alles op wat nergens past. Ontbreekt die, dan verdwijnt het pakket.",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "infra-097",
+    "les": "2.4",
+    "kennis": [
+      "Routering"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarvoor dienen protocollen als RIP, OSPF en EIGRP?",
+    "opties": [
+      "Routers wisselen er hun routeringstabellen mee uit met buurrouters",
+      "Ze vertalen namen naar IP-adressen",
+      "Ze zoeken het MAC-adres bij een IP-adres",
+      "Ze versleutelen het verkeer tussen routers"
+    ],
+    "uitleg": "Het zijn routeringsprotocollen: zo leren routers welke groepen adressen via welke buur bereikbaar zijn. Namen vertalen is DNS, MAC-adressen zoeken is ARP.",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "infra-098",
+    "les": "2.4",
+    "kennis": [
+      "Routering"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe bepaalt een router of een doeladres bij een regel in de routeringstabel past?",
+    "opties": [
+      "Hij vergelijkt alleen de bits waar in het subnetmasker een 1 staat",
+      "Hij vergelijkt het hele adres, alle 32 bits",
+      "Hij vergelijkt alleen het eerste van de vier getallen",
+      "Hij vergelijkt het MAC-adres van de ontvanger"
+    ],
+    "uitleg": "De enen in het masker geven het netwerkdeel aan; alleen dat deel moet overeenkomen. Routers houden groepen adressen bij, geen losse adressen.",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "infra-099",
+    "les": "2.4",
+    "kennis": [
+      "IP-adresklassen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Tot welke klasse hoort het adres 172.20.5.1, en hoeveel netwerkbits heeft die klasse?",
+    "opties": [
+      "Klasse B, 16 netwerkbits",
+      "Klasse A, 8 netwerkbits",
+      "Klasse C, 24 netwerkbits",
+      "Klasse B, 24 netwerkbits"
+    ],
+    "uitleg": "Je herkent de klasse aan het eerste getal: 128–191 is klasse B, met 16 bits voor het netwerk en 16 voor de host.",
+    "bron": "Reader, §2.4, figuur 35"
+  },
+  {
+    "id": "infra-100",
+    "les": "2.4",
+    "kennis": [
+      "IP-adresklassen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk van deze adressen ligt in een privébereik?",
+    "opties": [
+      "192.168.10.5",
+      "172.32.0.1",
+      "11.0.0.1",
+      "193.168.1.1"
+    ],
+    "uitleg": "De privébereiken zijn 10.x.x.x, 172.16 tot en met 172.31, en 192.168.x.x. 172.32 valt er net buiten.",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "infra-101",
+    "les": "2.4",
+    "kennis": [
+      "IP-adresklassen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een webserver die vanaf het internet bereikbaar moet zijn, krijgt alleen het adres 10.0.5.20. Waarom werkt dat niet?",
+    "opties": [
+      "Privéadressen zijn niet uniek en worden op het internet niet gerouteerd",
+      "Het adres ligt in het loopbackbereik",
+      "Het is een broadcastadres",
+      "Klasse A-adressen zijn alleen voor multicast"
+    ],
+    "uitleg": "10.x.x.x is een privébereik voor gebruik binnen een organisatie. Loopback is 127.x.x.x; multicast is klasse D.",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "infra-102",
+    "les": "2.4",
+    "kennis": [
+      "IP-adresklassen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarvoor wordt het adres 127.0.0.1 gebruikt?",
+    "opties": [
+      "Loopback: het apparaat zelf (localhost)",
+      "Broadcast: iedereen in het netwerk",
+      "De default gateway van een thuisnetwerk",
+      "Een privéadres voor intern gebruik"
+    ],
+    "uitleg": "Het hele bereik 127.x.x.x is gereserveerd voor loopback. Het broadcastadres voor iedereen is 255.255.255.255.",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "infra-103",
+    "les": "2.4",
+    "kennis": [
+      "Subnetten en CIDR"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Hoeveel adressen zijn in een /24-subnet bruikbaar voor hosts, en waarom niet alle 256?",
+    "opties": [
+      "254: het netwerkadres en het broadcastadres vallen af",
+      "255: alleen het broadcastadres valt af",
+      "256: alle adressen zijn bruikbaar",
+      "253: netwerkadres, broadcastadres en gateway vallen af"
+    ],
+    "uitleg": "Het adres met alle hostbits 0 is het netwerkadres, dat met alle hostbits 1 het broadcastadres. De gateway gebruikt gewoon een van de 254 hostadressen.",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "infra-104",
+    "les": "2.4",
+    "kennis": [
+      "Subnetten en CIDR"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Een segment heeft 40 apparaten. Wat is het kleinste subnet waar ze in passen?",
+    "opties": [
+      "/26 (62 bruikbare adressen)",
+      "/27 (30 bruikbare adressen)",
+      "/25 (126 bruikbare adressen)",
+      "/24 (254 bruikbare adressen)"
+    ],
+    "uitleg": "40 + 2 = 42; de kleinste macht van 2 daarboven is 64, dus 6 hostbits en 32 − 6 = /26. Een /27 heeft maar 30 bruikbare adressen.",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "infra-105",
+    "les": "2.4",
+    "kennis": [
+      "Subnetten en CIDR"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat is het broadcastadres van het subnet 10.20.30.0 /24?",
+    "opties": [
+      "10.20.30.255",
+      "10.20.30.0",
+      "10.20.30.254",
+      "10.20.255.255"
+    ],
+    "uitleg": "Bij het broadcastadres staan alle hostbits op 1; bij /24 is dat het laatste getal: 255. 10.20.30.0 is het netwerkadres, .254 de laatste host.",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "infra-106",
+    "les": "2.4",
+    "kennis": [
+      "Subnetten en CIDR"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Welke CIDR-notatie hoort bij het subnetmasker 255.255.255.128?",
+    "opties": [
+      "/25",
+      "/24",
+      "/26",
+      "/28"
+    ],
+    "uitleg": "Drie keer 255 is 24 enen; 128 is binair 10000000, dus één 1 erbij: 25 netwerkbits.",
+    "bron": "Reader, §2.4, figuur 37"
+  },
+  {
+    "id": "infra-107",
+    "les": "2.4",
+    "kennis": [
+      "Subnetten en CIDR"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat betekent het getal achter de schuine streep in 73.14.0.0 /16?",
+    "opties": [
+      "Het aantal bits van het adres dat het netwerk aanduidt",
+      "Het aantal bits van het adres dat de host aanduidt",
+      "Het aantal subnetten waarin het bereik verdeeld is",
+      "Het aantal hosts dat in het netwerk past"
+    ],
+    "uitleg": "CIDR noteert het aantal netwerkbits. Bij /16 blijven er 32 − 16 = 16 hostbits over.",
+    "bron": "Reader, §2.4, figuur 37"
+  },
+  {
+    "id": "infra-108",
+    "les": "2.4",
+    "kennis": [
+      "Subnetten en CIDR"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "In een IP-plan krijgen twee segmenten subnetten die elkaar overlappen. Wat is het probleem?",
+    "opties": [
+      "Een router weet niet in welk segment een adres uit het overlappende deel hoort",
+      "De segmenten hebben daardoor geen broadcastadres meer",
+      "De apparaten krijgen daardoor hetzelfde MAC-adres",
+      "Het subnetmasker wordt daardoor ongeldig"
+    ],
+    "uitleg": "Routeren gaat op netwerkdeel; elk adres moet bij precies één subnet horen. Daarom controleer je een IP-plan op overlap.",
+    "bron": "Reader, §2.4"
+  }
+]

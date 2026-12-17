@@ -1,0 +1,1423 @@
+[
+  {
+    "id": "org-108",
+    "les": "2.1",
+    "kennis": [
+      "BPMN"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waarmee begint elk BPMN-proces, en wat stelt dat voor?",
+    "opties": [
+      "Met een startevent: de trigger van het proces",
+      "Met een taak: de eerste activiteit",
+      "Met een gateway: de eerste keuze",
+      "Met een pool: de eerste actor"
+    ],
+    "uitleg": "Je bepaalt eerst de trigger. Die wordt het startevent, waaruit één sequence flow vertrekt.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-109",
+    "les": "2.1",
+    "kennis": [
+      "BPMN"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Hoe heet de pijl die taken binnen een proces met elkaar verbindt?",
+    "opties": [
+      "Sequence flow",
+      "Message flow",
+      "Associatie",
+      "Data flow"
+    ],
+    "uitleg": "De sequence flow geeft de volgorde binnen een pool aan. Tussen pools gebruik je een message flow.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-110",
+    "les": "2.1",
+    "kennis": [
+      "BPMN"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Twee stromen komen samen vóór dezelfde taak. Wat doe je volgens de reader?",
+    "opties": [
+      "Je voegt ze eerst samen met een gateway, want een activiteit heeft maar één inkomende sequence flow",
+      "Je laat beide pijlen rechtstreeks op de taak uitkomen",
+      "Je tekent de taak twee keer",
+      "Je verwijdert één van de twee stromen"
+    ],
+    "uitleg": "Een activiteit heeft slechts één inkomende sequence flow. Samenkomende stromen voeg je samen met een gateway.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-111",
+    "les": "2.1",
+    "kennis": [
+      "BPMN"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waarom klap je een subproces in (collapsed)?",
+    "opties": [
+      "Om overzicht te houden en de focus op het hoofdproces te leggen",
+      "Omdat een subproces geen start- en eindevent mag hebben",
+      "Omdat de taken erin niet belangrijk zijn",
+      "Omdat een ingeklapt subproces sneller wordt uitgevoerd"
+    ],
+    "uitleg": "Een subproces bundelt taken en beperkt het detailniveau. Het heeft zelf altijd een start- en een eindevent.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-112",
+    "les": "2.1",
+    "kennis": [
+      "BPMN"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waarmee komen de taken in een BPMN-model op hoofdlijnen overeen?",
+    "opties": [
+      "Met de use cases uit een use-casediagram",
+      "Met de attributen uit een domeinmodel",
+      "Met de rijen uit een relatiematrix",
+      "Met de risico's uit een risicomatrix"
+    ],
+    "uitleg": "Op hoofdlijnen zijn de taken de use cases. De actoren uit het use-casediagram worden later de pools.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-113",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Gateways"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bekijk het proces. Wat gebeurt er nadat Task A klaar is?",
+    "opties": [
+      "Task B en Task C worden allebei gestart",
+      "Alleen Task B of alleen Task C wordt gestart",
+      "Het proces wacht op een bericht",
+      "Eerst Task C en pas daarna Task B, in vaste volgorde"
+    ],
+    "uitleg": "De gateway met het plusteken is een parallel gateway: alle uitgaande stromen worden tegelijk geactiveerd.",
+    "beeld": "gateway-parallel.png",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-114",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Gateways"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bekijk het proces. Wanneer gaat het proces na de tweede gateway door naar het eindevent?",
+    "opties": [
+      "Zodra Task B én Task C allebei klaar zijn",
+      "Zodra de eerste van de twee taken klaar is",
+      "Na een vaste wachttijd",
+      "Zodra Task A opnieuw is uitgevoerd"
+    ],
+    "uitleg": "Bij samenkomen wacht een parallel gateway tot alle inkomende stromen binnen zijn.",
+    "beeld": "gateway-parallel.png",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-115",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Gateways"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bekijk het proces. De waarde na Task A is 850. Welke taken worden uitgevoerd?",
+    "opties": [
+      "Task B en Task C",
+      "Alleen Task B",
+      "Alleen Task C",
+      "Geen van beide"
+    ],
+    "uitleg": "De gateway met de cirkel is een inclusive gateway. 850 valt in 200-900 én in >800, dus beide takken worden geactiveerd.",
+    "beeld": "gateway-inclusive.png",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-116",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Gateways"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bekijk het proces. Waaraan herken je de inclusive gateway, en wat mag daar wat bij een exclusive gateway niet mag?",
+    "opties": [
+      "Aan de cirkel in de ruit; de voorwaarden van de takken mogen overlappen",
+      "Aan het plusteken in de ruit; alle takken worden altijd gestart",
+      "Aan de lege ruit; er wordt precies één tak gekozen",
+      "Aan het vijfhoekje in de ruit; een gebeurtenis bepaalt de route"
+    ],
+    "uitleg": "Bij een inclusive gateway (OR) kunnen één of meer takken tegelijk gelden. Bij samenkomen wacht hij op alle geactiveerde stromen.",
+    "beeld": "gateway-inclusive.png",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-117",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Gateways"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bekijk het proces. Wat bepaalt na Task A of Task B of Task C wordt uitgevoerd?",
+    "opties": [
+      "Welke gebeurtenis het eerst optreedt: het wordt maandagochtend of de nieuwsbrief komt binnen",
+      "De gegevens die na Task A bekend zijn",
+      "De volgorde waarin de taken getekend zijn",
+      "Niets: beide taken worden altijd uitgevoerd"
+    ],
+    "uitleg": "Dit is een event-based gateway, gevolgd door intermediate events. Het event dat optreedt bepaalt de route; de andere stroom vervalt.",
+    "beeld": "gateway-event.png",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-118",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Gateways"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bekijk het proces. Met welk soort gateway is de event-based gateway hier afgesloten?",
+    "opties": [
+      "Een exclusive gateway",
+      "Een parallel gateway",
+      "Een inclusive gateway",
+      "Een tweede event-based gateway"
+    ],
+    "uitleg": "Omdat er maar één van de stromen doorloopt, sluit je een event-based gateway af met een exclusive gateway.",
+    "beeld": "gateway-event.png",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-119",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Gateways"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat is het verschil tussen een data-based en een event-based gateway?",
+    "opties": [
+      "Bij data-based bepalen de gegevens die op dat moment bekend zijn de route; bij event-based een gebeurtenis",
+      "Bij data-based worden alle takken gestart; bij event-based precies één",
+      "Bij data-based staat de gateway in een pool; bij event-based erbuiten",
+      "Er is geen verschil"
+    ],
+    "uitleg": "Exclusive en inclusive gateways kiezen op bekende data. Een event-based gateway wacht af wat er gebeurt.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-120",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Gateways"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Hoe gebruik je gateways om de syntax van een procesdiagram te controleren?",
+    "opties": [
+      "Het type waarmee je splitst is meestal ook het type waarmee je samenvoegt",
+      "Elke gateway moet precies drie uitgaande stromen hebben",
+      "Na elke gateway hoort een eindevent te staan",
+      "Een diagram mag maar één gateway bevatten"
+    ],
+    "uitleg": "Splitsen en samenvoegen gebeurt in de meeste gevallen met hetzelfde gateway-type. Dat patroon helpt bij het valideren.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-121",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Gateways"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Na een keuring is een attractie óf goedgekeurd óf afgekeurd, nooit allebei. Welke gateway modelleert deze keuze?",
+    "opties": [
+      "Exclusive gateway",
+      "Parallel gateway",
+      "Inclusive gateway",
+      "Event-based gateway"
+    ],
+    "uitleg": "Er is precies één uitkomst mogelijk op basis van bekende gegevens. Dat is de exclusive gateway (XOR).",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-122",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Events"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bekijk het proces. Wat gebeurt er in de middelste stroom, bij een waarde kleiner dan 200?",
+    "opties": [
+      "Het proces wacht vijf werkdagen en gaat dan verder",
+      "Het proces stopt na vijf werkdagen",
+      "Het proces wacht op een bericht",
+      "Taak B wordt vijf dagen lang uitgevoerd"
+    ],
+    "uitleg": "Het klokje met twee ringen is een intermediate timer event: het proces wacht een bepaalde tijd.",
+    "beeld": "intermediate-events.png",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-123",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Events"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bekijk het proces. Waarop wacht de onderste stroom nadat Taak B klaar is?",
+    "opties": [
+      "Op een ontvangen bericht",
+      "Op het verstrijken van vijf werkdagen",
+      "Op het einde van Taak C",
+      "Nergens op; de stroom gaat direct door"
+    ],
+    "uitleg": "De envelop met twee ringen is een intermediate message event: het proces gaat pas verder na ontvangst van een bericht.",
+    "beeld": "intermediate-events.png",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-124",
+    "les": "2.1",
+    "kennis": [
+      "BPMN - Events"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waaraan zie je in BPMN of een event tijdens het proces plaatsvindt, en niet aan het begin of eind?",
+    "opties": [
+      "Aan de twee ringen",
+      "Aan de groene kleur",
+      "Aan de rode kleur",
+      "Aan de ruitvorm"
+    ],
+    "uitleg": "Start- en eindevents hebben één ring. Intermediate events, die tijdens het proces optreden, hebben er twee.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "org-125",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Pools en swimlanes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bekijk de figuur. Wat stelt een lane binnen de pool voor?",
+    "opties": [
+      "Een actor binnen de pool, zoals een afdeling, rol of functie",
+      "Een andere organisatie",
+      "Een subproces",
+      "Een opslagplaats voor gegevens"
+    ],
+    "uitleg": "Een pool is de verantwoordelijke voor het proces. De lanes verdelen de activiteiten over actoren daarbinnen.",
+    "beeld": "pool-lanes.png",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-126",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Pools en swimlanes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Twee afdelingen van hetzelfde bedrijf zitten in verschillende steden. Hoe mag je ze volgens de reader modelleren?",
+    "opties": [
+      "Als aparte pools, omdat ze fysiek van elkaar gescheiden zijn",
+      "Altijd als lanes in één pool, omdat het één bedrijf is",
+      "Als één taak in één lane",
+      "Als twee gateways"
+    ],
+    "uitleg": "Een eigen pool krijg je bij een andere organisatie of bij fysieke scheiding, zoals verschillende plaatsen.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-127",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Pools en swimlanes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waarom is een proces op hoofdlijnen vaak niet genoeg voor werkinstructies?",
+    "opties": [
+      "Omdat je niet ziet wie welke activiteit uitvoert",
+      "Omdat er geen startevent in staat",
+      "Omdat er geen taken in staan",
+      "Omdat het te veel details bevat"
+    ],
+    "uitleg": "In detail ontwerp je met pools en swimlanes. Die laten zien wie wat doet en hoe actoren samenwerken.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-128",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Pools en swimlanes",
+      "Use-casediagram"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Hoe kom je van een use-casediagram tot de pools in BPMN?",
+    "opties": [
+      "De actoren uit het use-casediagram worden de pools",
+      "De use cases worden de pools",
+      "De systeemgrens wordt een gateway",
+      "De associaties worden message flows"
+    ],
+    "uitleg": "De reader zegt: draai het use-casediagram een kwartslag en vertaal de actoren naar pools.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-129",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Pools en swimlanes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bekijk de figuur. Waarom is de pool Patiënt leeg?",
+    "opties": [
+      "Het is een black box: je hoeft alleen te weten wat de patiënt aanlevert en ontvangt",
+      "De patiënt doet niets in dit proces",
+      "Het model is nog niet af",
+      "De patiënt hoort bij de huisartsenpost"
+    ],
+    "uitleg": "Van een black box werk je het proces niet uit. De focus ligt op de pool die wel is uitgewerkt.",
+    "beeld": "blackbox.png",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-130",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Pools en swimlanes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bekijk de figuur. Wat stellen de gestippelde pijlen tussen de twee pools voor?",
+    "opties": [
+      "Message flows: berichten tussen de huisartsenpost en de patiënt",
+      "Sequence flows: de volgorde van de taken",
+      "Associaties met een data store",
+      "Boundary events"
+    ],
+    "uitleg": "Tussen pools loopt nooit een sequence flow. Informatie-uitwisseling tussen pools teken je als message flow.",
+    "beeld": "blackbox.png",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-131",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Events"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Een proces start doordat er een bestelling van een klant binnenkomt. Welk event gebruik je?",
+    "opties": [
+      "Een message start event",
+      "Een timer start event",
+      "Een send message eindevent",
+      "Een error boundary event"
+    ],
+    "uitleg": "Een message start event start het proces nadat er iets ontvangen is van een andere actor.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-132",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Events"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bekijk het proces. Tijdens Aansturen komt een bericht binnen. Wat gebeurt er?",
+    "opties": [
+      "Aansturen wordt afgebroken en Bijwerken to-do-lijst start",
+      "Aansturen loopt door en Bijwerken to-do-lijst start ernaast",
+      "Het hele proces stopt",
+      "Er gebeurt niets tot Aansturen klaar is"
+    ],
+    "uitleg": "Het boundary event op Aansturen heeft een doorgetrokken rand en is dus interrupting.",
+    "beeld": "boundary-bericht.png",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-133",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Events"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bekijk het proces. Tijdens Voorbereiden werkzaamheden komt een bericht binnen. Wat gebeurt er?",
+    "opties": [
+      "Voorbereiden werkzaamheden loopt door en Uitvoeren opdracht wordt gestart",
+      "Voorbereiden werkzaamheden wordt afgebroken",
+      "Het proces gaat direct naar Aansturen",
+      "Het proces eindigt"
+    ],
+    "uitleg": "Dit boundary event heeft een gestreepte rand en is non-interrupting: de taak wordt niet afgebroken.",
+    "beeld": "boundary-bericht.png",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-134",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Events"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bekijk het pizzaproces. Het bereiden duurt langer dan 45 minuten. Wat gebeurt er?",
+    "opties": [
+      "De klant krijgt een drankje aangeboden en het bereiden gaat gewoon door",
+      "Het bereiden wordt gestopt en de klant krijgt een drankje",
+      "Het proces begint opnieuw bij inkopen",
+      "Er wordt 112 gebeld"
+    ],
+    "uitleg": "Het timer boundary event heeft een gestreepte rand en is dus non-interrupting.",
+    "beeld": "boundary-pizza.png",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-135",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Events"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bekijk het proces. Tijdens het snijden van ingrediënten gaat er iets mis. Welk event vangt dat op, en met welk gevolg?",
+    "opties": [
+      "Een error boundary event: het snijden wordt onderbroken en er wordt 112 gebeld",
+      "Een timer boundary event: het snijden gaat door",
+      "Een message start event: er start een nieuw proces",
+      "Een parallel gateway: beide paden worden gevolgd"
+    ],
+    "uitleg": "Een error boundary event is interrupting. Het proces eindigt dan niet op het happy path.",
+    "beeld": "boundary-fout.png",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-136",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Events"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Een taak mag hooguit twee uur duren; daarna moet hij worden afgebroken. Welk event gebruik je?",
+    "opties": [
+      "Een interrupting timer boundary event",
+      "Een non-interrupting timer boundary event",
+      "Een intermediate timer event na de taak",
+      "Een error boundary event"
+    ],
+    "uitleg": "Een interrupting timer boundary event geeft een maximale doorlooptijd voor een activiteit.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-137",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Events"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waarvoor dient een escalation boundary event?",
+    "opties": [
+      "Om een escalatie uit een subproces op te vangen en in het hoofdproces af te handelen",
+      "Om een taak na een vaste tijd af te breken",
+      "Om een bericht naar een andere pool te sturen",
+      "Om het proces te starten"
+    ],
+    "uitleg": "Een escalatie die in een subproces ontstaat, pak je met dit event op in het hoofdproces.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-138",
+    "les": "2.2",
+    "kennis": [
+      "BPMN - Events"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat is het verschil tussen een throw-event en een catch-event?",
+    "opties": [
+      "Een throw-event verstuurt of veroorzaakt iets; een catch-event wacht op iets en ontvangt het",
+      "Een throw-event staat aan het begin; een catch-event aan het eind",
+      "Een throw-event breekt een taak af; een catch-event niet",
+      "Er is geen verschil"
+    ],
+    "uitleg": "Catch is ontvangend, throw is werpend. Daarom is een startevent nooit throw en een eindevent nooit catch.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-139",
+    "les": "2.2",
+    "kennis": [
+      "Functiescheiding"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarvoor dient controletechnische functiescheiding?",
+    "opties": [
+      "Om te voorkomen dat één actor zonder controle fouten kan maken of waarden kan laten verdwijnen",
+      "Om elke medewerker precies even veel werk te geven",
+      "Om het aantal afdelingen te verkleinen",
+      "Om processen sneller te laten verlopen"
+    ],
+    "uitleg": "De activiteiten worden zo verdeeld dat onjuiste beslissingen, juridische conflicten en het ten onrechte verlaten van waarden worden ingeperkt.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-140",
+    "les": "2.2",
+    "kennis": [
+      "Functiescheiding"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke categorie van functiescheiding heeft de bevoegdheid om opdrachten te geven en verplichtingen aan te gaan?",
+    "opties": [
+      "Beschikkend",
+      "Bewarend",
+      "Registrerend",
+      "Uitvoerend"
+    ],
+    "uitleg": "Beschikken is opdrachten en machtigingen geven, verplichtingen aangaan en kwijting geven. Voorbeelden zijn inkoop en verkoop.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-141",
+    "les": "2.2",
+    "kennis": [
+      "Functiescheiding"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "De administratie vergelijkt het aantal op de inkoopfactuur met het aantal dat de magazijnmeester heeft ontvangen. Welke categorie is dit?",
+    "opties": [
+      "Controlerend",
+      "Registrerend",
+      "Bewarend",
+      "Beschikkend"
+    ],
+    "uitleg": "De controlerende functionaris vergelijkt informatie uit onafhankelijke bronnen en stelt het verband vast.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-142",
+    "les": "2.2",
+    "kennis": [
+      "Functiescheiding"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een medewerker loopt zijn eigen werk nog een keer na. Telt dat als controleren in de zin van functiescheiding?",
+    "opties": [
+      "Nee, zelfcontrole valt niet onder controleren",
+      "Ja, elke controle telt",
+      "Ja, mits hij het vastlegt",
+      "Alleen bij beschikkende taken"
+    ],
+    "uitleg": "Controle moet door een ander gebeuren. Wie zijn eigen werk controleert, is niet onafhankelijk.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-143",
+    "les": "2.2",
+    "kennis": [
+      "Functiescheiding"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bekijk het inkoopproces. Wat is het risico van deze inrichting?",
+    "opties": [
+      "Eén functionaris bestelt, ontvangt en registreert, dus niemand controleert hem",
+      "Het proces heeft geen startevent",
+      "De inkoper heeft te weinig werk",
+      "Het proces loopt over twee pools"
+    ],
+    "uitleg": "De inkoper heeft de beschikkende, bewarende en registrerende taak. In het geoptimaliseerde proces zijn die verdeeld over inkoper, magazijnmedewerker en administratie.",
+    "beeld": "inkoopproces.png",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-144",
+    "les": "2.2",
+    "kennis": [
+      "Functiescheiding"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat staat er in de rijen en kolommen van een relatiematrix?",
+    "opties": [
+      "In de rijen de activiteiten of processen, in de kolommen de actoren",
+      "In de rijen de risico's, in de kolommen de kans en impact",
+      "In de rijen de stakeholders, in de kolommen belang en invloed",
+      "In de rijen de kosten, in de kolommen de baten"
+    ],
+    "uitleg": "Op elk kruispunt noteer je het type taak met een letter: u, r, w, c of b.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-145",
+    "les": "2.2",
+    "kennis": [
+      "Functiescheiding"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke letter noteer je in een relatiematrix voor een bewarende taak?",
+    "opties": [
+      "w",
+      "b",
+      "r",
+      "c"
+    ],
+    "uitleg": "De b is van beschikken. Bewaren krijgt daarom de w; verder u (uitvoeren), r (registreren) en c (controleren).",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-146",
+    "les": "2.2",
+    "kennis": [
+      "Functiescheiding"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is secundaire functiescheiding?",
+    "opties": [
+      "Taken die bij één afdeling horen verdelen over verschillende functionarissen binnen die afdeling",
+      "Functiescheiding die pas na een fout wordt ingevoerd",
+      "Functiescheiding tussen twee verschillende bedrijven",
+      "Het samenvoegen van registreren en controleren"
+    ],
+    "uitleg": "Als functievermenging onvermijdelijk is, verdeel je de taken binnen de afdeling over verschillende mensen.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-147",
+    "les": "2.2",
+    "kennis": [
+      "Functiescheiding"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Hoe hoort de inventarisatie van een magazijn volgens de regels voor bewarende taken te gebeuren?",
+    "opties": [
+      "Door een onafhankelijke functionaris, bij voorkeur op een onverwacht moment",
+      "Door de magazijnmeester zelf, op een vast moment",
+      "Door de inkoper, bij elke bestelling",
+      "Alleen bij het opmaken van de jaarrekening"
+    ],
+    "uitleg": "De vaststelling (inventarisatie, kasopname) doet iemand die zelf niet bewaart, liefst onaangekondigd.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "org-148",
+    "les": "2.3",
+    "kennis": [
+      "BPMN - Taaktypes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bekijk de taken. Welk taaktype is Registreren klant, met het poppetje linksboven?",
+    "opties": [
+      "User task: een medewerker voert de taak uit met ondersteuning van de engine",
+      "Manual task: een mens voert de taak uit zonder de engine",
+      "Service task: een externe applicatie wordt aangeroepen",
+      "Script task: een script draait binnen de engine"
+    ],
+    "uitleg": "Het poppetje staat voor de user task, het standaardtype voor werk met menselijke interactie.",
+    "beeld": "taaktypes.png",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-149",
+    "les": "2.3",
+    "kennis": [
+      "BPMN - Taaktypes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bekijk de taken. Welk taaktype is Uitpakken levering, met het handje?",
+    "opties": [
+      "Manual task",
+      "User task",
+      "Receive task",
+      "Business rule task"
+    ],
+    "uitleg": "Het handje staat voor een manuele opdracht: een mens doet het werk zonder ondersteuning van de engine.",
+    "beeld": "taaktypes.png",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-150",
+    "les": "2.3",
+    "kennis": [
+      "BPMN - Taaktypes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bekijk de taken. Welk taaktype is Bereken treinreis, met de tandwielen?",
+    "opties": [
+      "Service task: de taak roept een externe applicatie of webservice aan",
+      "Script task: de taak draait een script binnen de engine",
+      "User task: een medewerker rekent het uit",
+      "Send task: de taak verstuurt een bericht"
+    ],
+    "uitleg": "De tandwielen staan voor de service task. Het script-icoon (het rolletje papier bij Verwerk gegevens) is de script task.",
+    "beeld": "taaktypes.png",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-151",
+    "les": "2.3",
+    "kennis": [
+      "BPMN - Taaktypes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bekijk de taken Stuur uitnodiging en Ontvang aanvraag. Tot welke categorie horen deze twee?",
+    "opties": [
+      "Taken met berichtuitwisseling: een send task en een receive task",
+      "Taken met menselijke interactie",
+      "Taken zonder menselijke interactie binnen de engine",
+      "Business rule tasks"
+    ],
+    "uitleg": "De gevulde envelop is de send task, de open envelop de receive task.",
+    "beeld": "taaktypes.png",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-152",
+    "les": "2.3",
+    "kennis": [
+      "BPMN - Taaktypes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bekijk de taak Bepaal status, met het tabelletje. Wat doet dit taaktype?",
+    "opties": [
+      "Een Business Rule Engine neemt een besluit of voert een controle uit op gegevens",
+      "Een medewerker beslist op gevoel",
+      "Een bericht wordt naar een andere pool gestuurd",
+      "Een extern systeem wordt via een API aangeroepen"
+    ],
+    "uitleg": "Dit is de business rule task, bijvoorbeeld voor de regel dat een bestelling een afleverdatum moet hebben.",
+    "beeld": "taaktypes.png",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-153",
+    "les": "2.3",
+    "kennis": [
+      "BPMN - Taaktypes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waarom geef je in BPMN elke activiteit een taaktype?",
+    "opties": [
+      "Zodat de Business Process Engine weet welke interactie gewenst is en het model geautomatiseerd kan worden",
+      "Zodat het diagram er kleurrijker uitziet",
+      "Zodat elke taak een eigen pool krijgt",
+      "Zodat er geen gateways meer nodig zijn"
+    ],
+    "uitleg": "Met taaktypes maak je een model klaar voor uitvoering in een workflow.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-154",
+    "les": "2.3",
+    "kennis": [
+      "BPMN - Taaktypes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wanneer is een send task afgerond?",
+    "opties": [
+      "Zodra het bericht verstuurd is",
+      "Zodra er antwoord op het bericht is",
+      "Na een vaste wachttijd",
+      "Zodra een medewerker hem afvinkt"
+    ],
+    "uitleg": "Een send task is klaar bij verzenden, een receive task bij ontvangst.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-155",
+    "les": "2.3",
+    "kennis": [
+      "BPMN - Taaktypes",
+      "BPMN - Events"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Je wilt een maximale wachttijd op het ontvangen van een bericht zetten met een boundary event. Waarop kan dat?",
+    "opties": [
+      "Op een receive task, want boundary events kunnen alleen op taken",
+      "Op een receive event, want events kunnen elkaar bevatten",
+      "Op een gateway",
+      "Op een message flow"
+    ],
+    "uitleg": "Bij een send- of receive-event kun je geen boundary events toevoegen, bij een send- of receive-taak wel.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-156",
+    "les": "2.3",
+    "kennis": [
+      "BPMN - Data objecten en data stores"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bekijk de figuur. Wat stelt het cilindervormige symbool tussen de pools voor?",
+    "opties": [
+      "Een data store: opslag die blijft bestaan en door meerdere pools gebruikt wordt",
+      "Een data object: tijdelijke informatie binnen één proces",
+      "Een black box",
+      "Een service task"
+    ],
+    "uitleg": "De cilinder is de data store. Het blad met de omgevouwen hoek rechtsboven is een data object.",
+    "beeld": "data-store.png",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-157",
+    "les": "2.3",
+    "kennis": [
+      "BPMN - Data objecten en data stores"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Een monteur vult tijdens het proces een inspectieformulier in dat aan het eind wordt verwerkt en daarna niet meer nodig is. Hoe modelleer je het formulier?",
+    "opties": [
+      "Als data object",
+      "Als data store",
+      "Als pool",
+      "Als intermediate event"
+    ],
+    "uitleg": "Een data object is tijdelijke informatie tijdens het proces, zoals een document, e-mail of brief.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-158",
+    "les": "2.3",
+    "kennis": [
+      "Processen optimaliseren"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke methode gebruikt gegevens uit event logs om bottlenecks in een proces te ontdekken?",
+    "opties": [
+      "Process mining",
+      "Kaizen",
+      "Lean management",
+      "Brainstormen"
+    ],
+    "uitleg": "Process mining analyseert wat systemen hebben gelogd en laat zien waar het proces in de praktijk vastloopt.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-159",
+    "les": "2.3",
+    "kennis": [
+      "Processen optimaliseren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Waar staat DMAIC voor bij Six Sigma?",
+    "opties": [
+      "Definiëren, meten, analyseren, verbeteren en controleren",
+      "Doen, maken, afstemmen, implementeren en communiceren",
+      "Data, methoden, actoren, informatie en controle",
+      "Divergeren, mindmappen, analyseren, itereren en convergeren"
+    ],
+    "uitleg": "Six Sigma is een datagedreven methode voor minder fouten en betere kwaliteit.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-160",
+    "les": "2.3",
+    "kennis": [
+      "Processen optimaliseren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat is het doel van lean management?",
+    "opties": [
+      "Verspilling elimineren: meer waarde voor de klant met minder middelen",
+      "Zo veel mogelijk voorraad aanhouden",
+      "Elke stap door twee mensen laten controleren",
+      "Alle processen in één keer vervangen"
+    ],
+    "uitleg": "Lean richt zich op het wegnemen van alles wat geen waarde toevoegt.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-161",
+    "les": "2.3",
+    "kennis": [
+      "Processen optimaliseren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Het keuren en het schoonmaken van een attractie gebeuren nu na elkaar, door verschillende teams. Welke optimalisatie uit de reader ligt voor de hand?",
+    "opties": [
+      "De taken parallel uitvoeren",
+      "De taken schrappen",
+      "De taken door één persoon laten doen",
+      "De taken uitbesteden"
+    ],
+    "uitleg": "Veel processen zijn lineair ontworpen. Parallel werken bespaart tijd, vooral als verschillende groepen betrokken zijn.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "org-162",
+    "les": "3.1",
+    "kennis": [
+      "Implementatietraject"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat noemt de reader het moeilijkste deel van procesmanagement?",
+    "opties": [
+      "De implementatie: het nieuwe proces invoeren en mensen ermee laten werken",
+      "Het tekenen van het BPMN-model",
+      "Het schrijven van de business case",
+      "Het kiezen van de software"
+    ],
+    "uitleg": "Het implementatietraject wordt vaak onderschat en soms \"erbij\" gedaan in plaats van als project opgezet.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "org-163",
+    "les": "3.1",
+    "kennis": [
+      "Implementatietraject"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wie zijn volgens de reader de belangrijkste stakeholders bij een implementatie?",
+    "opties": [
+      "De gebruikers",
+      "De leveranciers",
+      "De aandeelhouders",
+      "De concurrenten"
+    ],
+    "uitleg": "Voelen gebruikers de behoefte aan vernieuwing, dan helpt dat de implementatie. Zo niet, dan ontstaat meer weerstand.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "org-164",
+    "les": "3.1",
+    "kennis": [
+      "Implementatietraject"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een leidinggevende plant, instrueert en stelt normen. Welke stijl van leiderschap is dit?",
+    "opties": [
+      "Taakgericht",
+      "Relatiegericht",
+      "Zelfsturend",
+      "Holacratisch"
+    ],
+    "uitleg": "Relatiegericht leiderschap draait om wederzijds vertrouwen en luisteren naar ideeën en gevoelens.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "org-165",
+    "les": "3.1",
+    "kennis": [
+      "Implementatietraject"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke invloed heeft de duur van een interventie op de verandering?",
+    "opties": [
+      "Hoe korter de interventie, hoe eerder de organisatie meedoet",
+      "Hoe langer de interventie, hoe minder weerstand",
+      "De duur heeft geen invloed",
+      "Een interventie moet minimaal een jaar duren"
+    ],
+    "uitleg": "Tijd is een van de factoren die het traject beïnvloeden.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "org-166",
+    "les": "3.1",
+    "kennis": [
+      "Implementatietraject"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "In welke fase van een implementatieproject leg je uit waarom de verandering nodig is en benoem je zo concreet mogelijk de nieuwe werkwijzen?",
+    "opties": [
+      "Inzicht",
+      "Oriëntatie",
+      "Verandering",
+      "Behoud van verandering"
+    ],
+    "uitleg": "Na oriëntatie (nieuwsgierigheid prikkelen) volgt inzicht. Daarna komen acceptatie, verandering en behoud.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "org-167",
+    "les": "3.1",
+    "kennis": [
+      "Implementatietraject"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wanneer is de fase behoud van verandering bereikt?",
+    "opties": [
+      "Als de nieuwe werkzaamheden zijn opgenomen in de dagelijkse routine",
+      "Als het projectplan is goedgekeurd",
+      "Als de eerste training is gegeven",
+      "Als de weerstand het grootst is"
+    ],
+    "uitleg": "Behoud is de laatste fase: het nieuwe werken is gewoon geworden.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "org-168",
+    "les": "3.1",
+    "kennis": [
+      "Veranderkunde"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Waarop richt veranderkunde zich?",
+    "opties": [
+      "Op het begrijpen, plannen en implementeren van veranderingen in organisaties",
+      "Op het tekenen van processen in BPMN",
+      "Op het berekenen van de kosten van een project",
+      "Op het werven van nieuw personeel"
+    ],
+    "uitleg": "Veranderkunde gaat over cultuur, processen, structuren en strategieën, niet alleen over operationele wijzigingen.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "org-169",
+    "les": "3.1",
+    "kennis": [
+      "Veranderkunde"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welk principe van veranderkunde voorkomt misverstanden en vergroot de betrokkenheid?",
+    "opties": [
+      "Communicatie en transparantie over de redenen, de impact en de stappen",
+      "Zo min mogelijk vertellen tot de verandering af is",
+      "Alleen het management informeren",
+      "De verandering in één dag doorvoeren"
+    ],
+    "uitleg": "De vier principes zijn erkenning van de noodzaak, leiderschap en betrokkenheid, communicatie en transparantie, en flexibiliteit.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "org-170",
+    "les": "3.2",
+    "kennis": [
+      "Implementatietraject",
+      "Projectmanagement"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat is een implementatieplan?",
+    "opties": [
+      "Een gedetailleerd document met de stappen om een plan, proces of beleid in te voeren",
+      "Een tekening van het nieuwe proces",
+      "Een lijst met alle medewerkers",
+      "Een overzicht van de kosten en baten"
+    ],
+    "uitleg": "Het implementatieplan is een specifieke versie van een projectplan en zet ideeën om in acties.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "org-171",
+    "les": "3.2",
+    "kennis": [
+      "Projectmanagement"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Welke activiteiten beschrijft een implementatieplan onder meer?",
+    "opties": [
+      "Opleidingen, gebruikershandleidingen, migratie van systemen en het inrichten van beheer",
+      "Het ontwerp van het logo en de huisstijl",
+      "De jaarrekening van de organisatie",
+      "De functioneringsgesprekken van het team"
+    ],
+    "uitleg": "Het plan beschrijft alles wat nodig is om de opgeleverde oplossing in de organisatie in te passen.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "org-172",
+    "les": "3.2",
+    "kennis": [
+      "Projectmanagement"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wat is projectmanagement?",
+    "opties": [
+      "Het plannen, organiseren, coördineren en beheren van een project, zodat het binnen tijd, budget en specificaties klaar is",
+      "Het uitvoeren van de dagelijkse werkzaamheden",
+      "Het controleren van de administratie",
+      "Het schrijven van de software"
+    ],
+    "uitleg": "Projectmanagement omvat ook middelen toewijzen, voortgang bewaken, risico's beheren en communiceren met belanghebbenden.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "org-173",
+    "les": "3.2",
+    "kennis": [
+      "Risicoanalyse"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Bekijk de risicomatrix. Een risico heeft een hoge kans en grote gevolgen. Hoe wordt het geclassificeerd?",
+    "opties": [
+      "Extreem hoog",
+      "Hoog",
+      "Gemiddeld",
+      "Verwaarloosbaar"
+    ],
+    "uitleg": "Rechtsboven in de matrix komen hoge kans en grote gevolgen samen. Zulke risico's krijgen de hoogste prioriteit.",
+    "beeld": "risicomatrix.png",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "org-174",
+    "les": "3.2",
+    "kennis": [
+      "Risicoanalyse"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Bekijk de risicomatrix. Een risico heeft een lage kans, maar grote gevolgen. Hoe wordt het geclassificeerd?",
+    "opties": [
+      "Gemiddeld",
+      "Laag",
+      "Hoog",
+      "Extreem hoog"
+    ],
+    "uitleg": "Rechtsonder staat Gemiddeld. Een kleine kans kan een risico dus niet zomaar verwaarloosbaar maken als de gevolgen groot zijn.",
+    "beeld": "risicomatrix.png",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "org-175",
+    "les": "3.2",
+    "kennis": [
+      "Risicoanalyse"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "In welke volgorde doorloop je een risicoanalyse?",
+    "opties": [
+      "Identificeren, kwalificeren op kans en impact, mitigeren",
+      "Mitigeren, identificeren, kwalificeren",
+      "Kwalificeren, mitigeren, identificeren",
+      "Accepteren, overdragen, vermijden"
+    ],
+    "uitleg": "Je brengt de risico's in kaart, prioriteert ze en ontwikkelt daarna tegenmaatregelen.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "org-176",
+    "les": "3.2",
+    "kennis": [
+      "Risicoanalyse"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Het park schrapt een risicovol onderdeel uit het project, zodat het risico helemaal verdwijnt. Welke mitigatiestrategie is dit?",
+    "opties": [
+      "Vermijden",
+      "Verminderen",
+      "Overdragen",
+      "Accepteren"
+    ],
+    "uitleg": "Vermijden neemt het risico volledig weg, bijvoorbeeld door de scope te wijzigen of een andere methode te kiezen.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "org-177",
+    "les": "3.2",
+    "kennis": [
+      "Risicoanalyse"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Monteurs krijgen extra training om de kans op bedieningsfouten te verkleinen. Welke mitigatiestrategie is dit?",
+    "opties": [
+      "Verminderen",
+      "Vermijden",
+      "Overdragen",
+      "Accepteren"
+    ],
+    "uitleg": "Verminderen verkleint de kans of beperkt de impact, met controles, betere processen of training.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "org-178",
+    "les": "3.2",
+    "kennis": [
+      "Risicoanalyse"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wat is een contingentieplan?",
+    "opties": [
+      "Een uitgewerkt plan dat in werking treedt zodra een kritiek risico zich voordoet",
+      "Een plan om alle risico's te vermijden",
+      "Een overzicht van alle stakeholders",
+      "Een planning van de opleidingen"
+    ],
+    "uitleg": "Voor de meest kritieke risico's beschrijf je vooraf de stappen om de impact te beperken en het project op koers te houden.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "org-179",
+    "les": "3.2",
+    "kennis": [
+      "Risicoanalyse"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Welke rij bevat externe factoren die je bij het identificeren van risico's naloopt?",
+    "opties": [
+      "Demografisch, economisch, sociaal-cultureel, technologisch, ecologisch en politiek-juridisch",
+      "Bedrijfscultuur, personeel, budget en vestiging",
+      "Kans, impact, tegenmaatregel en restschade",
+      "Mensen, methoden, machines en materialen"
+    ],
+    "uitleg": "Interne risico's gaan over de eigen organisatie. De zes externe factoren komen van buiten.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "org-180",
+    "les": "Knoster",
+    "kennis": [
+      "Model van Knoster"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke zes elementen heeft het model van Knoster?",
+    "opties": [
+      "Strategie, consensus, vaardigheden, prikkels, middelen en plan van aanpak",
+      "Oriëntatie, inzicht, acceptatie, verandering, behoud en evaluatie",
+      "Mensen, methoden, machines, materialen, metingen en milieu",
+      "Herkennen, analyseren, ontwerpen, implementeren, afstemmen en bijsturen"
+    ],
+    "uitleg": "De andere rijen zijn de fasen van een implementatieproject, de categorieën van Ishikawa en de fasen van procesmanagement.",
+    "bron": "Reader Model van Knoster"
+  },
+  {
+    "id": "org-181",
+    "les": "Knoster",
+    "kennis": [
+      "Model van Knoster"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Medewerkers weten niet waar de verandering naartoe moet en wat het doel is. Welk element van Knoster ontbreekt, en welk gevolg hoort daarbij?",
+    "opties": [
+      "Strategie; het gevolg is verwarring",
+      "Consensus; het gevolg is tegenwerking",
+      "Middelen; het gevolg is frustratie",
+      "Prikkels; het gevolg is weerstand"
+    ],
+    "uitleg": "Zonder duidelijk, meetbaar en haalbaar doel ontstaat verwarring in plaats van duidelijkheid.",
+    "bron": "Reader Model van Knoster"
+  },
+  {
+    "id": "org-182",
+    "les": "Knoster",
+    "kennis": [
+      "Model van Knoster"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Medewerkers zien niet wat de verandering hun oplevert en voelen zich erdoor bedreigd. Welk gevolg voorspelt Knoster?",
+    "opties": [
+      "Weerstand",
+      "Verwarring",
+      "Ongerustheid",
+      "Tredmolen"
+    ],
+    "uitleg": "Dit wijst op ontbrekende prikkels: beloningen en consequenties die de verandering aantrekkelijk maken.",
+    "bron": "Reader Model van Knoster"
+  },
+  {
+    "id": "org-183",
+    "les": "Knoster",
+    "kennis": [
+      "Model van Knoster"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat doe je bij het element Consensus?",
+    "opties": [
+      "Overeenstemming bereiken over doel en aanpak bij alle belanghebbenden",
+      "Medewerkers trainen in nieuwe vaardigheden",
+      "Budget en personeel vrijmaken",
+      "Een bonusregeling opzetten"
+    ],
+    "uitleg": "Consensus vraagt open communicatie, een stakeholderanalyse, samenwerking en leiderschap.",
+    "bron": "Reader Model van Knoster"
+  },
+  {
+    "id": "org-184",
+    "les": "Knoster",
+    "kennis": [
+      "Model van Knoster"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat is de rol van het plan van aanpak binnen het model van Knoster?",
+    "opties": [
+      "Het brengt de andere elementen samen in concrete acties, een tijdlijn en verantwoordelijkheden",
+      "Het vervangt de strategie",
+      "Het beschrijft alleen het budget",
+      "Het is een evaluatie achteraf"
+    ],
+    "uitleg": "Het plan van aanpak integreert de voorgaande stappen. Ontbreekt het, dan ontstaat een tredmolen.",
+    "bron": "Reader Model van Knoster"
+  },
+  {
+    "id": "org-185",
+    "les": "Knoster",
+    "kennis": [
+      "Model van Knoster"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Tijdelijk extra personeel inhuren en medewerkers tijd geven om te leren. Bij welk element van Knoster horen deze maatregelen?",
+    "opties": [
+      "Middelen",
+      "Prikkels",
+      "Consensus",
+      "Strategie"
+    ],
+    "uitleg": "Middelen zijn financieel, menselijk, technologisch, fysiek en tijd.",
+    "bron": "Reader Model van Knoster"
+  },
+  {
+    "id": "org-186",
+    "les": "Knoster",
+    "kennis": [
+      "Model van Knoster"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "\"Binnen zes maanden 10.000 stuks van het nieuwe product verkopen.\" Bij welk element van Knoster hoort dit voorbeeld?",
+    "opties": [
+      "Strategie",
+      "Plan van aanpak",
+      "Prikkels",
+      "Vaardigheden"
+    ],
+    "uitleg": "Strategie is een duidelijk, meetbaar en haalbaar doel vaststellen, met een tijdlijn.",
+    "bron": "Reader Model van Knoster"
+  },
+  {
+    "id": "org-187",
+    "les": "Knoster",
+    "kennis": [
+      "Model van Knoster"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke communicatievaardigheden noemt de reader bij het element Vaardigheden?",
+    "opties": [
+      "Luisteren, empathie tonen, conflicten oplossen en onderhandelen",
+      "Presenteren, notuleren en rapporteren",
+      "Programmeren, testen en documenteren",
+      "Plannen, budgetteren en controleren"
+    ],
+    "uitleg": "Naast vakinhoudelijke kennis zijn dit de vaardigheden om met belanghebbenden samen te werken.",
+    "bron": "Reader Model van Knoster"
+  },
+  {
+    "id": "org-188",
+    "les": "Knoster",
+    "kennis": [
+      "Model van Knoster"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Bij een verandering is er onvoldoende vertrouwen in de leiding en zijn medewerkers niet betrokken bij de keuze. Er komt tegenwerking. Welk element ontbreekt?",
+    "opties": [
+      "Consensus",
+      "Strategie",
+      "Vaardigheden",
+      "Middelen"
+    ],
+    "uitleg": "Zonder consensus krijg je tegenwerking in plaats van commitment. Genoemde oorzaken zijn weinig vertrouwen, weinig betrokkenheid en eerdere negatieve ervaringen.",
+    "bron": "Reader Model van Knoster"
+  },
+  {
+    "id": "org-189",
+    "les": "Knoster",
+    "kennis": [
+      "Model van Knoster"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wanneer slaagt een verandering volgens het model van Knoster?",
+    "opties": [
+      "Als alle zes de elementen aanwezig en op elkaar afgestemd zijn",
+      "Als minstens drie van de zes elementen aanwezig zijn",
+      "Als de strategie goed is; de rest volgt vanzelf",
+      "Als er genoeg budget is"
+    ],
+    "uitleg": "Elk ontbrekend element geeft een eigen probleem. Pas als alle componenten geïntegreerd zijn, lukt de verandering.",
+    "bron": "Reader Model van Knoster"
+  }
+]

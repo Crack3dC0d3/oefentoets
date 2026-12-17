@@ -1,0 +1,961 @@
+[
+  {
+    "id": "infra-001",
+    "les": "1.1",
+    "kennis": [
+      "IT-infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke drie dingen levert een IT-infrastructuur volgens de reader?",
+    "opties": [
+      "Transport, storage en computing",
+      "Hardware, software en protocollen",
+      "Beschikbaarheid, integriteit en vertrouwelijkheid",
+      "Switching, routering en filtering"
+    ],
+    "uitleg": "Een infrastructuur levert transport (communiceren), storage (opslaan) en computing (verwerken). Hardware, software en netwerkdiensten zijn de onderdelen waaruit hij bestaat, niet wat hij levert.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "infra-002",
+    "les": "1.1",
+    "kennis": [
+      "IT-infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is het verschil tussen een netwerk en een infrastructuur?",
+    "opties": [
+      "Het netwerk zijn de verbindingen zelf; de infrastructuur is alles wat die verbindingen mogelijk maakt",
+      "Het netwerk is de hardware; de infrastructuur is de software",
+      "Het netwerk staat on-premise; de infrastructuur staat in de cloud",
+      "Het netwerk is voor clients; de infrastructuur is voor servers"
+    ],
+    "uitleg": "Het netwerk is alleen het verbindende deel. De infrastructuur omvat ook de hardware, software en netwerkdiensten eromheen.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "infra-003",
+    "les": "1.1",
+    "kennis": [
+      "IT-infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe heten de afspraken waardoor apparaten in een netwerk dezelfde taal spreken?",
+    "opties": [
+      "Protocollen",
+      "Requirements",
+      "Topologieën",
+      "Resources"
+    ],
+    "uitleg": "Netwerkdiensten werken alleen als apparaten elkaar verstaan; die afspraken liggen vast in protocollen. Een topologie is de vorm waarin apparaten verbonden zijn.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "infra-004",
+    "les": "1.1",
+    "kennis": [
+      "Netwerkapparaten"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Twee afdelingen hebben elk een eigen netwerk. Welk apparaat koppelt die netwerken en bepaalt welke weg het verkeer neemt?",
+    "opties": [
+      "Een router",
+      "Een switch",
+      "Een firewall",
+      "Een fileserver"
+    ],
+    "uitleg": "Een router koppelt netwerken en bepaalt de route. Een switch koppelt apparaten binnen één netwerk; een firewall beslist alleen of verkeer door mag.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "infra-005",
+    "les": "1.1",
+    "kennis": [
+      "Netwerkapparaten"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Op basis waarvan beslist een firewall of verkeer wordt doorgelaten?",
+    "opties": [
+      "Regels die zeggen welk verkeer voor welke ontvanger door mag",
+      "De tabel met MAC-adressen die hij zelf leert",
+      "De snelste route in de routeringstabel",
+      "De CRC in de trailer van het frame"
+    ],
+    "uitleg": "Een firewall laat verkeer door of houdt het tegen op basis van regels. Een tabel met MAC-adressen hoort bij de switch, de routeringstabel bij de router.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "infra-006",
+    "les": "1.1",
+    "kennis": [
+      "Soorten servers"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Het woord 'server' heeft in de reader twee betekenissen. Welke?",
+    "opties": [
+      "Het fysieke apparaat en de software die een dienst aanbiedt",
+      "De aanbieder van een dienst en de gebruiker van een dienst",
+      "Een apparaat in het datacenter en een apparaat in de cloud",
+      "Een fysieke machine en een virtuele machine"
+    ],
+    "uitleg": "Een server is zowel het apparaat (ook host genoemd) als de software die de dienst levert. Wie de dienst gebruikt, is de client.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "infra-007",
+    "les": "1.1",
+    "kennis": [
+      "Soorten servers"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke server werkt als tussenpersoon tussen client en server en kan daarbij filteren en belasting verdelen?",
+    "opties": [
+      "Proxyserver",
+      "Policyserver",
+      "Fileserver",
+      "Bladeserver"
+    ],
+    "uitleg": "Een proxyserver staat tussen client en server. Een policyserver legt vast wie welke rechten heeft; dat is iets anders dan verkeer doorgeven.",
+    "bron": "Reader, §1.1, tabel 1"
+  },
+  {
+    "id": "infra-008",
+    "les": "1.1",
+    "kennis": [
+      "Soorten servers"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een beheerder wil op één plek vastleggen wie welke rechten heeft en waar iemand bij mag. Welke soort server is dat?",
+    "opties": [
+      "Policyserver",
+      "Proxyserver",
+      "Databaseserver",
+      "Mailserver"
+    ],
+    "uitleg": "De policyserver legt rechten en toegang vast. De proxyserver is een tussenpersoon voor verkeer en beslist niet over rechten van gebruikers.",
+    "bron": "Reader, §1.1, tabel 1"
+  },
+  {
+    "id": "infra-009",
+    "les": "1.1",
+    "kennis": [
+      "Soorten servers"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is een bladeserver?",
+    "opties": [
+      "Een dunne server die met andere in een chassis in het rack zit, om ruimte te sparen",
+      "Een server die webpagina's aan de browser levert",
+      "Een server die bestanden bewaart en via FTP of SMB benaderbaar is",
+      "Een virtuele server die op een hypervisor draait"
+    ],
+    "uitleg": "Blade zegt iets over de bouwvorm: dun, samen in een chassis. De andere opties beschrijven een functie (webserver, fileserver) of virtualisatie.",
+    "bron": "Reader, §1.1, tabel 1"
+  },
+  {
+    "id": "infra-010",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een aanvaller zorgt ervoor dat berichten hun bestemming niet meer bereiken. Hoe heet die aanval en welk criterium raakt hij?",
+    "opties": [
+      "Interruptie; beschikbaarheid",
+      "Interceptie; vertrouwelijkheid",
+      "Modificatie; integriteit",
+      "Fabricatie; integriteit"
+    ],
+    "uitleg": "Bij interruptie komt het bericht niet aan: de beschikbaarheid is geraakt. Bij interceptie komt het bericht wel aan, maar leest iemand mee.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "infra-011",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke aanval op de communicatie tussen bron en bestemming is hier afgebeeld?",
+    "beeld": "aanval-1.png",
+    "opties": [
+      "Modificatie",
+      "Fabricatie",
+      "Interceptie",
+      "Interruptie"
+    ],
+    "uitleg": "Het bericht van de bron wordt onderweg veranderd en komt in gewijzigde vorm aan: modificatie. Bij fabricatie is er geen bericht van de bron; de aanvaller verzint er zelf een.",
+    "bron": "Reader, §1.2, figuur 12"
+  },
+  {
+    "id": "infra-012",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In deze figuur heeft de bron zelf niets verstuurd. Welke aanval is dit?",
+    "beeld": "aanval-2.png",
+    "opties": [
+      "Fabricatie",
+      "Modificatie",
+      "Interceptie",
+      "Interruptie"
+    ],
+    "uitleg": "De hacker stuurt een verzonnen bericht dat van de bron lijkt te komen: fabricatie. Bij modificatie bestaat er wel een echt bericht, dat onderweg wordt aangepast.",
+    "bron": "Reader, §1.2, figuur 13"
+  },
+  {
+    "id": "infra-013",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk beveiligingscriterium wordt bij de afgebeelde aanval geschonden?",
+    "beeld": "aanval-3.png",
+    "opties": [
+      "Vertrouwelijkheid",
+      "Integriteit",
+      "Beschikbaarheid",
+      "Onweerlegbaarheid"
+    ],
+    "uitleg": "Het bericht komt ongewijzigd aan, maar de hacker krijgt een kopie: interceptie, een aanval op de vertrouwelijkheid. De integriteit is niet geraakt, want er is niets veranderd.",
+    "bron": "Reader, §1.2, figuur 14"
+  },
+  {
+    "id": "infra-014",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "De ontvanger berekent een SHA-hash over een ontvangen bericht en vergelijkt die met de meegestuurde hash. Wat controleert hij daarmee?",
+    "opties": [
+      "Of het bericht onderweg niet veranderd is (integriteit)",
+      "Of niemand het bericht heeft meegelezen (vertrouwelijkheid)",
+      "Of het bericht op tijd is aangekomen (beschikbaarheid)",
+      "Of de afzender geautoriseerd was om het te versturen"
+    ],
+    "uitleg": "Een hash wordt uit het hele bericht berekend; komt hij overeen, dan is het bericht vrijwel zeker ongewijzigd. Tegen meelezen helpt een hash niet, daarvoor is versleuteling nodig.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "infra-015",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoeveel uitval per jaar hoort ongeveer bij een beschikbaarheid van 99,999%?",
+    "opties": [
+      "Ruim vijf minuten",
+      "Ruim vijf uur",
+      "Bijna een uur",
+      "Ruim drie dagen"
+    ],
+    "uitleg": "Een jaar heeft 8760 uur; 0,001% daarvan is ruim vijf minuten. Ruim drie dagen hoort bij 99%.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "infra-016",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een ontwerp heeft twee internetverbindingen, twee firewalls en switches met meer dan één verbinding naar de kern. Hoe heet deze maatregel en welk criterium dient hij?",
+    "opties": [
+      "Redundantie; beschikbaarheid",
+      "Functiescheiding; integriteit",
+      "Segmentatie; vertrouwelijkheid",
+      "Logisch toegangsbeheer; vertrouwelijkheid"
+    ],
+    "uitleg": "Dubbel uitvoeren heet redundantie: valt één onderdeel uit, dan neemt het andere het over. Dat houdt het systeem beschikbaar.",
+    "bron": "Reader, §1.2, figuur 11"
+  },
+  {
+    "id": "infra-017",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bij welk criterium horen de maatregelen need to know, clear desk en versleuteling?",
+    "opties": [
+      "Vertrouwelijkheid",
+      "Integriteit",
+      "Beschikbaarheid",
+      "Schaalbaarheid"
+    ],
+    "uitleg": "Alle drie zorgen ervoor dat informatie alleen bij de juiste mensen komt. Bij integriteit horen maatregelen als logging, hashes en het autoriseren van wijzigingen.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "infra-018",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke maatregel hoort bij beschikbaarheid en niet bij integriteit of vertrouwelijkheid?",
+    "opties": [
+      "Een back-up op een andere locatie",
+      "Logging van wijzigingen",
+      "Versleuteling van berichten",
+      "Clear desk"
+    ],
+    "uitleg": "Een back-up elders zorgt dat gegevens na een storing weer beschikbaar zijn. Logging dient de integriteit; versleuteling en clear desk de vertrouwelijkheid.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "infra-019",
+    "les": "1.2",
+    "kennis": [
+      "Kwaliteitseisen van een infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat meet latency?",
+    "opties": [
+      "Hoe lang een klein pakketje over de reis doet",
+      "Hoeveel er maximaal tegelijk over de lijn kan",
+      "Hoeveel er gemiddeld werkelijk over de lijn gaat",
+      "Hoeveel pakketten onderweg verloren gaan"
+    ],
+    "uitleg": "Latency is de reistijd, in milliseconden. Het maximum van de lijn is de bandbreedte, wat er werkelijk overheen gaat de throughput.",
+    "bron": "Reader, §1.2.5"
+  },
+  {
+    "id": "infra-020",
+    "les": "1.2",
+    "kennis": [
+      "Kwaliteitseisen van een infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een lijn kan 1 Gbit/s aan, maar gemiddeld gaat er 300 Mbit/s overheen. Welke term hoort bij die 300 Mbit/s?",
+    "opties": [
+      "Throughput",
+      "Bandbreedte",
+      "Latency",
+      "Schaalbaarheid"
+    ],
+    "uitleg": "Throughput is wat er werkelijk gemiddeld overheen gaat. De 1 Gbit/s is de bandbreedte: het theoretische maximum.",
+    "bron": "Reader, §1.2.5"
+  },
+  {
+    "id": "infra-021",
+    "les": "1.2",
+    "kennis": [
+      "Kwaliteitseisen van een infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Het park wil volgend jaar 5.000 sensoren extra kunnen aansluiten zonder het netwerk opnieuw te ontwerpen. Over welke kwaliteitseis gaat dit?",
+    "opties": [
+      "Schaalbaarheid",
+      "Beheersbaarheid",
+      "Beschikbaarheid",
+      "Snelheid"
+    ],
+    "uitleg": "Schaalbaarheid gaat over hoe makkelijk je opslag, rekenkracht of apparaten toevoegt. Beheersbaarheid gaat over zien, meten en ingrijpen.",
+    "bron": "Reader, §1.2.5"
+  },
+  {
+    "id": "infra-022",
+    "les": "1.2",
+    "kennis": [
+      "Kwaliteitseisen van een infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke vraag hoort bij de kwaliteitseis beheersbaarheid?",
+    "opties": [
+      "Zie je een probleem meteen en kun je achterhalen wie wat deed?",
+      "Hoeveel bits per seconde kan de lijn maximaal aan?",
+      "Hoe makkelijk voeg je rekenkracht toe?",
+      "Hoeveel minuten per jaar mag het systeem plat liggen?"
+    ],
+    "uitleg": "Beheersbaarheid gaat over signaleren, meten, ingrijpen, herleiden en eenvoudig updaten of vervangen. De andere vragen gaan over snelheid, schaalbaarheid en beschikbaarheid.",
+    "bron": "Reader, §1.2.5"
+  },
+  {
+    "id": "infra-023",
+    "les": "1.2",
+    "kennis": [
+      "Green IT in de infrastructuur"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Aan welk duurzaam ontwikkelingsdoel koppelt de reader Green IT in de infrastructuur?",
+    "opties": [
+      "SDG 7: betaalbare en duurzame energie",
+      "SDG 9: industrie, innovatie en infrastructuur",
+      "SDG 12: verantwoorde consumptie en productie",
+      "SDG 13: klimaatactie"
+    ],
+    "uitleg": "De reader kijkt naar het energieverbruik van datacenters en koppelt dat aan SDG 7. SDG 9 klinkt logisch vanwege het woord infrastructuur, maar is niet het doel dat de reader noemt.",
+    "bron": "Reader, §1.2.6"
+  },
+  {
+    "id": "infra-024",
+    "les": "1.2",
+    "kennis": [
+      "Green IT in de infrastructuur"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Waarom staat virtualiseren bovenaan de best practices voor Green IT?",
+    "opties": [
+      "Een virtuele server is tot tien keer zuiniger dan een fysieke",
+      "Een virtuele server heeft geen besturingssysteem nodig",
+      "Een virtuele server valt nooit uit",
+      "Een virtuele server gebruikt geen hardware"
+    ],
+    "uitleg": "Meerdere virtuele servers delen één fysieke machine, waardoor er veel minder hardware aan hoeft te staan. Er blijft wel hardware nodig, en die kan vol raken.",
+    "bron": "Reader, §1.2.6"
+  },
+  {
+    "id": "infra-025",
+    "les": "1.2",
+    "kennis": [
+      "Green IT in de infrastructuur"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een ontwerper koopt meteen capaciteit voor de verwachte groei van de komende tien jaar. Tegen welke best practice voor Green IT gaat dat in?",
+    "opties": [
+      "Beperk over-dimensionering: bouw capaciteit geleidelijk op",
+      "Vervang oude hardware op tijd",
+      "Bouw meten in",
+      "Gebruik energiezuinige instellingen"
+    ],
+    "uitleg": "Capaciteit die er staat maar niet gebruikt wordt, verbruikt wel energie. De reader raadt aan capaciteit geleidelijk op te bouwen.",
+    "bron": "Reader, §1.2.6"
+  },
+  {
+    "id": "infra-026",
+    "les": "1.2",
+    "kennis": [
+      "Green IT in de infrastructuur"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat raadt de reader aan voor test- en uitwijkomgevingen, met het oog op energieverbruik?",
+    "opties": [
+      "Alleen aanzetten als ze nodig zijn",
+      "Samenvoegen met de productieomgeving",
+      "Altijd laten meedraaien voor de beschikbaarheid",
+      "Op oudere hardware zetten die anders weg moet"
+    ],
+    "uitleg": "Omgevingen die niet gebruikt worden, hoeven niet aan te staan. Oude hardware is juist minder efficiënt; de reader raadt aan die op tijd te vervangen.",
+    "bron": "Reader, §1.2.6"
+  },
+  {
+    "id": "infra-027",
+    "les": "1.3",
+    "kennis": [
+      "V-model bij infrastructuur"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Waar zit volgens de reader de kracht van het V-model?",
+    "opties": [
+      "Bij elke stap aan de linkerkant hoort een test aan de rechterkant",
+      "Je begint bij de techniek en werkt terug naar de vraag",
+      "Je hoeft pas te testen als alles gebouwd is",
+      "Requirements liggen na de analyse definitief vast"
+    ],
+    "uitleg": "Door elke stap links te koppelen aan een test rechts controleer je of een requirement echt gerealiseerd is. Wijzigt een requirement, dan loop je de V opnieuw langs.",
+    "bron": "Reader, §1.3, figuur 16"
+  },
+  {
+    "id": "infra-028",
+    "les": "1.3",
+    "kennis": [
+      "V-model bij infrastructuur"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "In welke fase van het V-model lever je het laag 3-ontwerp, het laag 2-ontwerp, de IP-tabel en de securitymatrix op?",
+    "opties": [
+      "Ontwerpen",
+      "Analyseren",
+      "Realiseren",
+      "Adviseren, Manage & Control"
+    ],
+    "uitleg": "Deze vier horen bij het technisch ontwerp. De analysefase levert de requirements en de RTM op.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "infra-029",
+    "les": "1.3",
+    "kennis": [
+      "V-model bij infrastructuur"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wat bouw je in de fase Realiseren meestal?",
+    "opties": [
+      "Een Proof of Concept, getest volgens een testplan",
+      "De definitieve infrastructuur voor alle locaties",
+      "Een stakeholderanalyse met 5W2H",
+      "De handleidingen voor beheer"
+    ],
+    "uitleg": "Realiseren is meestal een Proof of Concept plus testen, bijvoorbeeld met ping. Handleidingen horen bij de overdracht in Adviseren en Manage & Control.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "infra-030",
+    "les": "1.3",
+    "kennis": [
+      "Requirements bij infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "'De webserver is een IIS-webserver.' Welk type requirement is dit?",
+    "opties": [
+      "Principe",
+      "Functioneel",
+      "Kwaliteit",
+      "Business"
+    ],
+    "uitleg": "Een principe-requirement legt een vaste keuze vast. Alleen bij dit type mag je een oplossing als eis opschrijven.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "infra-031",
+    "les": "1.3",
+    "kennis": [
+      "Requirements bij infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "'Het authenticatiesysteem is hoog beschikbaar.' Welk type requirement is dit?",
+    "opties": [
+      "Kwaliteit: het zegt hoe het systeem iets moet doen",
+      "Functioneel: het zegt wat het systeem moet doen",
+      "Principe: het legt een vaste keuze vast",
+      "Business: het zegt waarom de organisatie het wil"
+    ],
+    "uitleg": "Beschikbaarheid gaat over hoe goed het systeem zijn taak doet, dus kwaliteit. Functioneel zou zijn: het systeem valideert de identiteit van gebruikers.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "infra-032",
+    "les": "1.3",
+    "kennis": [
+      "Requirements bij infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is een businessrequirement?",
+    "opties": [
+      "De reden waarom de organisatie iets wil, die achter een systeemrequirement zit",
+      "Een requirement dat een vaste technische keuze voorschrijft",
+      "Een requirement met de prioriteit Must have",
+      "Een requirement dat door de stakeholders gevalideerd is"
+    ],
+    "uitleg": "Achter elk functioneel, kwaliteits- of principe-requirement zit een businessrequirement. Verlies je dat uit het oog, dan weet je niet waarom een eis er staat.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "infra-033",
+    "les": "1.3",
+    "kennis": [
+      "Requirements bij infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat doe je in een technologieanalyse?",
+    "opties": [
+      "Met deskresearch, best practices en prototypes bepalen hoe je een requirement technisch invult",
+      "Bepalen welke stakeholders belang hebben bij het systeem",
+      "Per requirement vastleggen hoe en wanneer het getest wordt",
+      "De bekabeling en switches van het netwerk tekenen"
+    ],
+    "uitleg": "De technologieanalyse volgt op de requirements en is de input voor het technisch ontwerp. Vastleggen hoe iets getest wordt gebeurt in de RTM.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "infra-034",
+    "les": "1.3",
+    "kennis": [
+      "SMART"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waar staat de A in SMART voor, en welke vraag hoort erbij?",
+    "opties": [
+      "Acceptabel: staan de betrokkenen erachter?",
+      "Actueel: is het requirement nog van deze tijd?",
+      "Afgebakend: is duidelijk wat er niet bij hoort?",
+      "Aantoonbaar: kun je het resultaat meten?"
+    ],
+    "uitleg": "SMART is Specifiek, Meetbaar, Acceptabel, Realistisch en Tijdgebonden. Of je het resultaat kunt meten valt onder de M.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "infra-035",
+    "les": "1.3",
+    "kennis": [
+      "SMART"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "'We willen een betrouwbare website.' Een student herschrijft dit tot: 'voor het eind van het tweede kwartaal een beschikbaarheid van 99,99%'. Welke twee SMART-onderdelen zijn hiermee vooral toegevoegd?",
+    "opties": [
+      "Meetbaar en Tijdgebonden",
+      "Specifiek en Acceptabel",
+      "Acceptabel en Realistisch",
+      "Realistisch en Specifiek"
+    ],
+    "uitleg": "Het percentage maakt het meetbaar, de deadline maakt het tijdgebonden. Of de betrokkenen erachter staan en of het haalbaar is, blijkt niet uit de zin.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "infra-036",
+    "les": "1.3",
+    "kennis": [
+      "Requirements Traceability Matrix"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat leg je in de Requirements Traceability Matrix per requirement vast, naast nummer en omschrijving?",
+    "opties": [
+      "Type, prioriteit, plek in het ontwerp en de test",
+      "IP-adres, subnetmasker en gateway",
+      "Welke segmenten bij welke andere segmenten mogen komen",
+      "De stakeholder, zijn invloed en zijn belang"
+    ],
+    "uitleg": "De RTM volgt een requirement van eis tot test. Adressen staan in de IP-tabel en toegang tussen segmenten in de securitymatrix.",
+    "bron": "Reader, §1.3, figuur 17"
+  },
+  {
+    "id": "infra-037",
+    "les": "1.3",
+    "kennis": [
+      "Requirements Traceability Matrix"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom verbindt de RTM de linker- en de rechterkant van het V-model?",
+    "opties": [
+      "Hij koppelt elk requirement aan de plek in het ontwerp en aan de test waarmee je het controleert",
+      "Hij bevat het testplan voor het Proof of Concept",
+      "Hij wordt één keer ingevuld na de analyse en daarna afgetekend",
+      "Hij vervangt het functioneel ontwerp"
+    ],
+    "uitleg": "Links staan de eisen, rechts de tests; de RTM houdt per requirement beide bij en groeit mee met ontwerp en tests. Eén keer invullen is juist de valkuil.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "infra-038",
+    "les": "1.3",
+    "kennis": [
+      "Functioneel en technisch ontwerp"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat is het verschil tussen het functioneel en het technisch ontwerp?",
+    "opties": [
+      "Functioneel maakt de requirements expliciet (wat gebeurt waar); technisch laat zien hoe het gebouwd wordt",
+      "Functioneel beschrijft de software; technisch beschrijft de hardware",
+      "Functioneel is voor de bouwer; technisch is voor de stakeholders",
+      "Functioneel toont de subnetten; technisch toont de bekabeling"
+    ],
+    "uitleg": "Het functioneel ontwerp zegt wat er moet gebeuren en waar, het technisch ontwerp hoe. Subnetten tegenover bekabeling is het verschil tussen laag 3 en laag 2, en die horen allebei bij het technisch ontwerp.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "infra-039",
+    "les": "1.3",
+    "kennis": [
+      "Functioneel en technisch ontwerp"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Een ontwerper kiest direct na de requirements welke switches en servers er komen. Welke stap slaat hij over, en wat is het risico?",
+    "opties": [
+      "Het functioneel ontwerp; hij mist eisen die de stakeholder vergeten was",
+      "Het laag 2-ontwerp; de bekabeling klopt niet",
+      "De stakeholderanalyse; hij weet niet wie de opdrachtgever is",
+      "Het Proof of Concept; de apparaten zijn niet getest"
+    ],
+    "uitleg": "Het functioneel ontwerp haalt boven wat er per requirement precies moet gebeuren, ook wat vergeten was. Wie meteen apparaten kiest, slaat dat over.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "infra-040",
+    "les": "1.3",
+    "kennis": [
+      "Laag 3- en laag 2-ontwerp"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Welk soort ontwerp is dit, en waaraan zie je dat?",
+    "beeld": "ontwerp-a.png",
+    "opties": [
+      "Een laag 3-ontwerp: het toont deelnetwerken als blokken en wat achter de firewall zit",
+      "Een laag 2-ontwerp: het toont de bekabeling tussen de apparaten",
+      "Een functioneel ontwerp: het toont wat er per requirement gebeurt",
+      "Een securitymatrix: het toont wie bij wie mag"
+    ],
+    "uitleg": "De vierkanten zijn segmenten (subnetten) rond één router en firewall; switches en dubbele kabels ontbreken. Dat is laag 3. Een laag 2-ontwerp toont de werkelijke apparaten en bekabeling.",
+    "bron": "Reader, §1.3, figuur 18"
+  },
+  {
+    "id": "infra-041",
+    "les": "1.3",
+    "kennis": [
+      "Laag 3- en laag 2-ontwerp"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Dit is een laag 2-ontwerp. Welke informatie haal je hieruit die een laag 3-ontwerp niet geeft?",
+    "beeld": "ontwerp-b.png",
+    "opties": [
+      "Welke apparaten dubbel zijn uitgevoerd en hoe ze met elkaar verbonden zijn",
+      "Welke segmenten bij welke andere segmenten mogen komen",
+      "Welk IP-adresbereik bij elk segment hoort",
+      "Welk requirement bij welk onderdeel hoort"
+    ],
+    "uitleg": "Je ziet twee internetverbindingen, twee firewalls, twee routers en twee switches met kruisverbindingen: de werkelijke bekabeling en de redundantie. Toegang staat in de securitymatrix, adressen in de IP-tabel.",
+    "bron": "Reader, §1.3, figuur 19"
+  },
+  {
+    "id": "infra-042",
+    "les": "1.3",
+    "kennis": [
+      "Laag 3- en laag 2-ontwerp"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waar verwijzen de getallen in 'laag 3-ontwerp' en 'laag 2-ontwerp' naar?",
+    "opties": [
+      "Naar de netwerklaag en de datalinklaag van het OSI-model",
+      "Naar de derde en tweede stap van het V-model",
+      "Naar het aantal firewalls waar het verkeer doorheen gaat",
+      "Naar de internetlaag en de transportlaag van het TCP/IP-model"
+    ],
+    "uitleg": "Laag 3 is de netwerklaag (IP, subnetten, routers), laag 2 de datalinklaag (switches, bekabeling). De nummers komen uit het OSI-model.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "infra-043",
+    "les": "1.3",
+    "kennis": [
+      "IP-tabel en securitymatrix"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat staat er in een securitymatrix?",
+    "opties": [
+      "Welke apparaten of segmenten bij welke andere mogen komen",
+      "Welke IP-adressen elk apparaat en netwerk gebruikt",
+      "Welke risico's er zijn, met kans en impact",
+      "Welke beveiligingsmaatregelen bij welk requirement horen"
+    ],
+    "uitleg": "De securitymatrix is een kruistabel van segmenten: van, naar, en of er toegang is. Hij is de basis voor de firewallregels. Adressen staan in de IP-tabel.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "infra-044",
+    "les": "1.3",
+    "kennis": [
+      "IP-tabel en securitymatrix"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "In een securitymatrix staat dat Kantoor bij Printers mag. Wat weet je dan over verkeer van Printers naar Kantoor?",
+    "opties": [
+      "Niets: elke richting moet apart in de matrix staan",
+      "Dat mag ook, want toegang geldt altijd in beide richtingen",
+      "Dat mag niet, want toegang geldt maar in één richting",
+      "Dat mag alleen via de DMZ"
+    ],
+    "uitleg": "Van A naar B is iets anders dan van B naar A. Een matrix die maar in één richting is ingevuld, laat de andere richting onbeslist.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "infra-045",
+    "les": "1.3",
+    "kennis": [
+      "IP-tabel en securitymatrix"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waarvoor gebruik je de IP-tabel later in het traject?",
+    "opties": [
+      "Voor het configureren van de apparaten",
+      "Voor het opstellen van de firewallregels",
+      "Voor het prioriteren van de requirements",
+      "Voor het kiezen van de topologie"
+    ],
+    "uitleg": "De IP-tabel zegt welk apparaat en netwerk welke adressen krijgt; daarmee configureer je. De firewallregels volgen uit de securitymatrix.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "infra-046",
+    "les": "1.4",
+    "kennis": [
+      "Netwerktopologieën"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke topologie is de meest gebruikte, en waarom?",
+    "opties": [
+      "Ster: robuust en schaalbaar, elk apparaat hangt aan een centrale switch",
+      "Bus: eenvoudig, alle apparaten hangen aan één kabel",
+      "Ring: lage kabelkosten, elk apparaat hangt aan zijn buren",
+      "Mesh: zeer fouttolerant, elk apparaat hangt aan elk ander"
+    ],
+    "uitleg": "Vrijwel elk kantoornetwerk is een ster. Valt één kabel uit, dan raakt dat één apparaat; uitbreiden doe je door switches aan elkaar te koppelen.",
+    "bron": "Reader, §1.4, figuur 20–24"
+  },
+  {
+    "id": "infra-047",
+    "les": "1.4",
+    "kennis": [
+      "Netwerktopologieën"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Bij welke topologie legt één kabelbreuk het hele netwerk plat en kan iedereen al het verkeer zien?",
+    "opties": [
+      "Bus",
+      "Ster",
+      "Ring",
+      "Mesh"
+    ],
+    "uitleg": "Bij een bus hangen alle apparaten aan één kabel. Een ring is robuuster en kan dubbel worden uitgevoerd.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "infra-048",
+    "les": "1.4",
+    "kennis": [
+      "Netwerktopologieën"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat is het zwakke punt van een stertopologie?",
+    "opties": [
+      "Alles is afhankelijk van het middelpunt",
+      "Een bericht gaat langs alle tussenliggende apparaten",
+      "Er zijn heel veel verbindingen nodig",
+      "De kabellengte is beperkt"
+    ],
+    "uitleg": "Valt de centrale switch uit, dan ligt de hele ster plat. Langs alle tussenliggende apparaten gaan is het nadeel van een ring, veel verbindingen dat van mesh.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "infra-049",
+    "les": "1.4",
+    "kennis": [
+      "Netwerktopologieën"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een draadloos netwerk bestaat uit access points die onderling met meerdere andere access points verbonden zijn. Welke topologie is dit en wat is het sterke punt?",
+    "opties": [
+      "Mesh; zeer fouttolerant",
+      "Ster; schaalbaar",
+      "Ring; lage kabelkosten",
+      "Bus; eenvoudig"
+    ],
+    "uitleg": "In een mesh heeft elk apparaat meerdere verbindingen, zodat er bij uitval een andere weg is. De meeste netwerken zijn gedeeltelijk mesh, niet volledig.",
+    "bron": "Reader, §1.4, figuur 23"
+  },
+  {
+    "id": "infra-050",
+    "les": "1.4",
+    "kennis": [
+      "Netwerksegmentatie en VLAN"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Studenten en docenten gebruiken dezelfde access points, maar zitten in gescheiden netwerken. Hoe heet deze manier van scheiden?",
+    "opties": [
+      "Logisch scheiden met een VLAN",
+      "Fysiek scheiden met eigen apparatuur",
+      "Scheiden met een DMZ",
+      "Scheiden met een proxyserver"
+    ],
+    "uitleg": "Een VLAN maakt op gedeelde apparatuur toch gescheiden netwerken. Bij fysiek scheiden heeft elk netwerk eigen routers en switches.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "infra-051",
+    "les": "1.4",
+    "kennis": [
+      "Netwerksegmentatie en VLAN"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Welke twee redenen geeft de reader om een netwerk op te delen in kleinere netwerken?",
+    "opties": [
+      "Security en performance",
+      "Kosten en duurzaamheid",
+      "Schaalbaarheid en beheersbaarheid",
+      "Beschikbaarheid en integriteit"
+    ],
+    "uitleg": "Scheiden houdt afdelingen bij elkaars gegevens weg (security) en voorkomt dat verkeer het hele bedrijf door moet (performance).",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "infra-052",
+    "les": "1.4",
+    "kennis": [
+      "Netwerksegmentatie en VLAN"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Hoe zijn de netwerken van gebouw 1 en gebouw 2 in deze figuur van elkaar gescheiden?",
+    "beeld": "gebouwen.png",
+    "opties": [
+      "Fysiek: elk gebouw heeft een eigen switch en router",
+      "Logisch: met VLAN's op gedeelde apparatuur",
+      "Met een DMZ tussen twee firewalls",
+      "Niet: het is één netwerk met één adresbereik"
+    ],
+    "uitleg": "Elk gebouw heeft eigen apparatuur en een eigen adresbereik; een router koppelt ze. Bij een VLAN zouden beide netwerken dezelfde switch delen.",
+    "bron": "Reader, §1.4, figuur 25"
+  },
+  {
+    "id": "infra-053",
+    "les": "1.4",
+    "kennis": [
+      "Netwerksegmentatie en VLAN"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Een netwerk is netjes in segmenten verdeeld, maar de router en firewall laten al het verkeer tussen de segmenten door. Wat is het gevolg?",
+    "opties": [
+      "De segmentatie voegt geen beveiliging toe: zonder regels heb je alleen een tekening",
+      "De segmenten kunnen elkaar niet meer bereiken",
+      "Het netwerk wordt trager omdat alles langs de firewall moet",
+      "De IP-tabel klopt niet meer"
+    ],
+    "uitleg": "Segmenteren werkt pas als regels bepalen wie bij wie mag. Daarom horen het laag 3-ontwerp en de securitymatrix bij elkaar.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "infra-054",
+    "les": "1.4",
+    "kennis": [
+      "Firewall en DMZ"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waarom zet je een webserver die van buiten bereikbaar moet zijn in een DMZ en niet in het interne netwerk?",
+    "opties": [
+      "Wie de server hackt, kan dan niet door naar de gevoelige gegevens in het interne netwerk",
+      "De server is dan sneller bereikbaar vanaf het internet",
+      "De server heeft dan geen firewall meer nodig",
+      "De server krijgt dan een privé-IP-adres"
+    ],
+    "uitleg": "De DMZ is een apart netwerkdeel: van buiten bereikbaar, maar zonder doorgang naar binnen. De DMZ is niet onbeveiligd; er gelden alleen andere regels.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "infra-055",
+    "les": "1.4",
+    "kennis": [
+      "Firewall en DMZ"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Welk verkeer blokkeer je bij een DMZ in elk geval?",
+    "opties": [
+      "Verkeer vanuit de DMZ naar het interne netwerk",
+      "Verkeer vanaf het internet naar de DMZ",
+      "Verkeer vanuit het interne netwerk naar de DMZ",
+      "Verkeer vanuit het interne netwerk naar het internet"
+    ],
+    "uitleg": "Internet en intern mogen allebei naar de DMZ, maar vanuit de DMZ mag niets naar binnen. Sta je dat toe, dan is het hele idee weg.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "infra-056",
+    "les": "1.4",
+    "kennis": [
+      "Firewall en DMZ"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Web- en mailserver staan hier tussen twee firewalls. Wat is het voordeel van de tweede firewall, aan de kant van het internet?",
+    "beeld": "dmz.png",
+    "opties": [
+      "Ook de servers in de DMZ zelf zijn afgeschermd",
+      "Het interne netwerk kan zo zonder regels bij het internet",
+      "De servers hebben daardoor geen eigen IP-adres nodig",
+      "Het verkeer naar de servers wordt erdoor versleuteld"
+    ],
+    "uitleg": "Met een firewall aan beide kanten is de DMZ afgeschermd van het internet én het interne netwerk van de DMZ. Een firewall filtert verkeer; versleutelen doet hij niet.",
+    "bron": "Reader, §1.4, figuur 26"
+  }
+]

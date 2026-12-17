@@ -1,0 +1,1146 @@
+[
+  {
+    "id": "org-041",
+    "les": "1.1",
+    "kennis": [
+      "Organisatie en bedrijfskunde"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is een organisatie volgens de reader?",
+    "opties": [
+      "Een georganiseerde groep mensen met een gezamenlijk doel, die met kennis en vaardigheden samenwerkt",
+      "Een gebouw waarin mensen werken",
+      "Een verzameling computersystemen en processen",
+      "Een groep mensen die toevallig hetzelfde werk doet"
+    ],
+    "uitleg": "De reader gaat uit van formele organisaties, zoals bedrijven. Het gezamenlijke doel staat voorop.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-042",
+    "les": "1.1",
+    "kennis": [
+      "Organisatie en bedrijfskunde"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een monteur repareert een attractie snel en goedkoop, maar het was de verkeerde attractie. Hoe typeer je dit werk?",
+    "opties": [
+      "Efficiënt, maar niet effectief",
+      "Effectief, maar niet efficiënt",
+      "Efficiënt en effectief",
+      "Niet efficiënt en niet effectief"
+    ],
+    "uitleg": "Efficiency is de dingen goed doen; effectiviteit is de goede dingen doen. Hier is het werk goed uitgevoerd, maar het draagt niet bij aan het doel.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-043",
+    "les": "1.1",
+    "kennis": [
+      "Organisatie en bedrijfskunde"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk kenmerk van een organisatie is het gedeelde patroon van gedachten en gedragingen?",
+    "opties": [
+      "Cultuur",
+      "Structuur",
+      "Beleid",
+      "Omgeving"
+    ],
+    "uitleg": "Structuur is de verdeling van taken, beleid de systematische manier om een doel te bereiken, omgeving alles wat de resultaten van buitenaf beïnvloedt.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-044",
+    "les": "1.1",
+    "kennis": [
+      "Organisatie en bedrijfskunde"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarmee begin je bij het opzetten van een organisatie?",
+    "opties": [
+      "Met het doel",
+      "Met de hiërarchische structuur",
+      "Met het toewijzen van taken",
+      "Met het organogram"
+    ],
+    "uitleg": "Eerst het doel, daarna taakidentificatie, het toewijzen van taken en bevoegdheden, en dan de hiërarchische structuur.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-045",
+    "les": "1.1",
+    "kennis": [
+      "Organisatie en bedrijfskunde"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk deelgebied van bedrijfskunde houdt zich bezig met het beheer van processen voor productie en levering?",
+    "opties": [
+      "Operations management",
+      "Strategisch management",
+      "Marketing management",
+      "Human Resource Management"
+    ],
+    "uitleg": "Operations management richt zich op efficiëntie, kwaliteit en procesverbetering bij productie en levering.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-046",
+    "les": "1.1",
+    "kennis": [
+      "Organisatie en bedrijfskunde",
+      "Organisatiestructuren"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat kenmerkt zelfsturende teams, zoals bij Buurtzorg?",
+    "opties": [
+      "Medewerkers hebben autonomie, zonder traditioneel management",
+      "Elk team heeft twee leidinggevenden",
+      "De directie neemt alle beslissingen",
+      "Teams worden na elk project ontbonden"
+    ],
+    "uitleg": "Bij zelfsturende teams ligt de regie bij de medewerkers zelf. De reader noemt Buurtzorg als voorbeeld.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-047",
+    "les": "1.1",
+    "kennis": [
+      "Treacy en Wiersema"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een bedrijf investeert zwaar in R&D om steeds als eerste met nieuwe producten te komen. Welke discipline van Treacy en Wiersema is dit?",
+    "opties": [
+      "Product leadership",
+      "Operational excellence",
+      "Customer intimacy",
+      "Kostenleiderschap"
+    ],
+    "uitleg": "Product leadership draait om innovatieve, hoogwaardige producten en vooroplopen in de markt.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-048",
+    "les": "1.1",
+    "kennis": [
+      "Treacy en Wiersema"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een hotelketen onthoudt de voorkeuren van elke gast en past het aanbod daarop aan. Welke discipline is dit?",
+    "opties": [
+      "Customer intimacy",
+      "Product leadership",
+      "Operational excellence",
+      "Schaalvoordeel"
+    ],
+    "uitleg": "Customer intimacy betekent investeren in klantenservice, klantbehoeften begrijpen en het aanbod aanpassen.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-049",
+    "les": "1.1",
+    "kennis": [
+      "Treacy en Wiersema"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is de kern van het model van Treacy en Wiersema?",
+    "opties": [
+      "Een bedrijf moet in één van de drie disciplines excelleren om concurrentievoordeel te behalen",
+      "Een bedrijf moet in alle drie de disciplines de beste zijn",
+      "Een bedrijf moet elk jaar van discipline wisselen",
+      "Een bedrijf moet de discipline van de grootste concurrent kopiëren"
+    ],
+    "uitleg": "Combineren mag, maar een duidelijke focus bepaalt de richting van alle activiteiten.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-050",
+    "les": "1.1",
+    "kennis": [
+      "Treacy en Wiersema"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk risico noemt de reader bij product leadership?",
+    "opties": [
+      "Hoge kosten voor onderzoek en ontwikkeling",
+      "Te veel standaardisatie",
+      "Afhankelijkheid van partners",
+      "Dubbele functies in elke divisie"
+    ],
+    "uitleg": "Bij productleiderschap zijn de R&D-kosten hoog. Bij operational excellence ligt het risico juist in standaardisatie.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-051",
+    "les": "1.1",
+    "kennis": [
+      "Organogram"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is het verschil tussen een taak en een functie?",
+    "opties": [
+      "Een taak is een geheel van concrete werkzaamheden; een functie is het geheel van taken, bevoegdheden en verantwoordelijkheden",
+      "Een taak hoort bij een afdeling; een functie bij een persoon",
+      "Een taak is tijdelijk; een functie is voor altijd",
+      "Er is geen verschil"
+    ],
+    "uitleg": "Een functie bundelt taken met de bijbehorende bevoegdheden en verantwoordelijkheden.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-052",
+    "les": "1.1",
+    "kennis": [
+      "Organogram"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat laat een organogram zien?",
+    "opties": [
+      "De relaties en hiërarchische verantwoordelijkheden binnen de organisatie",
+      "De volgorde van de stappen in een proces",
+      "De kosten en baten van een project",
+      "De oorzaken van een probleem"
+    ],
+    "uitleg": "Het organogram is de weergave van de structuur: wie valt onder wie.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-053",
+    "les": "1.1",
+    "kennis": [
+      "F-, P-, M- en G-indeling"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een verzekeraar heeft de afdelingen Particulieren, Zakelijk en Overheid. Welke indeling is dit?",
+    "opties": [
+      "M-indeling: naar markt",
+      "F-indeling: naar functie",
+      "P-indeling: naar product",
+      "G-indeling: naar regio"
+    ],
+    "uitleg": "Bij de M-indeling groepeer je naar markt of klantgroep. Het is een vorm van interne specialisatie.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-054",
+    "les": "1.1",
+    "kennis": [
+      "F-, P-, M- en G-indeling"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een pretparkketen heeft de afdelingen Noord, Midden en Zuid. Welke indeling is dit?",
+    "opties": [
+      "G-indeling",
+      "F-indeling",
+      "P-indeling",
+      "M-indeling"
+    ],
+    "uitleg": "De G-indeling groepeert geografisch, naar regio.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-055",
+    "les": "1.1",
+    "kennis": [
+      "F-, P-, M- en G-indeling"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is een nadeel van de F-indeling?",
+    "opties": [
+      "Weinig communicatie tussen afdelingen en beperkte flexibiliteit",
+      "Dubbele functies in elke afdeling",
+      "Te weinig specialisatie",
+      "Te veel focus op één markt"
+    ],
+    "uitleg": "De F-indeling geeft specialisatie en efficiëntie binnen functiegebieden, maar afdelingen werken minder samen. Dubbele functies zijn het nadeel van P, M en G.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-056",
+    "les": "1.1",
+    "kennis": [
+      "Organisatiestructuren"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In welke structuur heeft elke medewerker precies één direct leidinggevende en is er weinig ruimte voor specialisatie?",
+    "opties": [
+      "Lijnorganisatie",
+      "Matrixorganisatie",
+      "Netwerkorganisatie",
+      "Holacratische organisatie"
+    ],
+    "uitleg": "De lijnorganisatie is de eenvoudigste vorm: overzichtelijk, maar met weinig ruimte voor specialisatie en complexe besluitvorming.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-057",
+    "les": "1.1",
+    "kennis": [
+      "Organisatiestructuren"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een ICT-consultant rapporteert aan het hoofd van zijn vakgroep én aan de projectleider van zijn klantproject. Welke structuur is dit?",
+    "opties": [
+      "Matrixorganisatie",
+      "Lijn-staforganisatie",
+      "Divisieorganisatie",
+      "Functionele organisatie"
+    ],
+    "uitleg": "De matrix combineert functionele en projectmatige aansturing. Dat geeft flexibiliteit, maar vraagt duidelijke communicatie om conflicten te vermijden.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-058",
+    "les": "1.1",
+    "kennis": [
+      "Organisatiestructuren"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk nadeel hoort bij de divisieorganisatie?",
+    "opties": [
+      "Duplicatie van functies en daardoor hogere kosten",
+      "Silo's tussen functionele afdelingen",
+      "Onzekerheid door tijdelijke teams",
+      "Chaos zonder duidelijke afspraken"
+    ],
+    "uitleg": "Divisies functioneren min of meer zelfstandig en hebben elk hun eigen functies. Silo's horen bij de functionele organisatie.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-059",
+    "les": "1.1",
+    "kennis": [
+      "Organisatiestructuren"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Meerdere zelfstandige bedrijven werken samen aan één gemeenschappelijk doel. Wat is het aandachtspunt van deze structuur?",
+    "opties": [
+      "Afhankelijkheid van de partners",
+      "Bureaucratie door stafafdelingen",
+      "Twee leidinggevenden per medewerker",
+      "Weinig ruimte voor specialisatie"
+    ],
+    "uitleg": "Dit is de netwerkorganisatie. Die levert flexibiliteit en schaalvoordeel op, maar maakt afhankelijk van partners.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-060",
+    "les": "1.1",
+    "kennis": [
+      "Organisatiestructuren"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke ontwikkeling beperkt het aantal managementlagen tot een minimum, voor snellere besluitvorming en meer betrokkenheid?",
+    "opties": [
+      "Platte organisaties",
+      "Hybride werkmodellen",
+      "Ecosysteem-gedreven modellen",
+      "Divisiestructuren"
+    ],
+    "uitleg": "Platte organisaties hebben weinig tussenlagen. Hybride werken gaat over de combinatie van kantoor en thuis.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "org-061",
+    "les": "1.2",
+    "kennis": [
+      "Informatievoorziening"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is communicatie volgens de reader?",
+    "opties": [
+      "Het uitwisselen van informatie met de bedoeling de mening of handeling van de ontvanger te beïnvloeden",
+      "Het opslaan van gegevens op een medium",
+      "Het automatiseren van de informatievoorziening",
+      "Het vastleggen van afspraken in een organogram"
+    ],
+    "uitleg": "Communicatie vindt plaats tussen personen en machines en heeft een doel: de ontvanger iets laten denken of doen.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "org-062",
+    "les": "1.2",
+    "kennis": [
+      "Informatievoorziening"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Door de stilstand van twee achtbanen te vergelijken, weet de parkmanager welke als eerste onderhoud nodig heeft. Welke trede van de informatieladder is dit?",
+    "opties": [
+      "Kennis",
+      "Gegevens",
+      "Informatie",
+      "Communicatie"
+    ],
+    "uitleg": "Kennis is betekenis toekennen waarmee je een beslissing kunt nemen of een taak kunt uitvoeren.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "org-063",
+    "les": "1.2",
+    "kennis": [
+      "Informatievoorziening"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is de hoogste trede van de informatieladder, en wat houdt die in?",
+    "opties": [
+      "Wijsheid: kennis inzetten of toepassen",
+      "Kennis: gegevens in verband brengen",
+      "Informatie: feiten vastleggen op een medium",
+      "Gegevens: beslissingen nemen"
+    ],
+    "uitleg": "De ladder loopt van gegevens via informatie en kennis naar wijsheid.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "org-064",
+    "les": "1.2",
+    "kennis": [
+      "Informatievoorziening"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat zijn gegevens (data) volgens de reader?",
+    "opties": [
+      "Objectief waarneembare feiten op een medium, op zichzelf nog zonder betekenis",
+      "Feiten die aan een situatie gekoppeld zijn",
+      "Inzichten waarmee je een beslissing neemt",
+      "Meningen van medewerkers"
+    ],
+    "uitleg": "Voorbeelden uit de reader zijn 1, peer en €0,30. Pas in verband gebracht worden het informatie.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "org-065",
+    "les": "1.2",
+    "kennis": [
+      "Informatievoorziening"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Naast welke drie klassieke productiemiddelen zet de reader informatie?",
+    "opties": [
+      "Geld, arbeid en grondstoffen",
+      "Hardware, software en humanware",
+      "People, planet en profit",
+      "Tijd, kwaliteit en scope"
+    ],
+    "uitleg": "Informatie is net zo belangrijk als geld, arbeid en grondstoffen. Bij het inrichten van de informatievoorziening neem je die relatie mee.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "org-066",
+    "les": "1.2",
+    "kennis": [
+      "Informatievoorziening"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In de samenhang tussen organisatie, informatievoorziening en ICT staat elk onderdeel voor een vraag. Welke hoort bij informatievoorziening?",
+    "opties": [
+      "Het WAT: welke informatie is nodig",
+      "Het WAAROM: de eisen en behoeften",
+      "Het HOE: de kennis en middelen",
+      "Het WIE: de verantwoordelijke"
+    ],
+    "uitleg": "Communicatie is het waarom, informatievoorziening het wat en ICT het hoe.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "org-067",
+    "les": "1.2",
+    "kennis": [
+      "Informatievoorziening"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Opleiding, introductie en personeel vallen onder welk onderdeel van ICT?",
+    "opties": [
+      "Humanware",
+      "Hardware",
+      "Software",
+      "Governance"
+    ],
+    "uitleg": "Humanware zijn de organisatorische voorzieningen rond ICT. Hardware zijn de apparaten, software de programma's.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "org-068",
+    "les": "1.3",
+    "kennis": [
+      "IT-afdeling en IT-besturing"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waar staat de IT-afdeling doorgaans in het organogram?",
+    "opties": [
+      "Als stafafdeling, die alle andere onderdelen van dienst is",
+      "Als lijnafdeling onder Verkoop",
+      "Als zelfstandige divisie met een eigen markt",
+      "Buiten het organogram"
+    ],
+    "uitleg": "De IT-afdeling is doorgaans een stafafdeling. Het werk bestaat uit Change (ontwikkelen) en Run (onderhouden).",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "org-069",
+    "les": "1.3",
+    "kennis": [
+      "IT-afdeling en IT-besturing"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Onder welke taak van de IT-afdeling vallen regels over privacy, security en het gebruik van IT-systemen?",
+    "opties": [
+      "Governance",
+      "Infrastructuur",
+      "Functionaliteit",
+      "Run"
+    ],
+    "uitleg": "Governance is het invoeren van regels en richtlijnen. Infrastructuur gaat over hardware en netwerk, functionaliteit over applicaties en data.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "org-070",
+    "les": "1.3",
+    "kennis": [
+      "IT-afdeling en IT-besturing"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Waarop richt IT-governance zich?",
+    "opties": [
+      "Op een effectieve en verantwoorde inzet van IT-middelen ter ondersteuning van de bedrijfsdoelen",
+      "Op het zo goedkoop mogelijk inkopen van hardware",
+      "Op het ontwikkelen van zo veel mogelijk applicaties",
+      "Op het vervangen van medewerkers door automatisering"
+    ],
+    "uitleg": "Een goed kader zorgt dat IT-investeringen in lijn zijn met de doelen van de organisatie en waarde toevoegen.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "org-071",
+    "les": "1.3",
+    "kennis": [
+      "MVO"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Waar staan de drie P's van MVO voor?",
+    "opties": [
+      "People, Planet en Profit",
+      "Product, Prijs en Promotie",
+      "Plan, Proces en Project",
+      "Privacy, Performance en Prestatie"
+    ],
+    "uitleg": "MVO zoekt een balans tussen sociale, ecologische en economische waarde.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "org-072",
+    "les": "1.3",
+    "kennis": [
+      "MVO"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke uitspraak over MVO komt overeen met de uitgangspunten uit de reader?",
+    "opties": [
+      "MVO is een proces en geen eindbestemming: de doelen veranderen in de tijd",
+      "MVO is voor elk bedrijf hetzelfde",
+      "MVO is klaar zodra het keurmerk binnen is",
+      "MVO hoeft niet verantwoord te worden"
+    ],
+    "uitleg": "MVO is maatwerk, een doorlopend proces, en vraagt om actieve en transparante verantwoording.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "org-073",
+    "les": "1.3",
+    "kennis": [
+      "Duurzaamheid en Green IT"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke maatregel hoort bij Green IT aan de hardwarekant?",
+    "opties": [
+      "Apparatuur lang gebruiken en hergebruiken",
+      "Elk jaar de nieuwste apparatuur aanschaffen",
+      "Servers dag en nacht op vol vermogen laten draaien",
+      "Zo veel mogelijk losse apparaten per medewerker"
+    ],
+    "uitleg": "Bij hardware gaat Green IT om weinig schadelijke stoffen, hergebruik, lang gebruik en minimaal energieverbruik.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "org-074",
+    "les": "1.3",
+    "kennis": [
+      "Ethiek"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een wervingsalgoritme wijst vaker vrouwen af omdat het getraind is op oude data. Bij welk ethisch thema hoort dit?",
+    "opties": [
+      "Algoritme-bias en discriminatie",
+      "Digitale kloof en inclusiviteit",
+      "Technologische werkloosheid",
+      "Cybersecurity en digitale veiligheid"
+    ],
+    "uitleg": "Onbedoelde vooroordelen in AI leiden tot onrechtvaardige behandeling, bijvoorbeeld bij werving en kredietverlening.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "org-075",
+    "les": "1.3",
+    "kennis": [
+      "Ethiek"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Niet iedereen heeft thuis een computer of internet, waardoor sommige mensen digitale diensten niet kunnen gebruiken. Welk ethisch thema is dit?",
+    "opties": [
+      "Digitale kloof en inclusiviteit",
+      "Privacy en gegevensbescherming",
+      "Kunstmatige intelligentie en autonomie",
+      "Algoritme-bias en discriminatie"
+    ],
+    "uitleg": "De digitale kloof is ongelijkheid door verschil in toegang. Het antwoord is inclusieve producten voor diverse gebruikersgroepen.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "org-076",
+    "les": "1.3",
+    "kennis": [
+      "Business case"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat is een business case?",
+    "opties": [
+      "De zakelijke rechtvaardiging van een nieuw initiatief",
+      "De technische beschrijving van een systeem",
+      "Het contract met de leverancier",
+      "De handleiding voor de eindgebruiker"
+    ],
+    "uitleg": "Een business case begint bij de zakelijke behoeften en doelen en kwantificeert de verwachte voordelen.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "org-077",
+    "les": "1.3",
+    "kennis": [
+      "Business case"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke kosten horen bij de operationele kosten van een IT-project, en niet bij de initiële investering?",
+    "opties": [
+      "Personeel, energie en onderhoud",
+      "De aanschaf van hardware",
+      "De aanschaf van licenties",
+      "De inhuur voor de bouw van het systeem"
+    ],
+    "uitleg": "De initiële investering is eenmalig (hardware, software, licenties, externe diensten). Operationele kosten keren terug.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "org-078",
+    "les": "1.3",
+    "kennis": [
+      "Business case"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat doe je in de kosten-batenanalyse van een business case?",
+    "opties": [
+      "Alle projectkosten afzetten tegen de verwachte voordelen",
+      "De risico's indelen in een matrix",
+      "De stakeholders indelen op belang en invloed",
+      "De processen tekenen in BPMN"
+    ],
+    "uitleg": "De kosten-batenanalyse vergelijkt wat het project kost met wat het oplevert.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "org-079",
+    "les": "1.4",
+    "kennis": [
+      "Bedrijfsprocessen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is een proces?",
+    "opties": [
+      "Een reeks onderling verbonden activiteiten die input omzet in een product of dienst",
+      "Een afdeling in het organogram",
+      "Een lijst van medewerkers met hun taken",
+      "Een eenmalige opdracht met een einddatum"
+    ],
+    "uitleg": "In een proces wordt input via transformatie omgezet in output. Elke activiteit speelt een rol in het geheel.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-080",
+    "les": "1.4",
+    "kennis": [
+      "Bedrijfsprocessen"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wie houdt toezicht op het hele proces: ontwerp, uitvoering, monitoring en verbetering?",
+    "opties": [
+      "De proceseigenaar",
+      "De stakeholder",
+      "De eindgebruiker",
+      "De leverancier"
+    ],
+    "uitleg": "De proceseigenaar is verantwoordelijk voor het proces van begin tot eind.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-081",
+    "les": "1.4",
+    "kennis": [
+      "Bedrijfsprocessen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Roestvorming aan een attractie is een proces. Wat voor proces?",
+    "opties": [
+      "Een natuurlijk proces: het ontstaat vanzelf",
+      "Een kunstmatig proces: mensen houden het in stand",
+      "Een primair proces",
+      "Een bestuurlijk proces"
+    ],
+    "uitleg": "Natuurlijke processen ontstaan vanzelf. Kunstmatige processen worden door mensen gestart en in stand gehouden, zoals softwareontwikkeling.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-082",
+    "les": "1.4",
+    "kennis": [
+      "Bedrijfsprocessen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een raffinaderij draait dag en nacht door; een autoassemblage heeft een begin en een eind. Welk onderscheid is dit?",
+    "opties": [
+      "Continue tegenover discontinue processen",
+      "Natuurlijke tegenover kunstmatige processen",
+      "Primaire tegenover ondersteunende processen",
+      "Gewenste tegenover ongewenste output"
+    ],
+    "uitleg": "Continue processen gelden lang of altijd. Discontinue processen hebben een tijdelijk karakter.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-083",
+    "les": "1.4",
+    "kennis": [
+      "Bedrijfsprocessen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe heten de activiteiten binnen een proces, tussen invoer en uitvoer?",
+    "opties": [
+      "De doorvoer",
+      "De trigger",
+      "De omgeving",
+      "De eisen"
+    ],
+    "uitleg": "De doorvoer is de transformatie: een verandering van vorm, chemische aard, plaats of opslag.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-084",
+    "les": "1.4",
+    "kennis": [
+      "Bedrijfsprocessen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Auto rijklaar maken bestaat uit tanken, olie controleren en schoonmaken. Hoe verhoudt het zich tot het verkoopproces?",
+    "opties": [
+      "Het is een deelproces van het verkoopproces en heeft zelf ook weer deelprocessen",
+      "Het is een hoofdproces dat los staat van het verkoopproces",
+      "Het is een stakeholder van het verkoopproces",
+      "Het is de trigger van het verkoopproces"
+    ],
+    "uitleg": "Een proces kan tegelijk deelproces zijn van een ander proces. Zo ontstaat overzicht van volgorde en afhankelijkheid.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-085",
+    "les": "1.4",
+    "kennis": [
+      "Bedrijfsprocessen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "De directie stuurt en controleert alle andere processen in het park. Wat voor proces is dat?",
+    "opties": [
+      "Een bestuurlijk proces",
+      "Een primair proces",
+      "Een ondersteunend proces",
+      "Een natuurlijk proces"
+    ],
+    "uitleg": "Een bestuurlijk proces (managementproces) stuurt en controleert de andere processen.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-086",
+    "les": "1.4",
+    "kennis": [
+      "Bedrijfsprocessen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk kenmerk hoort bij primaire processen?",
+    "opties": [
+      "Ze zijn strak op elkaar afgestemd en gericht op efficiëntie en kosten",
+      "Ze zijn los georganiseerd met veel vrijheid",
+      "Ze zitten meestal in stafdiensten",
+      "Ze sturen de andere processen aan"
+    ],
+    "uitleg": "Primaire processen voegen direct waarde toe en zitten vaak in de lijn. Ondersteunende processen zijn minder strak georganiseerd.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-087",
+    "les": "1.4",
+    "kennis": [
+      "Stakeholderanalyse"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is de omgeving van een proces?",
+    "opties": [
+      "Alles buiten het proces dat er invloed op heeft of erdoor beïnvloed wordt",
+      "Het gebouw waarin het proces plaatsvindt",
+      "De stappen tussen invoer en uitvoer",
+      "De medewerkers die het proces uitvoeren"
+    ],
+    "uitleg": "De reader onderscheidt de directe omgeving (waaronder de stakeholders) en de indirecte omgeving (zoals wetgeving en publieke opinie).",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-088",
+    "les": "1.4",
+    "kennis": [
+      "Stakeholderanalyse"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wetgeving en publieke opinie beïnvloeden een proces. Tot welke omgeving horen ze?",
+    "opties": [
+      "De indirecte omgeving",
+      "De directe omgeving",
+      "De doorvoer",
+      "De probleemeigenaren"
+    ],
+    "uitleg": "Stakeholders horen tot de directe omgeving. Wetgeving, publieke opinie en jurisprudentie zijn indirect.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-089",
+    "les": "1.4",
+    "kennis": [
+      "Stakeholderanalyse"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat staat er op de assen van de matrix waarmee je stakeholders categoriseert?",
+    "opties": [
+      "Belang en invloed",
+      "Kans en impact",
+      "Kosten en baten",
+      "Tijd en geld"
+    ],
+    "uitleg": "In de belang-invloedmatrix staat invloed verticaal en belang horizontaal. Kans en impact horen bij de risicomatrix.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-090",
+    "les": "1.4",
+    "kennis": [
+      "Stakeholderanalyse"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In welke volgorde doorloop je een stakeholderanalyse?",
+    "opties": [
+      "Identificeren, categoriseren, strategie bepalen",
+      "Strategie bepalen, identificeren, categoriseren",
+      "Categoriseren, strategie bepalen, identificeren",
+      "Identificeren, strategie bepalen, categoriseren"
+    ],
+    "uitleg": "Eerst breng je de belanghebbenden in kaart, dan typeer je ze op belang en invloed, en dan kies je per kwadrant een strategie.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-091",
+    "les": "1.4",
+    "kennis": [
+      "Stakeholderanalyse"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Gemeente, omwonenden en milieuorganisaties: tot welke groep belanghebbenden rekent de reader deze?",
+    "opties": [
+      "Maatschappelijke belanghebbenden",
+      "Interne belanghebbenden",
+      "Commerciële belanghebbenden",
+      "Probleemeigenaren"
+    ],
+    "uitleg": "De reader onderscheidt interne, maatschappelijke en commerciële belanghebbenden. Leveranciers en transportbedrijven zijn commercieel.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-092",
+    "les": "1.4",
+    "kennis": [
+      "Procesmanagement"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Bekijk de cyclus. In welke fase monitor je de processen op prestaties en pak je afwijkingen snel aan?",
+    "opties": [
+      "Afstemmen",
+      "Herkennen",
+      "Analyseren",
+      "Implementeren"
+    ],
+    "uitleg": "Afstemmen volgt op implementeren: je bewaakt of het proces doet wat het moet doen.",
+    "beeld": "procesmanagement.png",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-093",
+    "les": "1.4",
+    "kennis": [
+      "Procesmanagement"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Bekijk de cyclus. Wat doe je in de eerste fase, Herkennen?",
+    "opties": [
+      "Alle relevante processen identificeren en documenteren, met input, activiteiten, output en knelpunten",
+      "De processen opnieuw ontwerpen",
+      "Medewerkers trainen in de nieuwe werkwijze",
+      "De prestaties meten met KPI's"
+    ],
+    "uitleg": "Herkennen is in kaart brengen wat er is. Daarna volgt analyseren: zwakke punten en inefficiënties zoeken.",
+    "beeld": "procesmanagement.png",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-094",
+    "les": "1.4",
+    "kennis": [
+      "Procesmanagement"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Waarom tekent de reader procesmanagement als een cirkel?",
+    "opties": [
+      "Omdat het een cyclisch proces is: na bijsturen begin je opnieuw met herkennen",
+      "Omdat alle fasen tegelijk plaatsvinden",
+      "Omdat de volgorde van de fasen niet uitmaakt",
+      "Omdat het proces na één ronde klaar is"
+    ],
+    "uitleg": "Procesmanagement is continu verbeteren. De zes fasen volgen elkaar steeds opnieuw op.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-095",
+    "les": "1.4",
+    "kennis": [
+      "Procesmanagement"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Uit welke drie stappen bestaat de methode om een bedrijfsproces te analyseren?",
+    "opties": [
+      "Processchema maken, waardetoevoeging in kaart brengen, beoogd resultaat evalueren",
+      "Risico's identificeren, kwalificeren en mitigeren",
+      "IST beschrijven, SOLL beschrijven, GAP bepalen",
+      "Stakeholders identificeren, categoriseren en informeren"
+    ],
+    "uitleg": "Eerst beschrijf je input, output en stappen, daarna analyseer je de waarde per stap, en dan beoordeel je het resultaat voor de klant.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-096",
+    "les": "1.4",
+    "kennis": [
+      "Waardeketen van Porter"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Waarbij helpt het onderscheid tussen primaire en ondersteunende activiteiten in de waardeketen?",
+    "opties": [
+      "Bij de keuze om activiteiten zelf uit te voeren of uit te besteden",
+      "Bij het tekenen van swimlanes",
+      "Bij het indelen van risico's op kans en impact",
+      "Bij het schrijven van user stories"
+    ],
+    "uitleg": "De indeling laat zien waar de marge ontstaat en wat de kerncompetenties zijn. Dat stuurt de keuze tussen zelf doen en uitbesteden.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-097",
+    "les": "1.4",
+    "kennis": [
+      "Waardeketen van Porter"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke rij bevat alleen primaire activiteiten uit de waardeketen?",
+    "opties": [
+      "Inkoop, productie, marketing en distributie",
+      "HR-management en technologische ontwikkeling",
+      "Productie, HR-management en inkoop",
+      "Marketing, infrastructuur en service"
+    ],
+    "uitleg": "Primair zijn inkoop, productie, marketing, distributie en after-sales service. HR en technologie zijn ondersteunend.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-098",
+    "les": "1.4",
+    "kennis": [
+      "KSF en KPI"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "\"Deskundige monteurs die elke attractie van binnen en buiten kennen.\" Wat is dit voor een pretpark?",
+    "opties": [
+      "Een KSF: een cruciaal element voor succes op lange termijn",
+      "Een KPI: een meetbare waarde",
+      "Een GAP: het verschil tussen nu en straks",
+      "Een trigger: de start van een proces"
+    ],
+    "uitleg": "Een Key Success Factor is een kerncompetentie of marktbehoefte. Een KPI maakt prestaties meetbaar, zoals het aantal storingen per maand.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-099",
+    "les": "1.4",
+    "kennis": [
+      "KSF en KPI"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Op welke niveaus kun je KPI's gebruiken?",
+    "opties": [
+      "Operationeel, tactisch en strategisch",
+      "Alleen strategisch",
+      "Alleen operationeel",
+      "Alleen financieel"
+    ],
+    "uitleg": "KPI's meten prestaties ten opzichte van doelen op alle drie de niveaus.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-100",
+    "les": "1.4",
+    "kennis": [
+      "IST, SOLL en GAP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarmee beschrijf je de IST-situatie doorgaans?",
+    "opties": [
+      "Met procesbeschrijvingen en schema's, aangevuld met gesprekken en interviews",
+      "Met een benchmark of brainstorm",
+      "Met een risicomatrix",
+      "Met een implementatieplan"
+    ],
+    "uitleg": "De IST is de huidige situatie. De SOLL haal je uit interviews, benchmarkonderzoek of een brainstorm.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-101",
+    "les": "1.4",
+    "kennis": [
+      "IST, SOLL en GAP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Monteurs willen storingen digitaal kunnen melden en direct de historie zien. Welk deel van de probleemaanpak beschrijft dit?",
+    "opties": [
+      "SOLL",
+      "IST",
+      "GAP",
+      "Trigger"
+    ],
+    "uitleg": "De SOLL is de gewenste situatie. De IST is hoe het nu gaat, de GAP het verschil.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-102",
+    "les": "1.4",
+    "kennis": [
+      "5W2H"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke twee vragen vormen de 2H van 5W2H?",
+    "opties": [
+      "Hoe is het probleem zichtbaar, en hoeveel mensen, klachten en schade betreft het",
+      "Hoe lossen we het op, en hoe snel",
+      "Hoe duur is het, en hoe lang duurt het",
+      "Hoe is het ontstaan, en hoe vaak komt het voor"
+    ],
+    "uitleg": "De vijf W's zijn wie, wat, wanneer, waar en waarom. De H's zijn hoe en hoeveel.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-103",
+    "les": "1.4",
+    "kennis": [
+      "5W2H"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Met welke vraag van 5W2H achterhaal je in welk proces of deelproces het probleem zit?",
+    "opties": [
+      "Waar",
+      "Wie",
+      "Wanneer",
+      "Waarom"
+    ],
+    "uitleg": "Waar wijst het proces of deelproces aan. Wie gaat over wie het probleem ervaart, wanneer over het ontstaan.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-104",
+    "les": "1.4",
+    "kennis": [
+      "Ishikawa-diagram"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bekijk het Ishikawa-diagram. Wat staat er in de kop, rechts?",
+    "opties": [
+      "Het probleem of effect waarvan je de oorzaken zoekt",
+      "De belangrijkste oorzaak",
+      "De oplossing",
+      "De proceseigenaar"
+    ],
+    "uitleg": "De kop van de vis is het effect. Aan de graten hangen de categorieën met mogelijke oorzaken.",
+    "beeld": "ishikawa.png",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-105",
+    "les": "1.4",
+    "kennis": [
+      "Ishikawa-diagram"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bekijk het Ishikawa-diagram. Wat is het verschil tussen een primaire en een secundaire oorzaak?",
+    "opties": [
+      "Een primaire oorzaak hangt direct aan de graat van een categorie; een secundaire oorzaak hangt aan een primaire",
+      "Een primaire oorzaak is belangrijker dan elke secundaire",
+      "Een primaire oorzaak staat boven de lijn, een secundaire eronder",
+      "Een primaire oorzaak is menselijk, een secundaire technisch"
+    ],
+    "uitleg": "Secundaire oorzaken zijn de oorzaken achter een oorzaak. Ze hangen aan de zij-assen.",
+    "beeld": "ishikawa.png",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-106",
+    "les": "1.4",
+    "kennis": [
+      "Ishikawa-diagram"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Onder welke categorie van het Ishikawa-diagram vallen regels, procedures en voorschriften?",
+    "opties": [
+      "Methoden",
+      "Mensen",
+      "Materialen",
+      "Milieu"
+    ],
+    "uitleg": "Methoden beschrijft hoe het proces wordt uitgevoerd en welke eisen daarbij gelden.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "org-107",
+    "les": "1.4",
+    "kennis": [
+      "Ishikawa-diagram"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een storing treedt alleen op bij vorst. Onder welke categorie van het Ishikawa-diagram noteer je deze oorzaak?",
+    "opties": [
+      "Milieu",
+      "Machines",
+      "Metingen",
+      "Methoden"
+    ],
+    "uitleg": "Milieu omvat omgevingsvoorwaarden zoals plaats, tijd, seizoen, temperatuur en cultuur.",
+    "bron": "Reader, §1.4"
+  }
+]

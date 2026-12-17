@@ -1,0 +1,1145 @@
+[
+  {
+    "id": "sw-090",
+    "les": "2.2",
+    "kennis": [
+      "SDLC en V-model"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Waar staat de afkorting SDLC voor?",
+    "opties": [
+      "System/software development lifecycle",
+      "Software design and logic cycle",
+      "Structured development language concept",
+      "System deployment and launch control"
+    ],
+    "uitleg": "De SDLC is het ontwikkelproces: de activiteiten die nodig zijn om ICT te maken of te verbeteren.",
+    "bron": "Reader, §2.2.1"
+  },
+  {
+    "id": "sw-091",
+    "les": "2.2",
+    "kennis": [
+      "SDLC en V-model"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Waar staat de V in V-model voor?",
+    "opties": [
+      "Verificatie en validatie",
+      "Versiebeheer",
+      "Volgorde van de fasen",
+      "Veranderingsanalyse"
+    ],
+    "uitleg": "Links staan de ontwikkelactiviteiten, rechts de bijpassende validatie-activiteiten (testen).",
+    "bron": "Reader, §2.2.1"
+  },
+  {
+    "id": "sw-092",
+    "les": "2.2",
+    "kennis": [
+      "SDLC en V-model"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Waarom worden onderhouden en exploiteren meestal buiten een project gelaten?",
+    "opties": [
+      "Ze zijn procesmatig van aard en niet vooraf in de tijd begrensd, zoals een project",
+      "Ze horen niet bij de SDLC",
+      "Ze worden door de opdrachtgever zelf uitgevoerd",
+      "Ze komen alleen bij lineair werken voor"
+    ],
+    "uitleg": "Een project heeft een begin en een eind; onderhoud en exploitatie lopen door. DevOps neemt ze juist wel mee.",
+    "bron": "Reader, §2.2.1"
+  },
+  {
+    "id": "sw-093",
+    "les": "2.2",
+    "kennis": [
+      "SDLC en V-model"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Welke recente aanpak voegt onderhouden en exploiteren wél toe aan de mix van ontwikkelactiviteiten?",
+    "opties": [
+      "DevOps",
+      "Waterval",
+      "Prince2",
+      "TMap NExT"
+    ],
+    "uitleg": "DevOps combineert ontwikkelen (Dev) en beheer (Ops). TMap NExT is een testmethode.",
+    "bron": "Reader, §2.2.1"
+  },
+  {
+    "id": "sw-094",
+    "les": "2.2",
+    "kennis": [
+      "SDLC en V-model"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Lineair werken lijkt efficiënt, omdat elke activiteit maar één keer wordt uitgevoerd. Wanneer ontstaat het probleem?",
+    "opties": [
+      "Zodra je rekening houdt met fouten die in het proces kunnen optreden",
+      "Zodra er meer dan één ontwikkelaar meewerkt",
+      "Zodra de software getest moet worden",
+      "Zodra het project langer dan een jaar duurt"
+    ],
+    "uitleg": "Elke activiteit bouwt voort op de vorige; een fout uit een vroege fase werkt dus door in alles wat volgt.",
+    "bron": "Reader, §2.2.1"
+  },
+  {
+    "id": "sw-095",
+    "les": "2.2",
+    "kennis": [
+      "SDLC en V-model"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Hoe wordt 100% lineair werken in de literatuur vaak genoemd, en wat vond Royce ervan, die het als eerste beschreef?",
+    "opties": [
+      "Waterval; hij raadde het af",
+      "Waterval; hij raadde het aan voor grote projecten",
+      "Scrum; hij raadde het af",
+      "Iteratief; hij raadde het aan voor hardware"
+    ],
+    "uitleg": "Royce beschreef het in 1970 en raadde het zelf al af. Toch werd het op grote schaal toegepast, met veel papierwerk.",
+    "bron": "Reader, §2.2.1"
+  },
+  {
+    "id": "sw-096",
+    "les": "2.2",
+    "kennis": [
+      "SDLC en V-model"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Welk voorbeeld geeft de reader van een situatie waarin puur agile werken heel lastig of onmogelijk is?",
+    "opties": [
+      "Het bouwen van de Noord-Zuidlijn in Amsterdam",
+      "Het ontwikkelen van een webshop",
+      "Het Space-Shuttle-project",
+      "Het schrijven van een unittest"
+    ],
+    "uitleg": "Bij fysieke bouw, en in de ICT bij hardware, kun je niet eindeloos bijsturen. Het Space-Shuttle-project is het voorbeeld van extreem lineair werken.",
+    "bron": "Reader, §2.2.1"
+  },
+  {
+    "id": "sw-097",
+    "les": "2.2",
+    "kennis": [
+      "SDLC en V-model"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Welke activiteiten worden in een Scrum-sprint voor één user story zoveel mogelijk lineair uitgevoerd?",
+    "opties": [
+      "Analyse, functioneel ontwerp, technisch ontwerp, realisatie en testen",
+      "Planning, beheer, voorbereiding, specificatie en afronding",
+      "Ontwikkeling, test, acceptatie en productie",
+      "Onderhouden en exploiteren"
+    ],
+    "uitleg": "Binnen een sprint loop je voor één story de V in het klein door. Het tweede rijtje zijn fasen van het testproces, het derde is OTAP.",
+    "bron": "Reader, §2.2.1"
+  },
+  {
+    "id": "sw-098",
+    "les": "2.2",
+    "kennis": [
+      "SDLC en V-model"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wat is volgens de reader het geval met de activiteit 'analyse' op de verschillende architectuurlagen?",
+    "opties": [
+      "Het is een paraplubegrip: per laag heeft het een andere naam en wordt iets anders geanalyseerd",
+      "Het wordt alleen op de applicatielaag uitgevoerd",
+      "Het is op elke laag precies dezelfde activiteit",
+      "Het valt buiten de SDLC"
+    ],
+    "uitleg": "Veranderingsanalyse, informatieanalyse, probleemanalyse en requirementsanalyse zijn verschijningsvormen van dezelfde activiteit.",
+    "bron": "Reader, §2.2.1"
+  },
+  {
+    "id": "sw-099",
+    "les": "2.2",
+    "kennis": [
+      "Testsoorten"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Hoeveel fouten maken zelfs goede softwareontwikkelaars volgens de reader gemiddeld per 1000 regels code?",
+    "opties": [
+      "Tussen de 15 en 50",
+      "Minder dan 1",
+      "Ongeveer 5",
+      "Meer dan 200"
+    ],
+    "uitleg": "Na testen blijft in veelgebruikte software gemiddeld nog één fout per duizend regels over.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "sw-100",
+    "les": "2.2",
+    "kennis": [
+      "Testsoorten"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "De correctheid van software is wiskundig te bewijzen. Waarom testen ontwikkelaars dan toch liever?",
+    "opties": [
+      "Bewijzen is heel duur; testen is goedkoper, maar per definitie niet volledig",
+      "Een bewijs geldt alleen voor kleine programma's",
+      "Testen vindt alle fouten, een bewijs niet",
+      "Een bewijs kan alleen door de opdrachtgever geleverd worden"
+    ],
+    "uitleg": "Omdat testen nooit volledig is, werk je risicogedreven: waar het risico het grootst is, test je het meest.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "sw-101",
+    "les": "2.2",
+    "kennis": [
+      "Testsoorten"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Uit welke twee onderdelen bestaat een testmethode?",
+    "opties": [
+      "Het proces en de technieken",
+      "De unittest en de acceptatietest",
+      "De testomgeving en de productieomgeving",
+      "Het testplan en het testrapport"
+    ],
+    "uitleg": "Het proces (bij TMap NExT zeven fasen) houdt het overzicht; de technieken zijn de gereedschapskist.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "sw-102",
+    "les": "2.2",
+    "kennis": [
+      "Testsoorten"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "In hoeveel fasen verdeelt TMap NExT de testactiviteiten, en welke is de eerste?",
+    "opties": [
+      "Zeven; planning",
+      "Vier; ontwikkeling",
+      "Drie; unittest",
+      "Vijf; specificatie"
+    ],
+    "uitleg": "Planning, beheer, inrichting en beheer infrastructuur, voorbereiding, specificatie, uitvoering en afronding.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "sw-103",
+    "les": "2.2",
+    "kennis": [
+      "Testsoorten"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Welke drie soorten testen bespreekt de reader?",
+    "opties": [
+      "Development test (unittest), acceptance test en regressietest",
+      "Unittest, integratietest en stresstest",
+      "Alfatest, bètatest en gebruikerstest",
+      "Black-box-test, white-box-test en grey-box-test"
+    ],
+    "uitleg": "Dit zijn de drie die je zelf gaat toepassen.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "sw-104",
+    "les": "2.2",
+    "kennis": [
+      "Testsoorten"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat is het doel van unittesten?",
+    "opties": [
+      "Bewijzen dat de unit in alle omstandigheden correct werkt",
+      "Vaststellen dat het hele systeem aan de functionele eisen voldoet",
+      "Controleren of niet-gewijzigde onderdelen nog werken",
+      "Eindgebruikers laten wennen aan het systeem"
+    ],
+    "uitleg": "Een unit is het kleinst mogelijke nuttige stukje code, bijvoorbeeld een functie. Het hele systeem toetsen aan de eisen is de acceptatietest.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "sw-105",
+    "les": "2.2",
+    "kennis": [
+      "Testsoorten"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Een functie moet bij een voorraad tot en met 1000 het getal tonen en daarboven 'Ruime voorraad beschikbaar'. Bij 1000 toont ze 'Ruime voorraad beschikbaar'. Wat laat dit voorbeeld uit de reader zien?",
+    "opties": [
+      "Je test juist de waarden rond de grens (999, 1000, 1001), want daar zitten de fouten",
+      "Een unittest hoeft alleen gewone waarden te testen",
+      "De fout zit in de requirement, niet in de code",
+      "Negatieve waarden testen is overbodig"
+    ],
+    "uitleg": "De test met 1000 vond de fout; 800 en 1200 hadden hem niet gevonden. De reader test ook 0 en −1000 en stelt daar de vraag bij of dat wenselijk is.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "sw-106",
+    "les": "2.2",
+    "kennis": [
+      "Testsoorten"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bij het unittesten blijkt dat de functie een negatieve voorraad gewoon afdrukt. Wat is het advies in de reader?",
+    "opties": [
+      "Overleg met de product owner of dat wenselijk is",
+      "Pas de code direct aan zodat negatieve waarden geweigerd worden",
+      "Negeer het: de test staat op akkoord",
+      "Verwijder de testregel uit het testrapport"
+    ],
+    "uitleg": "De requirement zegt er niets over, dus het is aan de opdrachtgever. De tester signaleert en beslist niet zelf.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "sw-107",
+    "les": "2.2",
+    "kennis": [
+      "Testsoorten",
+      "Testplan"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wie voeren de functionele acceptatietest uit, en aan de hand waarvan?",
+    "opties": [
+      "De ontwikkelaar en de gebruiker samen, met use cases, requirements en testscenario's",
+      "Alleen de programmeur, met de broncode",
+      "Alleen de product owner, met de planning",
+      "Een geautomatiseerde pipeline, met de unittests"
+    ],
+    "uitleg": "Ze werken met het volledige systeem om vast te stellen of het doet wat het moet doen.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "sw-108",
+    "les": "2.2",
+    "kennis": [
+      "Testplan"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Uit welke onderdelen bestaat het testscenario 'Product toevoegen aan winkelwagen' in de reader?",
+    "opties": [
+      "Doel, voorwaarden, stappen en verwacht resultaat",
+      "Invoer, resultaat, check en opmerking",
+      "Planning, uitvoering en afronding",
+      "Requirement, prioriteit en type"
+    ],
+    "uitleg": "Invoer, resultaat, check en opmerking zijn de kolommen van de tabel met unittestresultaten.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "sw-109",
+    "les": "2.2",
+    "kennis": [
+      "Testplan"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "In het testscenario van de winkelwagen staat: 'De gebruiker is ingelogd op de website'. Wat voor onderdeel van het scenario is dat?",
+    "opties": [
+      "Een voorwaarde",
+      "Een stap",
+      "Een verwacht resultaat",
+      "Het doel"
+    ],
+    "uitleg": "Een voorwaarde moet waar zijn voordat je de stappen uitvoert. Het verwachte resultaat is wat je na de stappen controleert.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "sw-110",
+    "les": "2.2",
+    "kennis": [
+      "Testsoorten"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Op welke testniveaus kun je regressietesten uitvoeren?",
+    "opties": [
+      "Op alle niveaus: development, system en acceptance",
+      "Alleen op development-niveau",
+      "Alleen op acceptance-niveau",
+      "Alleen in de productieomgeving"
+    ],
+    "uitleg": "Regressietesten is het herhalen van eerdere tests na een wijziging, en dat kan op elk niveau.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "sw-111",
+    "les": "2.2",
+    "kennis": [
+      "OTAP en Git"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wat is het doel van een OTAP-strategie?",
+    "opties": [
+      "De kwaliteit en betrouwbaarheid van software waarborgen voordat ze live gaat",
+      "Software sneller schrijven door fasen over te slaan",
+      "De kosten van servers verlagen",
+      "Ontwikkelaars en testers van elkaar scheiden"
+    ],
+    "uitleg": "Door de omgevingen te scheiden voer je wijzigingen gecontroleerd door en blijven risico's beheersbaar.",
+    "bron": "Reader, §2.2.3"
+  },
+  {
+    "id": "sw-112",
+    "les": "2.2",
+    "kennis": [
+      "OTAP en Git"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Welke soorten tests noemt de reader bij de T van OTAP?",
+    "opties": [
+      "Unittests, integratietests en systeemtests",
+      "Alleen de user acceptance test",
+      "Alleen regressietests",
+      "Tests door eindgebruikers in productie"
+    ],
+    "uitleg": "In de testfase controleer je functionaliteit, performance en stabiliteit. De UAT door eindgebruikers hoort bij de A.",
+    "bron": "Reader, §2.2.3"
+  },
+  {
+    "id": "sw-113",
+    "les": "2.2",
+    "kennis": [
+      "OTAP en Git"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Waarom is de feedback uit de acceptatiefase zo belangrijk?",
+    "opties": [
+      "Eindgebruikers zien problemen die bij ontwikkelen en testen over het hoofd zijn gezien",
+      "Alleen eindgebruikers mogen bugs melden",
+      "In deze fase wordt de code pas geschreven",
+      "Zonder deze feedback werkt Git niet"
+    ],
+    "uitleg": "Het is het perspectief van de gebruiker, in een gecontroleerde omgeving die op productie lijkt.",
+    "bron": "Reader, §2.2.3"
+  },
+  {
+    "id": "sw-114",
+    "les": "2.2",
+    "kennis": [
+      "OTAP en Git"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wat blijft volgens de reader belangrijk nadat de software in productie is uitgerold?",
+    "opties": [
+      "De software monitoren, om problemen snel te kunnen aanpakken",
+      "De testomgeving verwijderen",
+      "Alle branches samenvoegen tot één",
+      "De acceptatietest herhalen met nieuwe gebruikers"
+    ],
+    "uitleg": "De uitrol plan je zorgvuldig om de bedrijfsvoering niet te verstoren, en daarna blijf je monitoren.",
+    "bron": "Reader, §2.2.3"
+  },
+  {
+    "id": "sw-115",
+    "les": "2.2",
+    "kennis": [
+      "OTAP en Git"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wat voor systeem is Git?",
+    "opties": [
+      "Een gedistribueerd versiebeheersysteem",
+      "Een testmethode",
+      "Een programmeertaal",
+      "Een databasemanagementsysteem"
+    ],
+    "uitleg": "Met Git werken ontwikkelaars samen aan een codebase en worden alle wijzigingen bijgehouden.",
+    "bron": "Reader, §2.2.4"
+  },
+  {
+    "id": "sw-116",
+    "les": "2.2",
+    "kennis": [
+      "OTAP en Git"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Welke mechanismen biedt Git om bij te houden welke versie naar productie is gegaan?",
+    "opties": [
+      "Tags en releases",
+      "Branches en merges",
+      "Commits en pushes",
+      "Forks en clones"
+    ],
+    "uitleg": "Branches en merges gebruik je om te ontwikkelen en door te zetten; tags en releases markeren de versies in productie.",
+    "bron": "Reader, §2.2.4"
+  },
+  {
+    "id": "sw-117",
+    "les": "2.2",
+    "kennis": [
+      "OTAP en Git"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Welke drie voordelen noemt de reader van Git binnen de OTAP-cyclus?",
+    "opties": [
+      "Versiebeheer, collaboratie en automatisering",
+      "Snelheid, veiligheid en schaalbaarheid",
+      "Planning, beheer en afronding",
+      "Ontwerpen, bouwen en testen"
+    ],
+    "uitleg": "Eerdere versies herstellen, gelijktijdig werken zonder elkaar te hinderen, en stappen automatiseren met CI/CD-pipelines.",
+    "bron": "Reader, §2.2.4"
+  },
+  {
+    "id": "sw-118",
+    "les": "2.2",
+    "kennis": [
+      "OTAP en Git"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Waar staat CI/CD voor, en wat automatiseer je ermee in de OTAP-cyclus?",
+    "opties": [
+      "Continuous Integration/Continuous Deployment; bijvoorbeeld het overzetten van code tussen omgevingen",
+      "Code Inspection/Code Delivery; het nakijken van code door collega's",
+      "Central Index/Central Database; het opslaan van versies",
+      "Controlled Input/Controlled Data; het valideren van invoer"
+    ],
+    "uitleg": "Git is de kerncomponent van zo'n pipeline.",
+    "bron": "Reader, §2.2.4"
+  },
+  {
+    "id": "sw-119",
+    "les": "2.2",
+    "kennis": [
+      "OTAP en Git"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Van welke branch naar welke branch gaan wijzigingen op het moment dat ze zijn goedgekeurd voor productie?",
+    "opties": [
+      "Van de acceptatiebranch naar de productiebranch",
+      "Van de featurebranch rechtstreeks naar de productiebranch",
+      "Van de testbranch naar de productiebranch",
+      "Van de productiebranch naar de acceptatiebranch"
+    ],
+    "uitleg": "Elke omgeving wordt doorlopen: geen omgeving wordt overgeslagen.",
+    "bron": "Reader, §2.2.4"
+  },
+  {
+    "id": "sw-120",
+    "les": "2.4",
+    "kennis": [
+      "Scope"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat betekent scoping in Python?",
+    "opties": [
+      "De zichtbaarheid van variabelen: waar ze gemaakt zijn en waar je erbij kunt",
+      "Het datatype dat een variabele heeft",
+      "De volgorde waarin functies worden uitgevoerd",
+      "Het aantal parameters van een functie"
+    ],
+    "uitleg": "Er zijn hoofdzakelijk twee typen: lokaal en globaal.",
+    "bron": "Reader, §2.4.1"
+  },
+  {
+    "id": "sw-121",
+    "les": "2.4",
+    "kennis": [
+      "Scope"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Er bestaan een lokale en een globale variabele met dezelfde naam. Welke gebruikt Python binnen de functie?",
+    "opties": [
+      "De lokale variabele",
+      "De globale variabele",
+      "De variabele die het laatst een waarde kreeg",
+      "Geen van beide: Python geeft een foutmelding"
+    ],
+    "uitleg": "Lokaal gaat voor globaal. De globale variabele blijft daarbuiten ongewijzigd.",
+    "bron": "Reader, §2.4.1"
+  },
+  {
+    "id": "sw-122",
+    "les": "2.4",
+    "kennis": [
+      "Scope"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Welke twee bezwaren noemt de reader tegen ruim gebruik van globale variabelen?",
+    "opties": [
+      "Onnodig geheugengebruik en verwarring in grotere, complexe code",
+      "Ze zijn trager en kunnen geen tekst bevatten",
+      "Ze werken niet in functies en niet in lussen",
+      "Ze kunnen niet gewijzigd worden en niet geprint"
+    ],
+    "uitleg": "Wees terughoudend: de code wordt minder begrijpelijk en foutgevoeliger.",
+    "bron": "Reader, §2.4.1"
+  },
+  {
+    "id": "sw-123",
+    "les": "2.4",
+    "kennis": [
+      "Scope"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Je wilt een variabele die je in een functie een waarde geeft, ook buiten die functie gebruiken. Welk statement noemt de reader daarvoor?",
+    "opties": [
+      "global",
+      "return",
+      "import",
+      "def"
+    ],
+    "uitleg": "Met global maak je de variabele in de functie globaal. De reader raadt wel terughoudendheid aan.",
+    "bron": "Reader, §2.4.1"
+  },
+  {
+    "id": "sw-124",
+    "les": "2.4",
+    "kennis": [
+      "Scope"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat gebeurt er als je een lokale variabele buiten haar functie probeert te gebruiken?",
+    "opties": [
+      "Je krijgt een fout, want de variabele is buiten haar scope",
+      "Je krijgt de waarde None",
+      "Je krijgt de laatste waarde die ze in de functie had",
+      "Python maakt er automatisch een globale variabele van"
+    ],
+    "uitleg": "Een lokale variabele bestaat alleen binnen de functie waarin ze gedefinieerd is.",
+    "bron": "Reader, §2.4.1"
+  },
+  {
+    "id": "sw-125",
+    "les": "2.4",
+    "kennis": [
+      "Functies"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Waarvoor dient een default waarde in de def-regel van een functie?",
+    "opties": [
+      "Als je de functie aanroept zonder waarde voor die parameter, krijgt hij de default waarde",
+      "De parameter kan daarna niet meer een andere waarde krijgen",
+      "De functie geeft die waarde terug als er een fout optreedt",
+      "De variabele wordt daardoor globaal"
+    ],
+    "uitleg": "Zo kun je de functie met en zonder dat argument aanroepen.",
+    "bron": "Reader, §2.4.1"
+  },
+  {
+    "id": "sw-126",
+    "les": "2.4",
+    "kennis": [
+      "Functies",
+      "Trace and Explain"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat print dit programma?",
+    "code": "def som(getal1, getal2=1):\n    return getal1 + getal2\n\nprint(som(5, 8))\nprint(som(5))",
+    "opties": [
+      "13 en daarna 6",
+      "13 en daarna 5",
+      "13 en daarna een foutmelding",
+      "6 en daarna 6"
+    ],
+    "uitleg": "De eerste aanroep geeft 8 mee voor getal2; de tweede geeft niets mee, dus geldt de default waarde 1.",
+    "bron": "Reader, §2.4.1"
+  },
+  {
+    "id": "sw-127",
+    "les": "2.4",
+    "kennis": [
+      "Modules"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Je hebt de functie `gemiddeld` opgeslagen in het bestand functies.py. Wat heb je daarmee gemaakt?",
+    "opties": [
+      "Een eigen module, die je in een ander bestand kunt importeren",
+      "Een globale variabele",
+      "Een klasse",
+      "Een virtuele omgeving"
+    ],
+    "uitleg": "Modules zijn er niet alleen voorgedefinieerd in Python; je kunt ze ook zelf schrijven.",
+    "bron": "Reader, §2.4.2"
+  },
+  {
+    "id": "sw-128",
+    "les": "3.1",
+    "kennis": [
+      "Web-API's"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat is een API volgens de reader?",
+    "opties": [
+      "Een Application Programming Interface: een manier om data online beschikbaar te maken",
+      "Een Advanced Python Interpreter: een snellere versie van Python",
+      "Een Automated Process Integration: een manier om tests te automatiseren",
+      "Een Application Protocol Index: een lijst van poortnummers"
+    ],
+    "uitleg": "Via een URL met parameters vraag je data op.",
+    "bron": "Reader, §3.1.1"
+  },
+  {
+    "id": "sw-129",
+    "les": "3.1",
+    "kennis": [
+      "Web-API's",
+      "JSON"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "In welke vorm komt het antwoord van een web-API over het algemeen terug?",
+    "opties": [
+      "Als JSON of als tekstbestand",
+      "Als Python-bestand",
+      "Als SQL-query",
+      "Als Word-document"
+    ],
+    "uitleg": "Het resultaat van de Guardian-API in de reader is JSON, dat je vanuit Python kunt uitlezen.",
+    "bron": "Reader, §3.1.1"
+  },
+  {
+    "id": "sw-130",
+    "les": "3.1",
+    "kennis": [
+      "Web-API's"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Waarvoor dient de parameter `key` in `http://mijnapi.com?key=1234&subject=cooking&price=10`?",
+    "opties": [
+      "Het is je persoonlijke developer-key, waarmee je toegang krijgt tot de API",
+      "Het is de primaire sleutel van het record dat je opvraagt",
+      "Het is de versleuteling van het antwoord",
+      "Het is het poortnummer van de server"
+    ],
+    "uitleg": "Sommige API's vragen zo'n sleutel als parameter voordat ze antwoord geven.",
+    "bron": "Reader, §3.1.1"
+  },
+  {
+    "id": "sw-131",
+    "les": "3.1",
+    "kennis": [
+      "Web-API's"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Waarom moet je de documentatie van een API goed bestuderen?",
+    "opties": [
+      "Elke API heeft zijn eigen parameters en zijn eigen format",
+      "Zonder documentatie is een API niet bereikbaar",
+      "De documentatie bevat de developer-key",
+      "API's veranderen elke dag van URL"
+    ],
+    "uitleg": "Er is geen vaste standaard voor welke parameters een API kent en hoe het antwoord eruitziet.",
+    "bron": "Reader, §3.1.1"
+  },
+  {
+    "id": "sw-132",
+    "les": "3.1",
+    "kennis": [
+      "SQL - INSERT, UPDATE en DELETE"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Waar staat de afkorting CRUD voor in het Nederlands?",
+    "opties": [
+      "Toevoegen, opvragen, wijzigen en verwijderen",
+      "Controleren, repareren, uitvoeren en documenteren",
+      "Kopiëren, hernoemen, uploaden en downloaden",
+      "Verbinden, lezen, bijwerken en afsluiten"
+    ],
+    "uitleg": "Create, Read, Update, Delete: in SQL zijn dat INSERT, SELECT, UPDATE en DELETE.",
+    "bron": "Reader, §3.1.2"
+  },
+  {
+    "id": "sw-133",
+    "les": "3.1",
+    "kennis": [
+      "SQL - INSERT, UPDATE en DELETE"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Je probeert een rij toe te voegen waardoor de primaire sleutel niet meer uniek zou zijn. Wat doet het DBMS?",
+    "opties": [
+      "Het voegt de rij niet toe en geeft een foutmelding",
+      "Het overschrijft de bestaande rij",
+      "Het voegt de rij toe en geeft een waarschuwing",
+      "Het geeft de nieuwe rij automatisch een andere sleutel"
+    ],
+    "uitleg": "Het DBMS bewaakt de kwaliteit van de inhoud, hier de uniciteit van de sleutelwaarden.",
+    "bron": "Reader, §3.1.2"
+  },
+  {
+    "id": "sw-134",
+    "les": "3.1",
+    "kennis": [
+      "SQL - INSERT, UPDATE en DELETE"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Welke query wijzigt alleen het adres van de student met studentnummer s1234567?",
+    "opties": [
+      "UPDATE Student SET adres = 'Schoolstraat 1a' WHERE studentnummer = 's1234567';",
+      "UPDATE Student SET adres = 'Schoolstraat 1a';",
+      "INSERT INTO Student (adres) VALUES ('Schoolstraat 1a');",
+      "UPDATE Student WHERE studentnummer = 's1234567' SET adres = 'Schoolstraat 1a';"
+    ],
+    "uitleg": "UPDATE, dan SET, dan WHERE. Zonder WHERE krijgt elke student dit adres; INSERT maakt een nieuwe rij.",
+    "bron": "Reader, §3.1.2"
+  },
+  {
+    "id": "sw-135",
+    "les": "3.1",
+    "kennis": [
+      "SQL - INSERT, UPDATE en DELETE"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat doet `DELETE FROM Student WHERE woonplaats = 'Kampen';`?",
+    "opties": [
+      "Het verwijdert alle studenten uit Kampen",
+      "Het verwijdert de kolom woonplaats",
+      "Het maakt de woonplaats van studenten uit Kampen leeg",
+      "Het verwijdert de tabel Student"
+    ],
+    "uitleg": "DELETE verwijdert hele rijen die aan de conditie voldoen. Een veld leegmaken doe je met UPDATE.",
+    "bron": "Reader, §3.1.2"
+  },
+  {
+    "id": "sw-136",
+    "les": "3.1",
+    "kennis": [
+      "SQL - INSERT, UPDATE en DELETE"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Je hebt per ongeluk records verwijderd met DELETE. Hoe krijg je ze volgens de reader terug?",
+    "opties": [
+      "Niet zomaar: alleen door de database opnieuw te importeren vanuit een back-up",
+      "Met het statement UNDELETE",
+      "Door dezelfde DELETE nog een keer uit te voeren",
+      "Ze staan nog dertig dagen in een prullenbak"
+    ],
+    "uitleg": "Verwijderd is weg. Daarom let je bij DELETE goed op de WHERE.",
+    "bron": "Reader, §3.1.2"
+  },
+  {
+    "id": "sw-137",
+    "les": "3.1",
+    "kennis": [
+      "SQL - INSERT, UPDATE en DELETE"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat betekent NULL in een database?",
+    "opties": [
+      "Geen waarde",
+      "Het getal nul",
+      "Een lege tekst van nul tekens",
+      "Een ongeldige waarde die een fout geeft"
+    ],
+    "uitleg": "NULL is de afwezigheid van een waarde. Je kunt per veld instellen dat NULL niet is toegestaan; dan is het veld verplicht.",
+    "bron": "Reader, §3.1.2"
+  },
+  {
+    "id": "sw-138",
+    "les": "3.2",
+    "kennis": [
+      "Ethiek"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Waar gaat ethiek voor een ICT-professional volgens de reader over?",
+    "opties": [
+      "Het maken van goede en juiste keuzes bij het werken met technologie",
+      "Het volgen van de codeconventies van het team",
+      "Het behalen van zoveel mogelijk certificaten",
+      "Het zo snel mogelijk opleveren van werkende code"
+    ],
+    "uitleg": "Het gaat niet alleen om hoe goed je codeert, maar ook om de gevolgen van je werk.",
+    "bron": "Reader, §3.2.1"
+  },
+  {
+    "id": "sw-139",
+    "les": "3.2",
+    "kennis": [
+      "Ethiek"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Bij het testen ontdek je dat je code mogelijk schade kan veroorzaken bij gebruikers. Wat verwacht de reader van je?",
+    "opties": [
+      "Dat je ervoor zorgt dat de code niet zomaar in gebruik wordt genomen",
+      "Dat je de code oplevert en het in de documentatie vermeldt",
+      "Dat je wacht tot een gebruiker het probleem meldt",
+      "Dat je de test verwijdert zodat de oplevering doorgaat"
+    ],
+    "uitleg": "Nadenken over de gevolgen van je werk hoort bij professionaliteit, ook als niemand kijkt.",
+    "bron": "Reader, §3.2.1"
+  },
+  {
+    "id": "sw-140",
+    "les": "3.2",
+    "kennis": [
+      "Ethiek"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wat houdt verantwoordelijkheid in volgens de reader?",
+    "opties": [
+      "Eerlijk en open zijn over je beslissingen, de gevolgen onder ogen zien en je keuzes kunnen uitleggen",
+      "Altijd doen wat de opdrachtgever vraagt",
+      "Alleen werk aannemen dat je zeker foutloos kunt uitvoeren",
+      "Fouten zelf oplossen zonder ze te melden"
+    ],
+    "uitleg": "Je draagt verantwoordelijkheid voor de impact op gebruikers, organisaties en de samenleving.",
+    "bron": "Reader, §3.2.2"
+  },
+  {
+    "id": "sw-141",
+    "les": "3.2",
+    "kennis": [
+      "Ethiek"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Hoe noemt de reader de vaardigheid om op een verantwoordelijke manier met ethische kwesties om te gaan?",
+    "opties": [
+      "Ethische geletterdheid",
+      "Digitale geletterdheid",
+      "Moraal",
+      "Professionaliteit"
+    ],
+    "uitleg": "Digitale geletterdheid is handig zijn met computers. Moraal is de verzameling waarden en normen zelf.",
+    "bron": "Reader, §3.2.2"
+  },
+  {
+    "id": "sw-142",
+    "les": "3.2",
+    "kennis": [
+      "Ethiek"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Hoe heet de verzameling van waarden en normen die voor een persoon of groep belangrijk zijn?",
+    "opties": [
+      "Moraal",
+      "Ethiek",
+      "Gedragscode",
+      "Professionaliteit"
+    ],
+    "uitleg": "Ethiek is het nadenken over wat je wel of niet zou moeten doen; moraal is het geheel van waarden en normen dat je daarbij hanteert.",
+    "bron": "Reader, §3.2.3"
+  },
+  {
+    "id": "sw-143",
+    "les": "3.2",
+    "kennis": [
+      "Ethiek"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Toezichthouders dragen een helm als ze een bouwplaats inspecteren. Wat is hier de waarde en wat de norm?",
+    "opties": [
+      "Veiligheid is de waarde; het dragen van de helm is de norm",
+      "Het dragen van de helm is de waarde; veiligheid is de norm",
+      "Beide zijn normen",
+      "Beide zijn waarden"
+    ],
+    "uitleg": "Een norm is een concrete gedragsregel die de onderliggende waarde beschermt.",
+    "bron": "Reader, §3.2.3"
+  },
+  {
+    "id": "sw-144",
+    "les": "3.2",
+    "kennis": [
+      "Ethiek"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Welk voorbeeld geeft de reader van een inclusief product?",
+    "opties": [
+      "Een navigatie-app met gesproken instructies en routes voor rolstoelgebruikers",
+      "Een app die persoonlijke gegevens verzamelt",
+      "Een spel waarin je kunt kiezen tussen eerlijk of vals spelen",
+      "Een website die alleen op een smartphone werkt"
+    ],
+    "uitleg": "De app houdt rekening met verschillende mobiliteitsbehoeften, zodat een brede groep zelfstandig kan navigeren.",
+    "bron": "Reader, §3.2.3"
+  },
+  {
+    "id": "sw-145",
+    "les": "3.3",
+    "kennis": [
+      "Presenteren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke drie onderdelen vormen de 'driepoot' van een professionele presentatie?",
+    "opties": [
+      "Een heldere structuur, een aantrekkelijke vorm en een degelijke inhoud",
+      "Inleiding, kern en slot",
+      "Voorbereiding, uitvoering en vragenronde",
+      "Spreken, houding en visuele hulpmiddelen"
+    ],
+    "uitleg": "Inleiding, kern en slot zijn de opbouw binnen het onderdeel structuur.",
+    "bron": "Reader, §3.3"
+  },
+  {
+    "id": "sw-146",
+    "les": "3.3",
+    "kennis": [
+      "Presenteren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Uit hoeveel blokken bestaat de kern van een presentatie volgens de reader?",
+    "opties": [
+      "Drie tot zeven korte blokken",
+      "Precies drie blokken",
+      "Eén doorlopend verhaal",
+      "Tien of meer korte blokken"
+    ],
+    "uitleg": "Elk blok en punt heeft een duidelijke titel, en het betoog leidt naar een climax.",
+    "bron": "Reader, §3.3.1"
+  },
+  {
+    "id": "sw-147",
+    "les": "3.3",
+    "kennis": [
+      "Presenteren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat hoort in het slot van een presentatie?",
+    "opties": [
+      "Een samenvatting van de essentie, de belangrijkste conclusies en een pakkende uitsmijter",
+      "De toelichting op de opbouw",
+      "De aanleiding en het doel",
+      "Nieuwe argumenten die je nog niet genoemd had"
+    ],
+    "uitleg": "Wat moet het publiek onthouden en wat moet het doen? Aanleiding, doel en opbouw horen in de inleiding.",
+    "bron": "Reader, §3.3.1"
+  },
+  {
+    "id": "sw-148",
+    "les": "3.3",
+    "kennis": [
+      "Presenteren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke drie dingen bepalen de verstaanbaarheid van een spreker?",
+    "opties": [
+      "Volume, articulatie en tempo",
+      "Accent, houding en oogcontact",
+      "Structuur, vorm en inhoud",
+      "Slides, bord en flip-over"
+    ],
+    "uitleg": "Een beetje accent is volgens de reader niet erg.",
+    "bron": "Reader, §3.3.2"
+  },
+  {
+    "id": "sw-149",
+    "les": "3.3",
+    "kennis": [
+      "Presenteren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Met hoeveel vergroten visuele hulpmiddelen volgens de reader de herinnering?",
+    "opties": [
+      "Met 50%",
+      "Met 10%",
+      "Met 25%",
+      "Met 100%"
+    ],
+    "uitleg": "Ze richten ook de aandacht, zorgen voor afwisseling en vormen een kapstok voor je betoog.",
+    "bron": "Reader, §3.3.2"
+  },
+  {
+    "id": "sw-150",
+    "les": "3.3",
+    "kennis": [
+      "Presenteren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat schrijf je in een spreekschema voluit, en wat in trefwoorden?",
+    "opties": [
+      "De inleiding en het slot voluit, de rest van het verhaal in trefwoorden",
+      "Alles voluit, zodat je kunt voorlezen",
+      "De kern voluit, de inleiding en het slot in trefwoorden",
+      "Alles in trefwoorden, ook de inleiding en het slot"
+    ],
+    "uitleg": "In kleur zet je aanwijzingen voor jezelf. Voorlezen raadt de reader juist af.",
+    "bron": "Reader, §3.3.4"
+  },
+  {
+    "id": "sw-151",
+    "les": "3.3",
+    "kennis": [
+      "Presenteren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Na je slot nodig je het publiek uit om vragen te stellen en het blijft stil. Wat zegt de reader daarover?",
+    "opties": [
+      "De eerste reactie komt pas na 10 tot 15 seconden, dus heb geduld",
+      "Sluit direct af: er zijn geen vragen",
+      "Stel zelf een vraag aan iemand in het publiek",
+      "Begin opnieuw met de samenvatting"
+    ],
+    "uitleg": "Blijf rustig staan en kijk rond.",
+    "bron": "Reader, §3.3.5"
+  },
+  {
+    "id": "sw-152",
+    "les": "3.3",
+    "kennis": [
+      "Presenteren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Iemand uit het publiek stelt een vraag. Wat doe je volgens de reader als eerste?",
+    "opties": [
+      "De vraag herhalen, zodat het hele publiek weet waar hij over gaat",
+      "Meteen antwoorden, om tijd te besparen",
+      "Vragen of iemand anders het antwoord weet",
+      "Uitleggen waarom de vraag niet bij het onderwerp past"
+    ],
+    "uitleg": "Daarna antwoord je zonder verdedigend te reageren, en controleer je of de vraag naar tevredenheid beantwoord is.",
+    "bron": "Reader, §3.3.5"
+  },
+  {
+    "id": "sw-153",
+    "les": "3.3",
+    "kennis": [
+      "Presenteren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat doe je bij de voorbereiding als eerste om de inhoud te bepalen?",
+    "opties": [
+      "De hoofdvraag formuleren",
+      "De slides maken",
+      "Passende plaatjes zoeken",
+      "Een try-out houden"
+    ],
+    "uitleg": "Eerst de hoofdvraag, dan het antwoord uitwerken en het verhaal in trefwoorden uitschrijven.",
+    "bron": "Reader, §3.3.4"
+  },
+  {
+    "id": "sw-154",
+    "les": "3.3",
+    "kennis": [
+      "Presenteren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Er gaat tijdens je presentatie iets mis. Wat raadt de reader aan?",
+    "opties": [
+      "Niet schrikken: niet lachen, je niet overdreven verontschuldigen en het niet gaan verklaren",
+      "Uitgebreid uitleggen wat er misging",
+      "Opnieuw beginnen vanaf de inleiding",
+      "Het publiek vragen de fout te negeren"
+    ],
+    "uitleg": "Wees vooral jezelf en ga door.",
+    "bron": "Reader, §3.3.5"
+  },
+  {
+    "id": "sw-155",
+    "les": "3.3",
+    "kennis": [
+      "Presenteren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Hoe houd je tijdens de uitvoering structuur in je presentatie?",
+    "opties": [
+      "Elk nieuw punt aankondigen, veel herhalen en elk punt afsluiten met een conclusie",
+      "Zo snel mogelijk alle slides laten zien",
+      "Alle tekst van een slide meteen tonen",
+      "De inhoudsopgave alleen aan het begin noemen"
+    ],
+    "uitleg": "Je verwijst steeds terug naar de inhoudsopgave en geeft van elk onderdeel het verband met de rest aan.",
+    "bron": "Reader, §3.3.5"
+  },
+  {
+    "id": "sw-156",
+    "les": "3.3",
+    "kennis": [
+      "Presenteren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat analyseer je volgens de reader als eerste stap van de voorbereiding?",
+    "opties": [
+      "Het doel en het publiek: wie zijn het, wat verwachten ze en wat wil jij bereiken?",
+      "De accommodatie: is er een beamer?",
+      "De lengte van je slides",
+      "De vragen die je na afloop verwacht"
+    ],
+    "uitleg": "Besluitvormers vragen een ander verhaal dan specialisten. De accommodatie controleer je later, vooraf.",
+    "bron": "Reader, §3.3.4"
+  }
+]

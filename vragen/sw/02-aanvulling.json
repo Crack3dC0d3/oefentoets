@@ -1,0 +1,1193 @@
+[
+  {
+    "id": "sw-021",
+    "les": "1.1",
+    "kennis": [
+      "Variabelen en datatypes"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Welk datatype heeft de waarde `6.0` in Python?",
+    "opties": [
+      "float",
+      "int",
+      "str",
+      "bool"
+    ],
+    "uitleg": "Een kommagetal is een float. Let op: Python schrijft een punt, geen komma.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "sw-022",
+    "les": "1.1",
+    "kennis": [
+      "Variabelen en datatypes"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat is een variabele?",
+    "opties": [
+      "Een naam voor een plek in het geheugen, waarvan de waarde kan veranderen",
+      "Een naam voor een plek in het geheugen, waarvan de waarde kan veranderen",
+      "Een stuk code dat je kunt aanroepen met haakjes",
+      "Een bestand waarin je functies bewaart"
+    ],
+    "uitleg": "Een variabele is een naam voor een geheugenplek. Kies een naam waaruit je het doel afleest.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "sw-023",
+    "les": "1.1",
+    "kennis": [
+      "Variabelen en datatypes",
+      "Input en output"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Je wilt met de invoer van de gebruiker rekenen als kommagetal. Welke functie zet je om `input()` heen?",
+    "opties": [
+      "`float()`",
+      "`str()`",
+      "`bool()`",
+      "`print()`"
+    ],
+    "uitleg": "`input()` geeft altijd een string. Met `float()` typecast je naar een kommagetal, met `int()` naar een geheel getal.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "sw-024",
+    "les": "1.1",
+    "kennis": [
+      "Input en output"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Bij welke manier van printen zet Python zelf een spatie tussen de onderdelen?",
+    "opties": [
+      "Bij komma's tussen de onderdelen: `print(\"Hallo\", naam)`",
+      "Bij concatenatie met `+`: `print(\"Hallo\" + naam)`",
+      "Bij een f-string: `print(f\"Hallo{naam}\")`",
+      "Bij geen enkele manier"
+    ],
+    "uitleg": "Met komma's zet Python automatisch een spatie. Bij `+` en in een f-string staan alleen de spaties die je zelf typt.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "sw-025",
+    "les": "1.1",
+    "kennis": [
+      "Input en output"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat print deze code?",
+    "code": "naam = \"Mila\"\nprint(f\"Hoi {naam}!\")",
+    "opties": [
+      "Hoi Mila!",
+      "Hoi {naam}!",
+      "Hoi naam!",
+      "Een foutmelding"
+    ],
+    "uitleg": "In een f-string wordt alles tussen accolades vervangen door de waarde van de variabele.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "sw-026",
+    "les": "1.1",
+    "kennis": [
+      "Modules"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Je hebt `import random` bovenaan je bestand staan. Hoe roep je daarna de functie `randint` aan?",
+    "opties": [
+      "`random.randint(1, 6)`",
+      "`randint.random(1, 6)`",
+      "`import randint(1, 6)`",
+      "`random->randint(1, 6)`"
+    ],
+    "uitleg": "Na `import random` roep je een functie aan met de modulenaam, een punt en de functienaam.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "sw-027",
+    "les": "1.1",
+    "kennis": [
+      "Condities"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Bekijk de code. De gebruiker typt `25`. Wat is de laatste regel die geprint wordt?",
+    "opties": [
+      "Het getal is: 18",
+      "Het getal is: 25",
+      "Het getal wordt gewijzigd",
+      "Er wordt niets geprint"
+    ],
+    "uitleg": "Regel 6 springt niet in en valt dus buiten het if-blok. Hij wordt altijd uitgevoerd, waardoor getal 18 wordt.",
+    "beeld": "code-inspringen.png",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "sw-028",
+    "les": "1.1",
+    "kennis": [
+      "Condities"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Bekijk de code met `zonvakantie = False` en `hotel_met_zwembad = True`. Wat printen regel 14 tot en met 19?",
+    "opties": [
+      "Zwembroek mee",
+      "jammer...",
+      "Zwembroek mee en daarna jammer...",
+      "Niets"
+    ],
+    "uitleg": "De if is False, dus Python controleert de elif. Die is True, dus print hij \"Zwembroek mee\" en slaat de else over.",
+    "beeld": "code-elif.png",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "sw-029",
+    "les": "1.1",
+    "kennis": [
+      "Condities"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat is `elif`?",
+    "opties": [
+      "Een verkorte schrijfwijze voor een geneste else met daarin een if",
+      "Een lus die doorgaat tot de conditie False is",
+      "Een manier om twee condities met and te combineren",
+      "Het einde van een if-blok"
+    ],
+    "uitleg": "`elif` doet hetzelfde als een if binnen een else, maar zonder extra inspringen. De uitkomst is gelijk.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "sw-030",
+    "les": "1.1",
+    "kennis": [
+      "Condities"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Waaraan ziet Python waar een if-blok ophoudt?",
+    "opties": [
+      "Aan de plek waar het inspringen stopt",
+      "Aan een puntkomma",
+      "Aan een sluitaccolade",
+      "Aan het woord `end`"
+    ],
+    "uitleg": "Na de conditie staat een dubbele punt. Alles wat daarna inspringt hoort bij het blok.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "sw-031",
+    "les": "1.1",
+    "kennis": [
+      "Codeconventies en onderhoudbaarheid"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Welke variabelenaam past het best bij de codeconventies uit de reader?",
+    "opties": [
+      "`aantal_open_taken`",
+      "`x`",
+      "`a1`",
+      "`ding`"
+    ],
+    "uitleg": "Kies betekenisvolle namen waaruit je het doel afleest, in kleine letters met underscores.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "sw-032",
+    "les": "1.2",
+    "kennis": [
+      "Operatoren"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat levert `120 / 10` op in Python?",
+    "opties": [
+      "`12.0`",
+      "`12`",
+      "`\"12\"`",
+      "`1200`"
+    ],
+    "uitleg": "De gewone deling `/` geeft altijd een float, ook als de uitkomst een heel getal is.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-033",
+    "les": "1.2",
+    "kennis": [
+      "Operatoren"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat is de uitkomst van `2 + 3 * 4`?",
+    "opties": [
+      "`14`",
+      "`20`",
+      "`24`",
+      "`9`"
+    ],
+    "uitleg": "Vermenigvuldigen gaat voor optellen: eerst 3 * 4 = 12, dan 2 + 12 = 14.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-034",
+    "les": "1.2",
+    "kennis": [
+      "Operatoren"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat levert `\"vijf\" + \"5\"` op?",
+    "opties": [
+      "`vijf5`",
+      "`10`",
+      "`vijf 5`",
+      "Een foutmelding"
+    ],
+    "uitleg": "Met `+` plak je strings aan elkaar, zonder spatie. Pas `\"vijf\" + 5` geeft een fout, omdat je dan een string en een getal mengt.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-035",
+    "les": "1.2",
+    "kennis": [
+      "Operatoren"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "`x` is 4. Wat is de waarde van `x` na `x += 3`?",
+    "opties": [
+      "7",
+      "3",
+      "43",
+      "12"
+    ],
+    "uitleg": "`x += 3` is hetzelfde als `x = x + 3`.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-036",
+    "les": "1.2",
+    "kennis": [
+      "Operatoren"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat is het verschil tussen `=` en `==` in Python?",
+    "opties": [
+      "`=` wijst een waarde toe, `==` vergelijkt twee waarden",
+      "`=` vergelijkt twee waarden, `==` wijst een waarde toe",
+      "Er is geen verschil",
+      "`==` vergelijkt alleen getallen, `=` alleen tekst"
+    ],
+    "uitleg": "`leeftijd = 18` zet een waarde in de variabele. `leeftijd == 18` levert True of False op.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-037",
+    "les": "1.2",
+    "kennis": [
+      "Operatoren"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wanneer geeft `a and b` de waarde True?",
+    "opties": [
+      "Alleen als a en b allebei True zijn",
+      "Als minstens één van de twee True is",
+      "Als a en b allebei False zijn",
+      "Als precies één van de twee True is"
+    ],
+    "uitleg": "`and` vraagt dat beide kanten True zijn. `or` is al True als minstens één kant True is.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-038",
+    "les": "1.2",
+    "kennis": [
+      "Operatoren"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat levert `\"mus\" in [\"merel\", \"mus\", \"kraai\"]` op?",
+    "opties": [
+      "`True`",
+      "`1`",
+      "`\"mus\"`",
+      "`False`"
+    ],
+    "uitleg": "`in` is een lidmaatschapsoperator: komt de waarde voor in de reeks? Het antwoord is een boolean.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-039",
+    "les": "1.2",
+    "kennis": [
+      "Operatoren"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat controleert de operator `is`?",
+    "opties": [
+      "Of twee namen naar hetzelfde object in het geheugen verwijzen",
+      "Of twee waarden even groot zijn",
+      "Of een waarde in een lijst voorkomt",
+      "Of een variabele een getal is"
+    ],
+    "uitleg": "`is` is een identiteitsoperator. Voor gelijke waarden gebruik je `==`.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-040",
+    "les": "1.2",
+    "kennis": [
+      "FURPS"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke letters van FURPS vormen samen de niet-functionele requirements?",
+    "opties": [
+      "U, R, P en S",
+      "Alleen de F",
+      "F en U",
+      "Alle vijf de letters"
+    ],
+    "uitleg": "De F beschrijft wat het systeem moet doen. Usability, reliability, performance en supportability zijn de niet-functionele eisen.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-041",
+    "les": "1.2",
+    "kennis": [
+      "FURPS"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "\"Een nieuwe ontwikkelaar kan binnen een dag een extra rapportsoort toevoegen.\" Onder welke letter van FURPS valt deze eis?",
+    "opties": [
+      "Supportability",
+      "Performance",
+      "Reliability",
+      "Functionality"
+    ],
+    "uitleg": "Supportability gaat over onderhoud en updates: hoe makkelijk is het systeem aan te passen en uit te breiden.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-042",
+    "les": "1.2",
+    "kennis": [
+      "MoSCoW"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Zonder deze requirement is de applicatie onbruikbaar voor de opdrachtgever. Welke MoSCoW-prioriteit krijgt hij?",
+    "opties": [
+      "Must have",
+      "Should have",
+      "Could have",
+      "Won't have"
+    ],
+    "uitleg": "Must haves zijn essentieel. Should haves zijn belangrijk, maar het product werkt ook zonder.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-043",
+    "les": "1.2",
+    "kennis": [
+      "MoSCoW"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat betekent de W van MoSCoW?",
+    "opties": [
+      "Won't have: nu niet, misschien later",
+      "Would have: alleen als er tijd over is",
+      "Want to have: een wens van de gebruiker",
+      "Will have: wordt zeker gebouwd"
+    ],
+    "uitleg": "Won't have legt vast wat je nu bewust niet bouwt. Dat voorkomt discussie tijdens het project.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-044",
+    "les": "1.2",
+    "kennis": [
+      "Stroomdiagram"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bekijk het activiteitendiagram. Wat stelt de ruit onder Withdrawal voor?",
+    "opties": [
+      "Een beslissing, met een pad voor elke uitkomst",
+      "Het begin van het proces",
+      "Een vork waar de stroom zich in gelijktijdige activiteiten splitst",
+      "Het einde van alle stromen"
+    ],
+    "uitleg": "Een ruit is een beslissing met minstens twee paden en een voorwaarde bij elk pad, hier No en Yes.",
+    "beeld": "activiteitendiagram.png",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-045",
+    "les": "1.2",
+    "kennis": [
+      "Stroomdiagram"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bekijk het activiteitendiagram. Welk symbool staat helemaal bovenaan?",
+    "opties": [
+      "Het startsymbool: een dichte stip",
+      "Het eindsymbool",
+      "Een activiteit",
+      "Een synchronisatiebalk"
+    ],
+    "uitleg": "Het proces begint bij de dichte stip. Het eindsymbool onderaan is een stip met een ring eromheen.",
+    "beeld": "activiteitendiagram.png",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-046",
+    "les": "1.2",
+    "kennis": [
+      "Stroomdiagram"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat betekent een dikke balk waar één stroom zich in meerdere splitst?",
+    "opties": [
+      "Een vork: de activiteiten daarna lopen gelijktijdig",
+      "Een beslissing: er wordt één van de paden gekozen",
+      "Een foutmelding: het proces stopt",
+      "Een lus: de stappen worden herhaald"
+    ],
+    "uitleg": "Bij een vork gaan alle uitgaande stromen tegelijk verder. Bij de synchronisatiebalk komen ze weer samen.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-047",
+    "les": "1.2",
+    "kennis": [
+      "Testplan"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Een gebruiker laat een verplicht veld leeg. Je controleert of er een duidelijke foutmelding komt en de applicatie niet crasht. Welk scenario test je?",
+    "opties": [
+      "Niet-happy flow",
+      "Happy flow",
+      "Edge case",
+      "Regressie"
+    ],
+    "uitleg": "De niet-happy flow test fouten van de gebruiker. De applicatie hoort dan een duidelijke melding te geven en door te draaien.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-048",
+    "les": "1.2",
+    "kennis": [
+      "Testplan"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "In welke volgorde werk je de checklist voor een testplan af?",
+    "opties": [
+      "Happy flow bepalen, niet-happy flow definiëren, edge cases vinden, testen en vastleggen",
+      "Edge cases vinden, testen, happy flow bepalen, niet-happy flow definiëren",
+      "Testen, happy flow bepalen, edge cases vinden, vastleggen",
+      "Niet-happy flow definiëren, happy flow bepalen, vastleggen, edge cases vinden"
+    ],
+    "uitleg": "Je begint bij normaal gebruik, daarna fouten van de gebruiker en de grenswaarden, en tot slot test je en leg je vast.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-049",
+    "les": "1.3",
+    "kennis": [
+      "Lussen"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Bekijk de code. Wat print de tweede lus (regel 4 en 5)?",
+    "opties": [
+      "8, 6 en 4",
+      "8, 6, 4 en 2",
+      "2, 4 en 6",
+      "6, 4 en 2"
+    ],
+    "uitleg": "De lus begint bij 8 en telt met stappen van -2 af. De eindwaarde 2 doet niet mee.",
+    "beeld": "code-range.png",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "sw-050",
+    "les": "1.3",
+    "kennis": [
+      "Lussen"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Hoe vaak wordt het blok van `for i in range(4):` uitgevoerd, en met welke eerste waarde van `i`?",
+    "opties": [
+      "Vier keer, te beginnen bij 0",
+      "Vier keer, te beginnen bij 1",
+      "Vijf keer, te beginnen bij 0",
+      "Drie keer, te beginnen bij 1"
+    ],
+    "uitleg": "`range(4)` loopt over 0, 1, 2 en 3. De telling start standaard bij 0.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "sw-051",
+    "les": "1.3",
+    "kennis": [
+      "Lussen"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Welke lus kan oneindig doorgaan als je niet oplet?",
+    "opties": [
+      "De while-lus, als de conditie nooit False wordt",
+      "De for-lus over een lijst",
+      "De for-lus met `range`",
+      "Geen van beide"
+    ],
+    "uitleg": "Een while-lus herhaalt zolang de conditie waar is. Een for-lus doorloopt een reeks en houdt daarna vanzelf op.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "sw-052",
+    "les": "1.3",
+    "kennis": [
+      "Lussen",
+      "Invoervalidatie"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Bekijk de code. De gebruiker typt achtereenvolgens `mus`, `merel` en drukt dan direct op Enter. Wat wordt er geprint?",
+    "opties": [
+      "dat zijn 2 vogels",
+      "dat zijn 3 vogels",
+      "dat zijn 0 vogels",
+      "De lus stopt nooit"
+    ],
+    "uitleg": "De lus loopt zolang de invoer niet leeg is. De lege invoer stopt de lus en wordt niet meer toegevoegd.",
+    "beeld": "code-vogels.png",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "sw-053",
+    "les": "1.3",
+    "kennis": [
+      "Codeconventies en onderhoudbaarheid"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Je ziet hetzelfde blok van zes regels op drie plekken in je programma. Welk principe schend je, en wat is de oplossing?",
+    "opties": [
+      "DRY; zet het blok in een functie en roep die drie keer aan",
+      "SRP; splits het programma in drie bestanden",
+      "TDD; schrijf eerst drie tests",
+      "KISS; verwijder twee van de drie blokken"
+    ],
+    "uitleg": "DRY staat voor Don't Repeat Yourself. Dubbele code vervang je door een functie, lus of module.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "sw-054",
+    "les": "1.3",
+    "kennis": [
+      "Codeconventies en onderhoudbaarheid"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat houdt SRP in?",
+    "opties": [
+      "Elke module of functie heeft één verantwoordelijkheid",
+      "Elke regel code krijgt een commentaarregel",
+      "Elke functie wordt eerst getest en dan geschreven",
+      "Elke variabele wordt maar één keer gebruikt"
+    ],
+    "uitleg": "SRP is het Single Responsibility Principle. Het hoort bij modulariteit, net als hoge cohesie en lage koppeling.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "sw-055",
+    "les": "1.3",
+    "kennis": [
+      "Codeconventies en onderhoudbaarheid",
+      "Testsoorten"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat is de volgorde bij TDD?",
+    "opties": [
+      "Eerst de test schrijven, dan de code",
+      "Eerst de code schrijven, dan de test",
+      "Eerst de documentatie, dan de test",
+      "Eerst uitrollen, dan testen"
+    ],
+    "uitleg": "TDD staat voor Test Driven Development. De test bestaat al voordat de code er is.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "sw-056",
+    "les": "1.4",
+    "kennis": [
+      "Duurzaamheid en Green IT"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat is het verschil tussen duurzaamheid bij ICT en duurzaamheid met ICT?",
+    "opties": [
+      "Bij ICT maak je de ICT zelf zuiniger; met ICT zet je ICT in om een duurzaamheidsprobleem op te lossen",
+      "Bij ICT gaat over hardware; met ICT gaat over software",
+      "Bij ICT geldt voor bedrijven; met ICT geldt voor particulieren",
+      "Er is geen verschil"
+    ],
+    "uitleg": "Green coding is een voorbeeld van duurzaamheid bij ICT. Big data inzetten voor klimaatactie is duurzaamheid met ICT.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "sw-057",
+    "les": "1.4",
+    "kennis": [
+      "Duurzaamheid en Green IT"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welk deel van het wereldwijde energieverbruik komt volgens de reader voor rekening van ICT?",
+    "opties": [
+      "7 tot 12 procent",
+      "Minder dan 1 procent",
+      "25 tot 30 procent",
+      "Meer dan de helft"
+    ],
+    "uitleg": "ICT gebruikt 7 tot 12 procent van de energie wereldwijd, en dat stijgt onder meer door generatieve AI.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "sw-058",
+    "les": "1.4",
+    "kennis": [
+      "Functioneel ontwerp"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat is een voordeel van een functioneel ontwerp?",
+    "opties": [
+      "Het is een richtlijn tegen scope creep en een basis voor het testen",
+      "Het legt de technologiestack vast",
+      "Het vervangt de requirements",
+      "Het maakt testen overbodig"
+    ],
+    "uitleg": "Het FO geeft opdrachtgever en ontwikkelaars een gedeeld beeld van wat de software doet. Het TO beschrijft hoe het gebouwd wordt.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "sw-059",
+    "les": "1.4",
+    "kennis": [
+      "Domeinmodel"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Lees de associatie in de figuur. Welke uitspraak klopt?",
+    "opties": [
+      "Een klant bezit één of meer auto's, en een auto is van precies één klant",
+      "Een klant bezit precies één auto, en een auto heeft één of meer eigenaren",
+      "Een klant bezit nul of meer auto's",
+      "Een auto kan zonder klant bestaan"
+    ],
+    "uitleg": "De multipliciteit lees je aan de overkant van de lijn af: bij Auto staat 1..*, bij Klant staat 1.",
+    "beeld": "multipliciteit.png",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "sw-060",
+    "les": "1.4",
+    "kennis": [
+      "Domeinmodel"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Je weet nog niet welke attributen een klasse in het domeinmodel heeft. Wat doe je?",
+    "opties": [
+      "Je laat ze weg en gaat terug naar de gebruiker",
+      "Je bedenkt de meest logische attributen zelf",
+      "Je neemt de attributen van een vergelijkbare klasse over",
+      "Je schrapt de klasse"
+    ],
+    "uitleg": "Neem niets aan. Onbekende attributen laat je weg en je vraagt het na.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "sw-061",
+    "les": "1.4",
+    "kennis": [
+      "Domeinmodel"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Welk domeinmodel is de basis voor het databaseontwerp?",
+    "opties": [
+      "Het systeemdomeinmodel, met alleen wat in het systeem komt",
+      "Het klantdomeinmodel, met alles wat voor de klant van belang is",
+      "Het use-casediagram",
+      "Het activiteitendiagram"
+    ],
+    "uitleg": "Het klantdomeinmodel is breder. Het systeemdomeinmodel bevat alleen wat het systeem moet bijhouden.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "sw-062",
+    "les": "1.4",
+    "kennis": [
+      "Use-casediagram"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bekijk het use-casediagram. Welke rol heeft de Bank?",
+    "opties": [
+      "Secundaire actor: de bank moet direct reageren tijdens de use case",
+      "Primaire actor: de bank start de use case",
+      "Systeemgrens: de bank is het systeem",
+      "Use case: de bank is een taak van het systeem"
+    ],
+    "uitleg": "De primaire actor staat links en start de use case. De secundaire actor staat rechts en moet direct reageren.",
+    "beeld": "usecase-pinautomaat.png",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "sw-063",
+    "les": "1.4",
+    "kennis": [
+      "Use-casediagram"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "De figuur toont twee use-casediagrammen van dezelfde koffieautomaat. Welke heeft de juiste granulariteit, en waarom?",
+    "opties": [
+      "Het rechter: elke use case is een taak die in één keer wordt uitgevoerd",
+      "Het linker: hoe meer use cases, hoe vollediger het diagram",
+      "Het linker: elke variant van een drankje hoort een eigen use case te zijn",
+      "Allebei: granulariteit is een kwestie van smaak"
+    ],
+    "uitleg": "Links zijn de use cases te klein (koffie met melk, koffie met suiker). Dat maakt het diagram onoverzichtelijk.",
+    "beeld": "usecase-granulariteit.png",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "sw-064",
+    "les": "1.4",
+    "kennis": [
+      "Use-casediagram"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Hoe formuleer je de naam van een use case?",
+    "opties": [
+      "Met een werkwoord en een zelfstandig naamwoord, zoals Wijzigen adres",
+      "Met alleen een zelfstandig naamwoord, zoals Adres",
+      "Als volledige zin vanuit de gebruiker",
+      "Met de naam van de actor ervoor"
+    ],
+    "uitleg": "Een use case benoem je als werkwoord plus zelfstandig naamwoord: Wijzigen adres, Zoeken docent.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "sw-065",
+    "les": "2.1",
+    "kennis": [
+      "Relationele databases"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waarvoor dient een primaire sleutel?",
+    "opties": [
+      "Om elk record uniek te herkennen en dubbelingen te voorkomen",
+      "Om de tabel alfabetisch te sorteren",
+      "Om de database met een wachtwoord te beveiligen",
+      "Om twee kolommen samen te voegen"
+    ],
+    "uitleg": "De primaire sleutel is een uniek kenmerk van een record, zoals een studentnummer.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "sw-066",
+    "les": "2.1",
+    "kennis": [
+      "Relationele databases"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Hoe noem je één rij in een tabel, met alle gegevens die bij elkaar horen?",
+    "opties": [
+      "Een record",
+      "Een attribuut",
+      "Een entiteittype",
+      "Een sleutel"
+    ],
+    "uitleg": "Een rij heet ook record of tupel. Een kolom is een attribuut, de tabel zelf een entiteittype.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "sw-067",
+    "les": "2.1",
+    "kennis": [
+      "SQL - SELECT"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "In welke volgorde staan de clausules van een SELECT-query?",
+    "opties": [
+      "SELECT, FROM, WHERE, ORDER BY",
+      "FROM, SELECT, ORDER BY, WHERE",
+      "SELECT, WHERE, FROM, ORDER BY",
+      "WHERE, SELECT, FROM, ORDER BY"
+    ],
+    "uitleg": "Elke clausule staat op een eigen regel, in de volgorde SELECT, FROM, WHERE, ORDER BY.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "sw-068",
+    "les": "2.1",
+    "kennis": [
+      "SQL - SELECT"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat doet `SELECT DISTINCT woonplaats FROM Student;`?",
+    "opties": [
+      "Het toont elke woonplaats één keer",
+      "Het toont alleen studenten met een unieke woonplaats",
+      "Het sorteert de woonplaatsen",
+      "Het telt het aantal woonplaatsen"
+    ],
+    "uitleg": "DISTINCT laat dubbele uitkomsten weg.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "sw-069",
+    "les": "2.1",
+    "kennis": [
+      "SQL - SELECT"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Welke studenten geeft deze WHERE-clausule terug?",
+    "code": "WHERE voornaam = 'Sjors' OR voornaam = 'Marcel' AND achternaam = 'van Dam'",
+    "opties": [
+      "Elke Sjors, plus Marcel van Dam",
+      "Alleen Sjors van Dam en Marcel van Dam",
+      "Alleen Marcel van Dam",
+      "Iedereen die van Dam heet"
+    ],
+    "uitleg": "AND gaat voor OR. Wil je alleen de Van Dams, dan zet je haakjes om de OR.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "sw-070",
+    "les": "2.1",
+    "kennis": [
+      "SQL - SELECT"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Hoe sorteert `ORDER BY achternaam` als je er niets achter zet?",
+    "opties": [
+      "Oplopend (ASC)",
+      "Aflopend (DESC)",
+      "Willekeurig",
+      "In de volgorde van invoeren"
+    ],
+    "uitleg": "ASC is de standaard. Voor aflopend zet je er DESC achter.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "sw-071",
+    "les": "2.1",
+    "kennis": [
+      "SQL - SELECT"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat is een korte manier om `WHERE stad = 'Zwolle' OR stad = 'Kampen' OR stad = 'Deventer'` te schrijven?",
+    "opties": [
+      "`WHERE stad IN ('Zwolle', 'Kampen', 'Deventer')`",
+      "`WHERE stad = 'Zwolle' OR 'Kampen' OR 'Deventer'`",
+      "`WHERE stad LIKE 'Zwolle, Kampen, Deventer'`",
+      "`WHERE stad = ('Zwolle', 'Kampen', 'Deventer')`"
+    ],
+    "uitleg": "IN vervangt een rij OR's. De tweede optie is fout: elke conditie moet volledig zijn (kolom, operator, waarde).",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "sw-072",
+    "les": "2.1",
+    "kennis": [
+      "Green coding",
+      "SQL - SELECT"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Welke aanpassing maakt een query zuiniger volgens de regels voor green coding?",
+    "opties": [
+      "Alleen de kolommen noemen die je nodig hebt, in plaats van `SELECT *`",
+      "Altijd `SELECT *` gebruiken, zodat je niets mist",
+      "De WHERE-clausule weglaten",
+      "De query twee keer uitvoeren ter controle"
+    ],
+    "uitleg": "Minder data ophalen betekent minder serverbelasting en minder energie. Beperk ook met WHERE en gebruik LIMIT bij testen.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "sw-073",
+    "les": "2.1",
+    "kennis": [
+      "SQL in Python"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat doe je altijd nadat je een query via `database_wrapper` hebt uitgevoerd?",
+    "opties": [
+      "De verbinding sluiten met `close()`",
+      "De database opnieuw aanmaken",
+      "De query nog een keer uitvoeren",
+      "Het wachtwoord wijzigen"
+    ],
+    "uitleg": "De vaste volgorde is importeren, verbinding definiëren, `connect()`, query uitvoeren, `close()` en dan het resultaat verwerken.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "sw-074",
+    "les": "2.2",
+    "kennis": [
+      "SDLC en V-model"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Bekijk het V-model. Wat staat er aan de rechterkant van de V?",
+    "opties": [
+      "De tests die bij de ontwikkelactiviteiten aan de linkerkant horen",
+      "De requirements van de opdrachtgever",
+      "De taken van de eindgebruiker",
+      "De planning van het project"
+    ],
+    "uitleg": "Links staan de ontwikkelactiviteiten (requirements, FO, TO), rechts de bijbehorende tests.",
+    "beeld": "v-model.png",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "sw-075",
+    "les": "2.2",
+    "kennis": [
+      "SDLC en V-model"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Waarvan hangt de keuze tussen lineair en agile werken vooral af?",
+    "opties": [
+      "Van de onzekerheid: hoe onzekerder, hoe meer agile",
+      "Van de grootte van het team",
+      "Van de programmeertaal",
+      "Van het budget"
+    ],
+    "uitleg": "Bij veel onzekerheid werk je in korte iteraties. In de praktijk is het vaak een mix.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "sw-076",
+    "les": "2.2",
+    "kennis": [
+      "Testsoorten"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wie voert een unittest uit, en wat test die?",
+    "opties": [
+      "De programmeur; of de kleinste bruikbare eenheid bij een bepaalde invoer de juiste uitvoer geeft",
+      "De eindgebruiker; of het hele systeem aan de eisen voldoet",
+      "De product owner; of de planning gehaald is",
+      "De tester; of oude onderdelen na een wijziging nog werken"
+    ],
+    "uitleg": "Een unittest controleert één functie. De functionele acceptatietest toetst het hele systeem met testscenario's.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "sw-077",
+    "les": "2.2",
+    "kennis": [
+      "Testsoorten"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Waarom werk je volgens TMap NExT risicogedreven?",
+    "opties": [
+      "Omdat testen nooit volledig is: waar het risico groter is, test je meer",
+      "Omdat risicovolle onderdelen niet getest mogen worden",
+      "Omdat alleen de product owner mag testen",
+      "Omdat tests pas na de oplevering plaatsvinden"
+    ],
+    "uitleg": "Ook goed geteste software bevat nog fouten. Je verdeelt de testinspanning daarom naar risico.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "sw-078",
+    "les": "2.2",
+    "kennis": [
+      "OTAP en Git"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Hoe werk je in Git tijdens de O van OTAP?",
+    "opties": [
+      "Op een eigen branch per feature of bugfix",
+      "Direct op de productiebranch",
+      "Zonder versiebeheer, tot de code af is",
+      "Alleen met tags en releases"
+    ],
+    "uitleg": "In de ontwikkelfase werk je op branches, zodat je parallel kunt werken. Tags en releases horen bij productie.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "sw-079",
+    "les": "2.3",
+    "kennis": [
+      "Lists"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Gegeven `lijst = [[1, 2], [3, 4], [5, 6]]`. Wat geeft `lijst[2][1]`?",
+    "opties": [
+      "`6`",
+      "`4`",
+      "`5`",
+      "`[5, 6]`"
+    ],
+    "uitleg": "Eerst pak je element 2 (de derde deellijst), daaruit element 1 (het tweede getal).",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "sw-080",
+    "les": "2.3",
+    "kennis": [
+      "Dictionaries"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Gegeven `menu = {\"soep\": 4.5, \"friet\": 3.0}`. Hoe haal je de prijs van de friet op?",
+    "opties": [
+      "`menu[\"friet\"]`",
+      "`menu[1]`",
+      "`menu.friet`",
+      "`menu(3.0)`"
+    ],
+    "uitleg": "Een dictionary zoekt op de key, niet op een index. Het kan ook met `menu.get(\"friet\")`.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "sw-081",
+    "les": "2.3",
+    "kennis": [
+      "JSON"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat is JSON?",
+    "opties": [
+      "Een licht, leesbaar en taalonafhankelijk dataformaat om gegevens uit te wisselen",
+      "Een programmeertaal voor webpagina's",
+      "Een databasesysteem",
+      "Een module die alleen in Python bestaat"
+    ],
+    "uitleg": "JSON staat voor JavaScript Object Notation en is de standaard voor data tussen servers en apps.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "sw-082",
+    "les": "2.4",
+    "kennis": [
+      "Scope"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Bekijk de code. Wat wordt er geprint, in welke volgorde?",
+    "opties": [
+      "Eerst doei, dan hallo",
+      "Eerst hallo, dan doei",
+      "Twee keer doei",
+      "Twee keer hallo"
+    ],
+    "uitleg": "In de functie bestaat een lokale `tekst` met de waarde doei. Die gaat voor de globale. Buiten de functie is `tekst` nog steeds hallo.",
+    "beeld": "code-scope.png",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "sw-083",
+    "les": "2.4",
+    "kennis": [
+      "Functies"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Bekijk de code. Wat print regel 6?",
+    "opties": [
+      "10 3",
+      "10 2",
+      "10 en daarna een foutmelding",
+      "28"
+    ],
+    "uitleg": "Bij `bereken(2)` ontbreekt het tweede argument, dus krijgt `getal2` de defaultwaarde 1. 2 + 8 = 10 en 2 + 1 = 3.",
+    "beeld": "code-default.png",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "sw-084",
+    "les": "2.4",
+    "kennis": [
+      "Functies"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat doet `return` in een functie?",
+    "opties": [
+      "Het geeft een resultaat terug aan de plek waar de functie is aangeroepen",
+      "Het print een waarde op het scherm",
+      "Het start de functie opnieuw",
+      "Het maakt een variabele globaal"
+    ],
+    "uitleg": "Met `return` krijgt de aanroeper een waarde terug. Een functie mag meerdere returns hebben, bijvoorbeeld per tak van een if.",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "sw-085",
+    "les": "2.4",
+    "kennis": [
+      "Modules"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Je functies staan in `functies.py`. Hoe importeer je alleen de functie `bereken`?",
+    "opties": [
+      "`from functies import bereken`",
+      "`import bereken from functies`",
+      "`import functies.py`",
+      "`include functies.bereken`"
+    ],
+    "uitleg": "Met `from ... import ...` haal je één functie binnen. Met `import functies` importeer je het hele bestand.",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "sw-086",
+    "les": "3.1",
+    "kennis": [
+      "Web-API's"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "In de URL `http://mijnapi.com?key=1234&subject=cooking` staan twee tekens met een vaste betekenis. Welke?",
+    "opties": [
+      "Na `?` beginnen de parameters en `&` scheidt ze van elkaar",
+      "Na `&` beginnen de parameters en `?` scheidt ze van elkaar",
+      "`?` staat voor een onbekende waarde en `&` voor een wachtwoord",
+      "Beide tekens zijn opvulling zonder betekenis"
+    ],
+    "uitleg": "Een verzoek aan een web-API is een URL met parameters achter het vraagteken, gescheiden door ampersands.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "sw-087",
+    "les": "3.1",
+    "kennis": [
+      "SQL - INSERT, UPDATE en DELETE"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Je voert een INSERT uit en laat een kolom weg. Wat komt er in die kolom?",
+    "opties": [
+      "NULL, tenzij het veld verplicht is; dan weigert het DBMS de rij",
+      "Een spatie",
+      "De waarde 0",
+      "De waarde van de vorige rij"
+    ],
+    "uitleg": "Weggelaten kolommen worden NULL. Is het veld verplicht of de primaire sleutel niet uniek, dan wordt de rij geweigerd.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "sw-088",
+    "les": "3.2",
+    "kennis": [
+      "Ethiek"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wat is het verschil tussen een waarde en een norm?",
+    "opties": [
+      "Een waarde is een ideaal dat je nastreeft; een norm is een gedragsregel die dat ideaal beschermt",
+      "Een waarde is een wet; een norm is een advies",
+      "Een waarde geldt voor een groep; een norm voor één persoon",
+      "Er is geen verschil"
+    ],
+    "uitleg": "Veiligheid is een waarde. Een helm dragen op de bouwplaats is de norm die daarbij hoort.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "sw-089",
+    "les": "3.3",
+    "kennis": [
+      "Presenteren"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Aan welke vuistregel houd je je bij de tekst op een slide?",
+    "opties": [
+      "Maximaal zeven regels van zeven woorden",
+      "Minimaal tien regels, zodat alles erop staat",
+      "Alleen afbeeldingen, nooit tekst",
+      "De volledige tekst die je uitspreekt"
+    ],
+    "uitleg": "De reader noemt maximaal 7 regels van 7 woorden, met donkere letters op een lichte achtergrond.",
+    "bron": "Reader, §3.3"
+  }
+]

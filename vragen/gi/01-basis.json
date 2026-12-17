@@ -1,0 +1,345 @@
+[
+  {
+    "id": "gi-001",
+    "les": "1.1",
+    "kennis": [
+      "Systems Thinking",
+      "Design Thinking"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Monteurs klagen dat storingen melden omslachtig is. Een ontwerper vraagt: \"Waarom zijn er eigenlijk zo veel losse meldsystemen, en hoe hangen de regels, systemen en processen samen?\" Welke manier van denken is dit?",
+    "opties": [
+      "Systems thinking",
+      "Design thinking",
+      "Mindmapping",
+      "User Centered Design"
+    ],
+    "uitleg": "Systems thinking kijkt naar het geheel en de samenhang (helikopterview). Design thinking zou vragen hoe het melden voor de monteur fijner en sneller wordt.",
+    "bron": "Reader, les 1.1"
+  },
+  {
+    "id": "gi-002",
+    "les": "1.2",
+    "kennis": [
+      "LSD"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is bij LSD de juiste manier van samenvatten?",
+    "opties": [
+      "De hoofdpunten in je eigen woorden weergeven en de ander laten reageren",
+      "De laatste zin van de ander woordelijk herhalen",
+      "Je eigen mening over het verhaal van de ander geven",
+      "Het gesprek afsluiten met een lijst actiepunten"
+    ],
+    "uitleg": "Samenvatten is niet herhalen. Je geeft de hoofdpunten in eigen woorden terug en controleert zo of je het goed begrepen hebt.",
+    "bron": "Reader, les 1.2"
+  },
+  {
+    "id": "gi-003",
+    "les": "1.2",
+    "kennis": [
+      "Open en gesloten vragen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke vraag is een open vraag?",
+    "opties": [
+      "Welke storingen kom je het vaakst tegen?",
+      "Gebruik je de tablet tijdens je ronde?",
+      "Wil je de melding liever op papier of digitaal?",
+      "Heb je vandaag al een storing gemeld?"
+    ],
+    "uitleg": "Een open vraag begint met een vraagwoord en legt het antwoord niet vast. De andere drie beginnen met een persoonsvorm en hebben maar een paar antwoordmogelijkheden.",
+    "bron": "Reader, les 1.2"
+  },
+  {
+    "id": "gi-004",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat maakt een persona een archetype in plaats van een stereotype?",
+    "opties": [
+      "Hij is gebaseerd op onderzoek en legt patronen in gedrag, doelen en motivaties bloot",
+      "Hij heeft een naam, een foto en een quote",
+      "Hij past op één pagina",
+      "Hij beschrijft een echte, bestaande gebruiker"
+    ],
+    "uitleg": "Een stereotype rust op aannames en clichés. Een persona is altijd fictief (dus niet D); naam, foto en één pagina hebben beide soorten.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-005",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "De wensen van je primary en je secondary persona botsen bij een ontwerpkeuze. Wat doe je?",
+    "opties": [
+      "Je ontwerpt in de eerste plaats voor de primary persona en houdt de secondary in gedachten",
+      "Je zoekt altijd het exacte midden tussen beide",
+      "Je maakt voor elke persona een eigen product",
+      "Je schrapt de secondary persona"
+    ],
+    "uitleg": "De primary persona is de belangrijkste gebruiker waarop je het ontwerp baseert. Wensen van de secondary persona krijgen soms minder prioriteit.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-006",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke uitspraak over touchpoints in een customer journey klopt?",
+    "opties": [
+      "Een touchpoint hoeft niet digitaal te zijn; ook een gesprek, brief of poster telt",
+      "Alleen contactmomenten in de app of op de website zijn touchpoints",
+      "Touchpoints zijn de knelpunten in de reis",
+      "Een touchpoint beïnvloedt de ervaring alleen als het misgaat"
+    ],
+    "uitleg": "Een touchpoint is elk contactmoment met product, dienst of organisatie. Elk touchpoint beïnvloedt de ervaring, positief of negatief.",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-007",
+    "les": "2.1",
+    "kennis": [
+      "Vijf lagen van Garrett",
+      "Requirements"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "In welke laag van Garrett leg je de functionele en niet-functionele requirements vast?",
+    "opties": [
+      "Scope",
+      "Strategy",
+      "Structure",
+      "Skeleton"
+    ],
+    "uitleg": "Scope beantwoordt de vraag welke functionaliteit nodig is en welke niet. Strategy gaat over het doel en de toegevoegde waarde.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-008",
+    "les": "2.1",
+    "kennis": [
+      "Wireflows"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bij welke laag van Garrett horen wireflows?",
+    "opties": [
+      "Structure",
+      "Strategy",
+      "Scope",
+      "Surface"
+    ],
+    "uitleg": "Een wireflow laat zien hoe je van het ene scherm naar het andere komt: de indeling en samenhang van het product. Losse componenten en uiterlijk komen pas bij skeleton en surface.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-009",
+    "les": "2.1",
+    "kennis": [
+      "Brainstormen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat hoort bij de divergerende fase van een brainstorm?",
+    "opties": [
+      "Gaan voor kwantiteit, meeliften op ideeën van anderen en niet oordelen",
+      "Ideeën combineren en concretiseren tot het beste idee",
+      "Stickers plakken bij de favoriete ideeën",
+      "De nadelen van elk idee benoemen en ombuigen"
+    ],
+    "uitleg": "Divergeren is breed denken; \"nee\" en \"ja, maar…\" zijn verboden. B, C (dotmocracy) en D (PPZO) horen bij convergeren.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-010",
+    "les": "2.1",
+    "kennis": [
+      "Brainstormen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een idee is een doorbraak: innovatief, opwindend én uitvoerbaar. In welk vak van de COCD-box valt het?",
+    "opties": [
+      "WOW (rood)",
+      "NOW (blauw)",
+      "HOW (geel)",
+      "PPZO"
+    ],
+    "uitleg": "NOW is makkelijk uitvoerbaar met weinig risico; HOW is een idee voor de toekomst. PPZO is een andere selectietechniek, geen vak in de box.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-011",
+    "les": "2.1",
+    "kennis": [
+      "Requirements",
+      "FURPS"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "\"Het dashboard toont de storingslijst binnen twee seconden.\" Onder welke letter van FURPS valt deze eis?",
+    "opties": [
+      "Performance",
+      "Functionality",
+      "Usability",
+      "Reliability"
+    ],
+    "uitleg": "Performance gaat over snelheid, efficiëntie en responsetijd. Het is een niet-functionele eis: hij beschrijft een eigenschap, geen functie.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-012",
+    "les": "2.2",
+    "kennis": [
+      "Wireframes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Je wilt aan het begin snel een paar lay-outopties verkennen en vroege feedback op de informatiehiërarchie. Welk soort wireframe past?",
+    "opties": [
+      "Low-fidelity",
+      "High-fidelity",
+      "Medium-fidelity",
+      "Een klikbaar prototype met definitieve kleuren"
+    ],
+    "uitleg": "Low-fidelity is schetsachtig, zwart-wit en goedkoop om te testen; daarmee corrigeer je vroeg fundamentele fouten. High-fidelity hoort bij de late fase, vlak voor ontwikkeling.",
+    "bron": "Reader, les 2.2"
+  },
+  {
+    "id": "gi-013",
+    "les": "2.3",
+    "kennis": [
+      "Design patterns"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Een webshop toont \"Nog maar 2 op voorraad\" en een aflopende timer. Welk persuasive pattern is dit?",
+    "opties": [
+      "Urgency and scarcity",
+      "Social proof",
+      "Decoy effect",
+      "Bevestigingsschaamte"
+    ],
+    "uitleg": "Social proof werkt met beoordelingen en gebruikersaantallen; het decoy effect met een dummy-optie. Bevestigingsschaamte is een dark pattern.",
+    "bron": "Reader, les 2.3"
+  },
+  {
+    "id": "gi-014",
+    "les": "2.3",
+    "kennis": [
+      "Dark patterns"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "De afmeldknop van een nieuwsbrief heet \"Nee bedankt, ik betaal liever te veel\". Welk dark pattern is dit?",
+    "opties": [
+      "Bevestigingsschaamte",
+      "Vermomde advertentie",
+      "Social proof",
+      "Decoy effect"
+    ],
+    "uitleg": "De opt-out is kleinerend geformuleerd, zodat je je schuldig voelt als je nee kiest. Een vermomde advertentie is bijvoorbeeld een nep-downloadknop.",
+    "bron": "Reader, les 2.3"
+  },
+  {
+    "id": "gi-015",
+    "les": "2.3",
+    "kennis": [
+      "WCAG"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Aan welk WCAG-niveau moeten Nederlandse overheidsinstanties verplicht voldoen?",
+    "opties": [
+      "AA",
+      "A",
+      "AAA",
+      "Er is geen verplichting, alleen een advies"
+    ],
+    "uitleg": "Volgens het Tijdelijk besluit digitale toegankelijkheid overheid, voor websites, intranetten en mobiele applicaties. AA geldt ook als \"de standaard\".",
+    "bron": "Reader, les 2.3"
+  },
+  {
+    "id": "gi-016",
+    "les": "2.3",
+    "kennis": [
+      "WCAG"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Alle functies van een website zijn ook met alleen het toetsenbord te gebruiken. Bij welk WCAG-principe hoort dat?",
+    "opties": [
+      "Bedienbaar",
+      "Waarneembaar",
+      "Begrijpelijk",
+      "Robuust"
+    ],
+    "uitleg": "Waarneembaar gaat over alt-teksten en ondertitels, begrijpelijk over taal en consistente navigatie, robuust over blijven werken met bijvoorbeeld schermlezers.",
+    "bron": "Reader, les 2.3"
+  },
+  {
+    "id": "gi-017",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een formulier biedt een drop-down met landen in plaats van een leeg tekstveld. Welke heuristiek van Nielsen pas je toe?",
+    "opties": [
+      "Herkenning in plaats van herinnering",
+      "Zichtbaarheid van systeemstatus",
+      "Flexibiliteit en efficiëntie",
+      "Hulp en documentatie"
+    ],
+    "uitleg": "Opties zichtbaar maken verlaagt de cognitieve belasting: de gebruiker hoeft niets te onthouden of zelf te bedenken.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-018",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Na een mislukte invoer verschijnt \"Uw wachtwoord moet minstens 8 tekens bevatten\" in plaats van \"Fout\". Welke heuristiek is dit?",
+    "opties": [
+      "Herkennen en herstellen van fouten",
+      "Foutpreventie",
+      "Gebruikerscontrole en vrijheid",
+      "Consistentie en standaarden"
+    ],
+    "uitleg": "De fout is al gemaakt; de melding benoemt in eenvoudige taal het probleem en doet een suggestie. Foutpreventie voorkomt de fout vóórdat hij gemaakt wordt.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-019",
+    "les": "3.2",
+    "kennis": [
+      "Usability testing"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat is het belangrijkste voordeel van de think-aloudmethode bij een usability test?",
+    "opties": [
+      "Je ziet niet alleen wát iemand doet, maar hoort ook waarom",
+      "Je hebt geen facilitator meer nodig",
+      "De testpersoon voert de taken sneller uit",
+      "Je kunt testen met ontwikkelaars in plaats van eindgebruikers"
+    ],
+    "uitleg": "Aandachtspunt: hardop denken is onnatuurlijk, dus bereid de testpersoon erop voor. Testen doe je met representatieve eindgebruikers, niet met ontwikkelaars.",
+    "bron": "Reader, les 3.2"
+  },
+  {
+    "id": "gi-020",
+    "les": "3.3",
+    "kennis": [
+      "User stories en acceptatiecriteria"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Waarvoor dienen acceptatiecriteria bij een user story?",
+    "opties": [
+      "Ze verrijken de kernzin en maken hem toetsbaar",
+      "Ze bepalen de prioriteit op de product backlog",
+      "Ze vervangen het \"zodat ik…\"-deel",
+      "Ze beschrijven de technische implementatie"
+    ],
+    "uitleg": "Ze dienen ook als leidraad bij demonstraties. Het \"zodat ik…\"-deel blijft staan: daarmee beargumenteer je de meerwaarde.",
+    "bron": "Reader, les 3.3"
+  }
+]

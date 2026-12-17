@@ -1,0 +1,2999 @@
+[
+  {
+    "id": "infra-148",
+    "les": "1.1",
+    "kennis": [
+      "Soorten servers"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke andere naam gebruikt de reader voor een server die een fysiek apparaat is?",
+    "opties": [
+      "Host",
+      "Client",
+      "Chassis",
+      "Proxy"
+    ],
+    "uitleg": "Een op hardware gebaseerde server heet ook wel 'host'. Een client is juist de partij die van de server gebruikmaakt.",
+    "bron": "Reader, §1.1.1"
+  },
+  {
+    "id": "infra-149",
+    "les": "1.1",
+    "kennis": [
+      "IT-infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Vanaf welk moment spreek je volgens de reader van een datacenter?",
+    "opties": [
+      "Zodra er een groot aantal servers en netwerkapparaten op één locatie staat",
+      "Zodra een server via het internet bereikbaar is",
+      "Zodra servers gedeeld worden met andere organisaties",
+      "Zodra er meer dan één serverrack in een gebouw staat"
+    ],
+    "uitleg": "Een datacenter is een locatie met een groot aantal servers en netwerkapparaten. Delen met anderen of bereikbaarheid via internet hoort niet bij de definitie.",
+    "bron": "Reader, §1.1.1"
+  },
+  {
+    "id": "infra-150",
+    "les": "1.1",
+    "kennis": [
+      "Netwerkapparaten"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Binnen welk bereik doet een switch volgens de reader zijn werk?",
+    "opties": [
+      "Binnen het eigen lokale netwerk (LAN)",
+      "Tussen het thuisnetwerk en het netwerk van de provider",
+      "Tussen twee netwerken van verschillende afdelingen",
+      "Tussen het interne netwerk en de DMZ"
+    ],
+    "uitleg": "Een switch koppelt apparaten binnen het eigen lokale netwerk. Netwerken aan elkaar koppelen is het werk van een router.",
+    "bron": "Reader, §1.1.1"
+  },
+  {
+    "id": "infra-151",
+    "les": "1.1",
+    "kennis": [
+      "Soorten servers"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Via welke protocollen benader je volgens tabel 1 meestal een bestandsserver zoals een NAS?",
+    "opties": [
+      "FTP of SMB/CIFS",
+      "HTTP of HTTPS",
+      "SMTP of POP",
+      "SSH of Telnet"
+    ],
+    "uitleg": "De tabel noemt FTP en SMB/CIFS bij de fileserver. HTTP hoort bij de webserver, SMTP en POP bij mail.",
+    "bron": "Reader, §1.1.2, tabel 1"
+  },
+  {
+    "id": "infra-152",
+    "les": "1.1",
+    "kennis": [
+      "Soorten servers"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke afkorting gebruikt de reader voor een mailserver?",
+    "opties": [
+      "MTA (mail transfer agent)",
+      "NAS (network attached storage)",
+      "OUI (organisatie-unieke id)",
+      "IMP (interface message processor)"
+    ],
+    "uitleg": "Een mailserver heet ook MTA. NAS is een bestandsserver; de IMP was de voorloper van de router.",
+    "bron": "Reader, §1.1.2, tabel 1"
+  },
+  {
+    "id": "infra-153",
+    "les": "1.1",
+    "kennis": [
+      "Soorten servers"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom is een webserver volgens de reader eigenlijk ook een applicatieserver?",
+    "opties": [
+      "Om websites te hosten draait er een applicatie op",
+      "Er staat altijd ook een database op",
+      "Hij verdeelt de belasting over andere servers",
+      "Hij legt vast welke gebruiker bij welke pagina mag"
+    ],
+    "uitleg": "Een applicatieserver host applicaties, en een website hosten gebeurt met een applicatie. Belasting verdelen doet de proxyserver, rechten vastleggen de policyserver.",
+    "bron": "Reader, §1.1.2, tabel 1"
+  },
+  {
+    "id": "infra-154",
+    "les": "1.1",
+    "kennis": [
+      "Soorten servers"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In een enterprise netwerk heeft een server vaak maar één functionaliteit. Wat is daarvan het gevolg?",
+    "opties": [
+      "Voor meerdere functionaliteiten zijn meerdere servers nodig, die zoveel mogelijk aan moeten staan",
+      "Elke server heeft een eigen datacenter nodig",
+      "Servers kunnen geen resources meer met elkaar delen",
+      "Er is geen serverbesturingssysteem meer nodig"
+    ],
+    "uitleg": "Eén functie per server betekent meer servers, en die moeten allemaal bereikbaar blijven.",
+    "bron": "Reader, §1.1.2"
+  },
+  {
+    "id": "infra-155",
+    "les": "1.1",
+    "kennis": [
+      "Netwerkapparaten"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In welke twee vormen kan een firewall volgens de reader voorkomen?",
+    "opties": [
+      "Als apparaat, of als deel van de software op een server of client",
+      "Als switch, of als router",
+      "Als managed, of als unmanaged apparaat",
+      "Als fysieke, of als virtuele kabel"
+    ],
+    "uitleg": "Een firewall kan een apparaat zijn, maar ook software op een server of client. Managed en unmanaged zijn de twee soorten switches.",
+    "bron": "Reader, §1.1.1"
+  },
+  {
+    "id": "infra-156",
+    "les": "1.1",
+    "kennis": [
+      "Soorten servers"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe noemt de reader de applicaties die lokaal of via een netwerk gebruikmaken van serversoftware?",
+    "opties": [
+      "Clients",
+      "Hosts",
+      "Services",
+      "Resources"
+    ],
+    "uitleg": "Serversoftware biedt een dienst aan; de applicaties die die dienst gebruiken zijn clients. Host is een naam voor de fysieke server.",
+    "bron": "Reader, §1.1.2"
+  },
+  {
+    "id": "infra-157",
+    "les": "1.1",
+    "kennis": [
+      "Netwerkapparaten"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke twee netwerken koppelt de internetrouter bij je thuis?",
+    "opties": [
+      "Het netwerk van de Internet Service Provider en je thuisnetwerk",
+      "Het bekabelde en het draadloze deel van je thuisnetwerk",
+      "Het netwerk van je NAS en dat van je laptop",
+      "Het lokale netwerk en de DMZ"
+    ],
+    "uitleg": "De router thuis verbindt het netwerk van de ISP met het thuisnetwerk; al het verkeer naar internet gaat over dat ene lijntje.",
+    "bron": "Reader, §1.1.1 en §1.1.4"
+  },
+  {
+    "id": "infra-158",
+    "les": "1.1",
+    "kennis": [
+      "IT-infrastructuur"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Waarom delen organisaties volgens de reader servers in datacenters met anderen of gaan ze naar de cloud?",
+    "opties": [
+      "Hoe groter de infrastructuur, hoe meer ruimte, kracht, personeel en geld het kost om hem zelf te draaien",
+      "Gedeelde servers zijn altijd beter beveiligd",
+      "Een eigen datacenter mag wettelijk geen persoonsgegevens bevatten",
+      "In een gedeeld datacenter zijn geen netwerkapparaten nodig"
+    ],
+    "uitleg": "De reader noemt de groeiende kosten in ruimte, kracht, personeel en geld als reden om te delen.",
+    "bron": "Reader, §1.1.4"
+  },
+  {
+    "id": "infra-159",
+    "les": "1.1",
+    "kennis": [
+      "Soorten servers"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom worden in datacenters bladeservers gebruikt?",
+    "opties": [
+      "Zo passen er tientallen servers in één rack",
+      "Ze hebben geen netwerkverbinding nodig",
+      "Ze verbruiken geen stroom als ze niet gebruikt worden",
+      "Ze kunnen zonder besturingssysteem werken"
+    ],
+    "uitleg": "Blades zijn dun en klein en zitten met meerdere in een chassis, zodat beheerders zo veel mogelijk servers in een rack kwijt kunnen.",
+    "bron": "Reader, §1.1.2, tabel 1"
+  },
+  {
+    "id": "infra-160",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bij normaal verkeer komt een bericht 'bij de juiste persoon aan'. Onder welk criterium valt dat volgens de reader?",
+    "opties": [
+      "Vertrouwelijkheid",
+      "Integriteit",
+      "Beschikbaarheid",
+      "Schaalbaarheid"
+    ],
+    "uitleg": "Bij de juiste persoon aankomen, van de juiste persoon komen en niet door anderen gelezen worden zijn de drie punten van vertrouwelijkheid.",
+    "bron": "Reader, §1.2.1"
+  },
+  {
+    "id": "infra-161",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke drie kenmerken van beschikbaarheid noemt de reader?",
+    "opties": [
+      "Tijdigheid, continuïteit en robuustheid",
+      "Juistheid, volledigheid en authenticiteit",
+      "Autorisatie, privacy en exclusiviteit",
+      "Latency, bandbreedte en throughput"
+    ],
+    "uitleg": "Juistheid, volledigheid en authenticiteit horen bij integriteit; autorisatie en privacy bij vertrouwelijkheid.",
+    "bron": "Reader, §1.2.2"
+  },
+  {
+    "id": "infra-162",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat bedoelt de reader met robuustheid als kenmerk van beschikbaarheid?",
+    "opties": [
+      "Er is genoeg capaciteit om iedereen te laten werken, ook als er wat verstoringen zijn",
+      "De informatie blijft beschikbaar zolang ze nodig is",
+      "De informatie komt op het juiste moment aan",
+      "De afzender kan niet ontkennen dat hij het bericht stuurde"
+    ],
+    "uitleg": "Robuustheid gaat over voldoende capaciteit en tegen een stootje kunnen. 'Zolang ze nodig is' is continuïteit, 'op het juiste moment' is tijdigheid.",
+    "bron": "Reader, §1.2.2"
+  },
+  {
+    "id": "infra-163",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een afzender beweert dat hij een bepaald bericht nooit heeft verstuurd. Welk thema van integriteit gaat over de vraag of je het tegendeel kunt bewijzen?",
+    "opties": [
+      "Onweerlegbaarheid",
+      "Volledigheid",
+      "Tijdigheid",
+      "Juistheid"
+    ],
+    "uitleg": "Onweerlegbaarheid: kun je bewijzen dat de afzender de afzender is, of kan hij het ontkennen? Authenticiteit gaat alleen over de vraag of de afzender betrouwbaar is.",
+    "bron": "Reader, §1.2.3"
+  },
+  {
+    "id": "infra-164",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Met welk ander woord duidt de reader integriteit ook aan?",
+    "opties": [
+      "Betrouwbaarheid",
+      "Exclusiviteit",
+      "Continuïteit",
+      "Beheersbaarheid"
+    ],
+    "uitleg": "Integriteit is de mate waarin informatie actueel en zonder fouten is; men spreekt ook van betrouwbaarheid. Exclusiviteit is een ander woord voor vertrouwelijkheid.",
+    "bron": "Reader, §1.2.3"
+  },
+  {
+    "id": "infra-165",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Het installeren van nieuwe software mag bij een organisatie niet door één persoon gebeuren: er zijn er altijd twee nodig. Bij welk criterium noemt de reader deze maatregel?",
+    "opties": [
+      "Integriteit",
+      "Beschikbaarheid",
+      "Schaalbaarheid",
+      "Snelheid"
+    ],
+    "uitleg": "Functiescheiding bij vitale systeemhandelingen staat bij de voorzieningen voor integriteit: een wijziging met grote gevolgen wordt door een tweede persoon gecontroleerd.",
+    "bron": "Reader, §1.2.3"
+  },
+  {
+    "id": "infra-166",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom worden gebruikershandelingen gelogd, volgens de voorzieningen voor integriteit?",
+    "opties": [
+      "Zodat te controleren is wie een wijziging in de informatie heeft aangebracht",
+      "Zodat de informatie na een storing teruggezet kan worden",
+      "Zodat alleen bevoegden de informatie kunnen lezen",
+      "Zodat het energieverbruik per gebruiker gemeten kan worden"
+    ],
+    "uitleg": "Loggen maakt wijzigingen controleerbaar. Terugzetten na een storing is het doel van een back-up en hoort bij beschikbaarheid.",
+    "bron": "Reader, §1.2.3"
+  },
+  {
+    "id": "infra-167",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "De reader legt een hash uit met het tellen van de letters 'e' in een bericht. Waarom is dat geen goede hash?",
+    "opties": [
+      "Een hacker kan vrij makkelijk een ander bericht maken met hetzelfde aantal e's",
+      "Het tellen kost bij lange berichten te veel rekentijd",
+      "De uitkomst is voor de ontvanger niet na te rekenen",
+      "De hash is langer dan het bericht zelf"
+    ],
+    "uitleg": "Een goede hash is moeilijk na te maken met een andere inhoud. Bij SHA-hashes beïnvloedt elk blok de waarde van het volgende.",
+    "bron": "Reader, §1.2.3"
+  },
+  {
+    "id": "infra-168",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe stuur je in het voorbeeld van de reader een bericht en de bijbehorende hash naar de ontvanger?",
+    "opties": [
+      "Het bericht via de ene route en de hash via een andere route",
+      "De hash eerst, en het bericht pas als de hash bevestigd is",
+      "Het bericht versleuteld met de hash als wachtwoord",
+      "Beide in hetzelfde pakket, de hash achteraan"
+    ],
+    "uitleg": "Bericht via route a, hash via route b: wie het bericht onderschept en aanpast, heeft de hash dan niet meteen ook in handen.",
+    "bron": "Reader, §1.2.3"
+  },
+  {
+    "id": "infra-169",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bij vertrouwelijkheid noemt de reader de termen autorisatie en privacy. Welke vraag hoort bij autorisatie?",
+    "opties": [
+      "Wie mag wat met welke gegevens?",
+      "Zijn persoonlijke gegevens alleen gebruikt voor het doel waarvoor ze gegeven zijn?",
+      "Is de afzender inderdaad de afzender?",
+      "Blijft de informatie beschikbaar zolang ze nodig is?"
+    ],
+    "uitleg": "Autorisatie gaat over rechten. De vraag over het doel van persoonsgegevens is privacy; de afzender controleren is authenticiteit.",
+    "bron": "Reader, §1.2.4"
+  },
+  {
+    "id": "infra-170",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bij welk beveiligingscriterium noemt de reader de strikte scheiding tussen ontwikkel-, test-, acceptatie- en productieomgeving (OTAP)?",
+    "opties": [
+      "Vertrouwelijkheid",
+      "Beschikbaarheid",
+      "Integriteit",
+      "Robuustheid"
+    ],
+    "uitleg": "De OTAP-scheiding staat in het rijtje voorzieningen voor vertrouwelijkheid, naast functiescheiding en logisch toegangsbeheer.",
+    "bron": "Reader, §1.2.4"
+  },
+  {
+    "id": "infra-171",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Iemand leest stiekem mee met een chatgesprek, zonder iets tegen te houden of te veranderen. Welke aanval is dat?",
+    "opties": [
+      "Interceptie",
+      "Interruptie",
+      "Modificatie",
+      "Fabricatie"
+    ],
+    "uitleg": "Interceptie is afluisteren of onderscheppen; mogelijk heeft niemand het door. Bij modificatie wordt het bericht veranderd, bij interruptie komt het niet aan.",
+    "bron": "Reader, §1.2.4"
+  },
+  {
+    "id": "infra-172",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is het verschil tussen modificatie en fabricatie?",
+    "opties": [
+      "Bij modificatie is een bestaand bericht gewijzigd; bij fabricatie is het bericht verzonnen en weet de bron van niets",
+      "Modificatie tast de integriteit aan; fabricatie de beschikbaarheid",
+      "Bij modificatie komt het bericht niet aan; bij fabricatie wel",
+      "Modificatie gebeurt per ongeluk; fabricatie altijd met opzet"
+    ],
+    "uitleg": "Beide zijn aanvallen op de integriteit. Het verschil is of er een echt bericht van de bron aan ten grondslag ligt.",
+    "bron": "Reader, §1.2.3"
+  },
+  {
+    "id": "infra-173",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat zegt de reader over de plaats van een back-up?",
+    "opties": [
+      "Fysiek gescheiden van het bedrijf, zodat hij ook in noodgevallen beschikbaar is",
+      "Op de harde schijf van de pc, zodat hij snel terug te zetten is",
+      "In hetzelfde serverrack, zodat de verbinding kort is",
+      "Bij de afdeling personeelszaken, vanwege de privacy"
+    ],
+    "uitleg": "Brandt het pand af, dan moet de back-up er nog zijn. Data op de harde schijf van de pc noemt de reader juist als wat je niet wilt.",
+    "bron": "Reader, §1.2.2"
+  },
+  {
+    "id": "infra-174",
+    "les": "1.2",
+    "kennis": [
+      "Beschikbaarheid, integriteit en vertrouwelijkheid"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat betekent het dat een server redundant (fouttolerant) is uitgevoerd?",
+    "opties": [
+      "Er draait minstens één replica van de server",
+      "De server heeft twee besturingssystemen",
+      "De server staat in een DMZ",
+      "De server maakt elke nacht een back-up"
+    ],
+    "uitleg": "Redundant betekent dubbel uitgevoerd: valt de ene uit, dan neemt de replica het over. Een back-up is een kopie van de gegevens, geen draaiende tweede server.",
+    "bron": "Reader, §1.2.2"
+  },
+  {
+    "id": "infra-175",
+    "les": "1.2",
+    "kennis": [
+      "Kwaliteitseisen van een infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is bandbreedte volgens de reader?",
+    "opties": [
+      "Hoeveel gegevens je maximaal tegelijk kunt versturen: het theoretische maximum",
+      "Hoeveel gegevens er gemiddeld per tijdsinterval over de verbinding gaan",
+      "Hoe lang een klein pakketje onderweg is naar een ander systeem",
+      "Hoeveel apparaten er op één verbinding aangesloten kunnen worden"
+    ],
+    "uitleg": "Bandbreedte is het theoretische maximum. Wat er werkelijk gemiddeld overheen gaat is throughput; de reistijd is latency.",
+    "bron": "Reader, §1.2.5"
+  },
+  {
+    "id": "infra-176",
+    "les": "1.2",
+    "kennis": [
+      "Kwaliteitseisen van een infrastructuur"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Google heeft een datacenter in de Eemshaven, terwijl dat onder zeeniveau ligt. Welke afweging noemt de reader daarbij?",
+    "opties": [
+      "Er is daar voldoende windenergie, zonne-energie en ruimte",
+      "De grond is daar goedkoper dan elders in Europa",
+      "Zeewater maakt het koelen van servers gratis",
+      "Onder zeeniveau is de latency naar andere landen lager"
+    ],
+    "uitleg": "De locatie brengt een overstromingsrisico mee, maar levert energie en ruimte op. Je weegt risico af tegen wat een plek oplevert.",
+    "bron": "Reader, §1.2.5"
+  },
+  {
+    "id": "infra-177",
+    "les": "1.2",
+    "kennis": [
+      "Green IT in de infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom kijkt de reader bij infrastructuur niet naar SDG 9, terwijl daar 'infrastructuur' in voorkomt?",
+    "opties": [
+      "SDG 9 gaat vooral over wegen, bruggen en de fysieke verbindingen",
+      "SDG 9 gaat alleen over ontwikkelingslanden",
+      "SDG 9 is vervangen door SDG 7",
+      "SDG 9 gaat over onderwijs in ICT"
+    ],
+    "uitleg": "De infrastructuur uit SDG 9 is vooral fysiek: wegen, bruggen, stroom, glasvezel. De reader richt zich op SDG 7, omdat datacenters veel energie verbruiken.",
+    "bron": "Reader, §1.2.6"
+  },
+  {
+    "id": "infra-178",
+    "les": "1.2",
+    "kennis": [
+      "Green IT in de infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een processor kent zogenaamde C-states. Wat is het nadeel van een diepere C-state?",
+    "opties": [
+      "Het duurt langer voordat de processor weer vol aan het werk is",
+      "De processor verbruikt meer energie",
+      "De processor kan geen virtuele machines meer draaien",
+      "De processor slijt sneller"
+    ],
+    "uitleg": "Hoe dieper de slaapstand, hoe zuiniger, maar ook hoe langer het wakker worden duurt. Daarom staan deze instellingen vaak 'voor de zekerheid' uit.",
+    "bron": "Reader, §1.2.6, best practice 2"
+  },
+  {
+    "id": "infra-179",
+    "les": "1.2",
+    "kennis": [
+      "Green IT in de infrastructuur"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Waarom moet je volgens de best practices al bij het ontwerp nadenken over een meetinfrastructuur voor energieverbruik?",
+    "opties": [
+      "Dat is goedkoper dan achteraf metingen toevoegen, en zonder meten kun je niet sturen",
+      "Meten is wettelijk verplicht voor elk datacenter",
+      "Meetapparatuur werkt alleen op nieuwe hardware",
+      "Zonder meting mag een applicatie niet in productie"
+    ],
+    "uitleg": "Meten is weten: wie het verbruik niet kan meten, kan er niet op sturen, en achteraf inbouwen is duurder.",
+    "bron": "Reader, §1.2.6, best practice 3"
+  },
+  {
+    "id": "infra-180",
+    "les": "1.2",
+    "kennis": [
+      "Green IT in de infrastructuur"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Vanaf welke leeftijd noemt de reader hardware 'oud' en minder energie-efficiënt?",
+    "opties": [
+      "Ouder dan drie jaar",
+      "Ouder dan één jaar",
+      "Ouder dan vijf jaar",
+      "Ouder dan tien jaar"
+    ],
+    "uitleg": "Hardware ouder dan drie jaar is minder efficiënt dan de nieuwste; vervroegd vervangen verbetert de energie-efficiëntie.",
+    "bron": "Reader, §1.2.6, best practice 5"
+  },
+  {
+    "id": "infra-181",
+    "les": "1.2",
+    "kennis": [
+      "Green IT in de infrastructuur"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een eigenaar eist dat zijn website 'altijd' beschikbaar is, terwijl dat achteraf niet nodig blijkt. Welke best practice voor Green IT hoort hierbij?",
+    "opties": [
+      "Heroverweeg de beschikbaarheidseisen",
+      "Beperk over-dimensionering",
+      "Optimaliseer voor prestatie",
+      "Vervang oude hardware op tijd"
+    ],
+    "uitleg": "Wie risico's mijdt, stelt de eisen te ruim. Er moet een proces zijn om ze te heroverwegen, zodat hardware uit kan.",
+    "bron": "Reader, §1.2.6, best practice 7"
+  },
+  {
+    "id": "infra-182",
+    "les": "1.2",
+    "kennis": [
+      "Green IT in de infrastructuur"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een systeem heeft één keer per jaar een piekbelasting. Wat raadt de best practice 'ken je belasting' aan?",
+    "opties": [
+      "De rest van het jaar het systeem naar beneden schalen",
+      "Het hele jaar de capaciteit van de piek aanhouden",
+      "De piek opvangen met de testomgeving",
+      "De piek spreiden door gebruikers te weigeren"
+    ],
+    "uitleg": "Maak de workload inzichtelijk en speel erop in: bij een jaarlijkse piek kan het systeem de rest van het jaar kleiner draaien.",
+    "bron": "Reader, §1.2.6, best practice 10"
+  },
+  {
+    "id": "infra-183",
+    "les": "1.3",
+    "kennis": [
+      "V-model bij infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is het doel van de stakeholderanalyse in de analysefase?",
+    "opties": [
+      "De stakeholders boven tafel krijgen bij wie je de requirements moet ophalen",
+      "Vastleggen welke apparaten bij welke andere mogen komen",
+      "Bepalen welke technologie een requirement invult",
+      "Controleren of het ontwerp gerealiseerd is"
+    ],
+    "uitleg": "Eerst weten bij wie je de eisen ophaalt. Wie bij wie mag staat in de securitymatrix; de technologie kies je in de technologieanalyse.",
+    "bron": "Reader, §1.3.2"
+  },
+  {
+    "id": "infra-184",
+    "les": "1.3",
+    "kennis": [
+      "Requirements bij infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarvoor gebruik je de 5W2H-methode in de analysefase?",
+    "opties": [
+      "Om door te vragen naar wat nu echt het probleem of de vraag is",
+      "Om requirements een prioriteit te geven",
+      "Om te testen of een requirement gerealiseerd is",
+      "Om het netwerk in subnetten te verdelen"
+    ],
+    "uitleg": "Wat, waar, wanneer, wie, waarom, hoe en hoeveel: vragen om het echte probleem te vinden. Prioriteren gebeurt met MoSCoW in de RTM.",
+    "bron": "Reader, §1.3.2"
+  },
+  {
+    "id": "infra-185",
+    "les": "1.3",
+    "kennis": [
+      "Requirements bij infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke valkuil noemt de reader voor een ict'er in de analysefase?",
+    "opties": [
+      "Denken vanuit de technologie in plaats van eerst te vragen wat het probleem is",
+      "Te veel stakeholders interviewen",
+      "Requirements SMART willen maken",
+      "Het functioneel ontwerp vóór het technisch ontwerp maken"
+    ],
+    "uitleg": "Eerst het probleem, dan pas wat het systeem technisch moet kunnen. Misschien is er niet eens een probleem, maar een nieuwe kans.",
+    "bron": "Reader, §1.3.2"
+  },
+  {
+    "id": "infra-186",
+    "les": "1.3",
+    "kennis": [
+      "V-model bij infrastructuur"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Welke controle staat bovenaan de rechterkant van het V-model?",
+    "opties": [
+      "Of de eisen die aan het begin gesteld zijn nog steeds actueel zijn",
+      "Of alle apparaten elkaar kunnen pingen",
+      "Of de IP-tabel overeenkomt met de configuratie",
+      "Of de hardware binnen het budget is gebleven"
+    ],
+    "uitleg": "Tegenover de requirementsanalyse staat de validatie bij de stakeholders: kloppen de eisen nog?",
+    "bron": "Reader, §1.3.2"
+  },
+  {
+    "id": "infra-187",
+    "les": "1.3",
+    "kennis": [
+      "Requirements bij infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke vraag beantwoordt een functioneel requirement?",
+    "opties": [
+      "Wat moet het systeem doen?",
+      "Hoe moet het systeem dit doen?",
+      "Met welk product moet het gebouwd worden?",
+      "Waarom wil de organisatie dit?"
+    ],
+    "uitleg": "Functioneel is het 'wat'. Het 'hoe' is een kwaliteitsrequirement, een voorgeschreven product een principe-requirement en het 'waarom' de businessrequirement.",
+    "bron": "Reader, §1.3.2"
+  },
+  {
+    "id": "infra-188",
+    "les": "1.3",
+    "kennis": [
+      "Requirements bij infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom is requirements ophalen in een interview volgens de reader lastig?",
+    "opties": [
+      "Stakeholders weten maar 'ongeveer' wat ze willen en spreken een andere taal dan de infraspecialist",
+      "Stakeholders mogen geen technische informatie delen",
+      "Een interview levert alleen kwaliteitsrequirements op",
+      "De requirements staan al vast in het projectplan"
+    ],
+    "uitleg": "De wens zit in het hoofd van de stakeholder en staat nergens opgeschreven. Een methodische aanpak helpt om hem op papier te krijgen.",
+    "bron": "Reader, §1.3.2"
+  },
+  {
+    "id": "infra-189",
+    "les": "1.3",
+    "kennis": [
+      "SMART"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe maak je een doel Specifiek volgens de reader?",
+    "opties": [
+      "Door de vijf W-vragen te beantwoorden: wat, wie, waar, wanneer en waarom",
+      "Door er een start- en einddatum aan te koppelen",
+      "Door te bepalen hoe je het resultaat meet",
+      "Door na te gaan of je genoeg kennis en middelen hebt"
+    ],
+    "uitleg": "Specifiek = de vijf W's. Een start- en einddatum is Tijdgebonden, het meten is Meetbaar, kennis en middelen is Realistisch.",
+    "bron": "Reader, §1.3.2.1"
+  },
+  {
+    "id": "infra-190",
+    "les": "1.3",
+    "kennis": [
+      "SMART"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke vraag stel je om te bepalen of een doel Realistisch is?",
+    "opties": [
+      "Heb ik genoeg kennis en middelen om de stappen te zetten?",
+      "Staan mijn collega's en leidinggevende erachter?",
+      "Wanneer ben ik klaar?",
+      "Hoeveel moet er gedaan worden?"
+    ],
+    "uitleg": "Realistisch gaat over haalbaarheid. Draagvlak is Acceptabel, 'wanneer' is Tijdgebonden en 'hoeveel' is Meetbaar.",
+    "bron": "Reader, §1.3.2.1"
+  },
+  {
+    "id": "infra-191",
+    "les": "1.3",
+    "kennis": [
+      "SMART"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat raadt de reader aan bij een SMART-doel dat op de lange termijn ligt?",
+    "opties": [
+      "Het doel opsplitsen in kleinere, kortere doelen",
+      "De einddatum weglaten",
+      "Het doel minder specifiek maken",
+      "Het doel pas opstellen als de termijn dichterbij komt"
+    ],
+    "uitleg": "Een deadline houdt je gemotiveerd; ligt die ver weg, dan knip je het doel op.",
+    "bron": "Reader, §1.3.2.1"
+  },
+  {
+    "id": "infra-192",
+    "les": "1.3",
+    "kennis": [
+      "Requirements bij infrastructuur"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Het requirement 'het authenticatiesysteem valideert de identiteit van de gebruikers' wordt aangevuld met de eis dat een tweede systeem het bij uitval naadloos overneemt. Wat laat de reader hiermee zien?",
+    "opties": [
+      "Je kunt requirements verscherpen door er vanuit de kwaliteitscriteria naar te kijken",
+      "Een functioneel requirement mag je vervangen door een kwaliteitsrequirement",
+      "Elk requirement heeft een eigen server nodig",
+      "Security en beschikbaarheid sluiten elkaar uit"
+    ],
+    "uitleg": "Kijk je met de bril van beschikbaarheid naar een security-requirement, dan vind je een aanvullende eis.",
+    "bron": "Reader, §1.3.2.2"
+  },
+  {
+    "id": "infra-193",
+    "les": "1.3",
+    "kennis": [
+      "Requirements Traceability Matrix"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Met welke indeling geef je in de RTM de prioriteit van een requirement aan?",
+    "opties": [
+      "Must have, Should have, Could have, Won't have",
+      "Functioneel, kwaliteit, principe",
+      "Specifiek, meetbaar, acceptabel, realistisch",
+      "Hoog, midden, laag, geen"
+    ],
+    "uitleg": "De prioriteit volgt MoSCoW. Functioneel, kwaliteit en principe zijn de typen requirement, een andere kolom.",
+    "bron": "Reader, §1.3.2.3"
+  },
+  {
+    "id": "infra-194",
+    "les": "1.3",
+    "kennis": [
+      "Functioneel en technisch ontwerp"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waar komt de input voor het technisch ontwerp vandaan?",
+    "opties": [
+      "Uit de technologieanalyse",
+      "Uit de stakeholderanalyse",
+      "Uit het testplan",
+      "Uit de securitymatrix"
+    ],
+    "uitleg": "De technologieanalyse levert de technieken; het technisch ontwerp laat zien hoe die gebouwd worden. Het functioneel ontwerp krijgt zijn input uit de requirementsanalyse.",
+    "bron": "Reader, §1.3.3.2"
+  },
+  {
+    "id": "infra-195",
+    "les": "1.3",
+    "kennis": [
+      "Functioneel en technisch ontwerp"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "'Waar slaat het systeem de identiteiten op? Waar worden de permissies gevalideerd?' In welk document leg je de antwoorden op zulke vragen vast?",
+    "opties": [
+      "Het functioneel ontwerp",
+      "De Requirements Traceability Matrix",
+      "De IP-tabel",
+      "Het testplan"
+    ],
+    "uitleg": "Het functioneel ontwerp maakt een requirement expliciet door dit soort aspecten uit te werken, ook de aspecten waar de stakeholder niet aan dacht.",
+    "bron": "Reader, §1.3.3.1"
+  },
+  {
+    "id": "infra-196",
+    "les": "1.3",
+    "kennis": [
+      "V-model bij infrastructuur"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat is 'hardening' van een server in het stappenplan van de Proof of Concept?",
+    "opties": [
+      "Services uitzetten die niet nodig zijn",
+      "De server in een afgesloten rack plaatsen",
+      "Een tweede voeding aansluiten",
+      "De server een vast IP-adres geven"
+    ],
+    "uitleg": "Hardening verkleint het aanvalsoppervlak, bijvoorbeeld door overbodige services uit te zetten.",
+    "bron": "Reader, §1.3.4"
+  },
+  {
+    "id": "infra-197",
+    "les": "1.3",
+    "kennis": [
+      "V-model bij infrastructuur"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Hoe kun je volgens de reader testen welke apparaten een verbinding met elkaar kunnen maken?",
+    "opties": [
+      "Met een ping-bericht",
+      "Met een ARP-verzoek",
+      "Met een SHA-hash",
+      "Met een HTTP-request"
+    ],
+    "uitleg": "De reader noemt het ping-bericht als voorbeeld uit een testplan.",
+    "bron": "Reader, §1.3.4"
+  },
+  {
+    "id": "infra-198",
+    "les": "1.3",
+    "kennis": [
+      "V-model bij infrastructuur"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Een requirement zegt dat werkstations hun IP-adres dynamisch krijgen en servers een vast adres. Wat moet je daarvoor eerst in het netwerk plaatsen?",
+    "opties": [
+      "Een DHCP-server",
+      "Een proxyserver",
+      "Een policyserver",
+      "Een tweede firewall"
+    ],
+    "uitleg": "Dynamisch adressen uitdelen doet een DHCP-server; dat is zelf ook weer een stuk installatie en configuratie.",
+    "bron": "Reader, §1.3.4"
+  },
+  {
+    "id": "infra-199",
+    "les": "1.3",
+    "kennis": [
+      "V-model bij infrastructuur"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Hoe weet je aan het eind van de Proof of Concept dat Active Directory de gebruikers valideert?",
+    "opties": [
+      "Je logt met een domeingebruiker in op het werkstation en dat lukt",
+      "De installatie van de server geeft geen foutmelding",
+      "De full backup is zonder fouten gemaakt",
+      "De server heeft alle updates geïnstalleerd"
+    ],
+    "uitleg": "De test sluit aan op het requirement: kan een gebruiker inloggen, dan is zijn identiteit gevalideerd.",
+    "bron": "Reader, §1.3.4"
+  },
+  {
+    "id": "infra-200",
+    "les": "1.3",
+    "kennis": [
+      "V-model bij infrastructuur"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wat lever je op bij de overdracht in de fase Adviseren en Manage & Control?",
+    "opties": [
+      "Instructies, handleidingen en documentatie, zodat de organisatie het beheer kan overnemen",
+      "Een nieuwe stakeholderanalyse",
+      "De eerste versie van de RTM",
+      "Het laag 3- en laag 2-ontwerp"
+    ],
+    "uitleg": "Na de realisatie moet de organisatie zelf verder kunnen: wie doet wat wanneer, en hoe stel je een apparaat opnieuw in.",
+    "bron": "Reader, §1.3.5"
+  },
+  {
+    "id": "infra-201",
+    "les": "1.3",
+    "kennis": [
+      "V-model bij infrastructuur"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Na de oplevering blijken de requirements van de stakeholders gewijzigd. Wat doe je volgens de reader?",
+    "opties": [
+      "Het V-model opnieuw langslopen tot een aangepast ontwerp en een aangepaste realisatie",
+      "Alleen de configuratie van de apparaten aanpassen",
+      "De gewijzigde eisen als Won't have in de RTM zetten",
+      "Wachten tot de volgende vervanging van de hardware"
+    ],
+    "uitleg": "Een wijziging in de eisen werkt door in ontwerp en realisatie, dus je doorloopt het model opnieuw.",
+    "bron": "Reader, §1.3.5"
+  },
+  {
+    "id": "infra-202",
+    "les": "1.3",
+    "kennis": [
+      "V-model bij infrastructuur"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Onder welke fase van het V-model valt het testen?",
+    "opties": [
+      "Realiseren",
+      "Analyseren",
+      "Ontwerpen",
+      "Adviseren"
+    ],
+    "uitleg": "De reader rekent het testen tot realiseren: je voert bijvoorbeeld een ontworpen testplan uit.",
+    "bron": "Reader, §1.3.4"
+  },
+  {
+    "id": "infra-203",
+    "les": "1.4",
+    "kennis": [
+      "Netwerktopologieën"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat beschrijft een netwerktopologie?",
+    "opties": [
+      "De fysieke samenstelling van een netwerk: hoe apparaten met elkaar verbonden zijn",
+      "Welke IP-adressen de apparaten gebruiken",
+      "Welke apparaten toegang hebben tot welke andere apparaten",
+      "Hoe snel de verbindingen in het netwerk zijn"
+    ],
+    "uitleg": "De topologie is de basisstructuur van de verbindingen. Adressen staan in de IP-tabel, toegang in de securitymatrix.",
+    "bron": "Reader, §1.4.1"
+  },
+  {
+    "id": "infra-204",
+    "les": "1.4",
+    "kennis": [
+      "Netwerktopologieën"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Waarom moeten de apparaten in een bustopologie fysiek dicht bij elkaar staan?",
+    "opties": [
+      "Hoe langer de bus, hoe groter de kans op signaalverlies",
+      "De bus kan maar acht apparaten aan",
+      "Elk apparaat moet rechtstreeks met elk ander apparaat verbonden zijn",
+      "De bus werkt alleen binnen één serverrack"
+    ],
+    "uitleg": "De lengte van de buskabel is de beperking. Alles met alles verbinden is een mesh.",
+    "bron": "Reader, §1.4.1"
+  },
+  {
+    "id": "infra-205",
+    "les": "1.4",
+    "kennis": [
+      "Netwerktopologieën"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Waar kom je een bustopologie volgens de reader nog tegen?",
+    "opties": [
+      "Bij sensoren, analysesystemen en domotica",
+      "In de datacenters van cloudaanbieders",
+      "Bij draadloze netwerken met access points",
+      "Tussen de routers van internetproviders"
+    ],
+    "uitleg": "Buskabels zijn eenvoudig en worden gebruikt voor sensoren en domotica. Draadloze access points vormen het voorbeeld van een mesh.",
+    "bron": "Reader, §1.4.1"
+  },
+  {
+    "id": "infra-206",
+    "les": "1.4",
+    "kennis": [
+      "Netwerktopologieën"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke topologie wordt veel gebruikt in de industriële automatisering, en waarom?",
+    "opties": [
+      "Ring: goede overdrachtssnelheid, snel herstel van linkbreuken en lage kabelkosten",
+      "Bus: iedereen ziet alle berichten",
+      "Volledige mesh: elk apparaat is met elk ander verbonden",
+      "Ster: alles loopt via één centrale hub"
+    ],
+    "uitleg": "De reader noemt de ring voor de industrie om deze drie redenen.",
+    "bron": "Reader, §1.4.1"
+  },
+  {
+    "id": "infra-207",
+    "les": "1.4",
+    "kennis": [
+      "Netwerktopologieën"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat doet een apparaat in een ringtopologie met een bericht dat niet voor hem bestemd is?",
+    "opties": [
+      "Het stuurt het bericht door naar het volgende apparaat",
+      "Het gooit het bericht weg",
+      "Het stuurt het bericht terug naar de afzender",
+      "Het stuurt het bericht naar de centrale switch"
+    ],
+    "uitleg": "Elk apparaat kijkt of het bericht voor hem is en geeft het anders door. Een centrale switch hoort bij de ster.",
+    "bron": "Reader, §1.4.1"
+  },
+  {
+    "id": "infra-208",
+    "les": "1.4",
+    "kennis": [
+      "Netwerktopologieën"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Waarom zijn er maar weinig netwerken als volledige fysieke mesh gebouwd?",
+    "opties": [
+      "Alle apparaten met elkaar verbinden geeft veel fysieke overhead",
+      "Een mesh valt uit bij één kabelbreuk",
+      "In een mesh ziet iedereen alle berichten",
+      "Een mesh werkt alleen draadloos"
+    ],
+    "uitleg": "De fouttolerantie is hoog, maar de hoeveelheid verbindingen ook. Daarom gebruiken de meeste netwerken een gedeeltelijke mesh.",
+    "bron": "Reader, §1.4.1"
+  },
+  {
+    "id": "infra-209",
+    "les": "1.4",
+    "kennis": [
+      "Netwerktopologieën"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is een gedeeltelijke mesh?",
+    "opties": [
+      "Bepaalde apparaten zijn onderling verbonden, andere hangen via één apparaat aan het netwerk",
+      "Een mesh waarin de helft van de verbindingen draadloos is",
+      "Een ring die dubbel is uitgevoerd",
+      "Een ster met twee centrale switches"
+    ],
+    "uitleg": "Niet alles hangt aan alles: alleen een deel van de apparaten heeft onderlinge verbindingen.",
+    "bron": "Reader, §1.4.1"
+  },
+  {
+    "id": "infra-210",
+    "les": "1.4",
+    "kennis": [
+      "Netwerktopologieën"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In een bustopologie kan elk apparaat tegelijk de bus gebruiken. Wat is daarvan het gevolg?",
+    "opties": [
+      "Er zijn afspraken nodig over wie wanneer de bus mag gebruiken",
+      "Het netwerk heeft geen kabels meer nodig",
+      "Het netwerk blijft werken als de buskabel breekt",
+      "Elk apparaat heeft een eigen router nodig"
+    ],
+    "uitleg": "Iedereen ziet alle berichten en kan tegelijk zenden, dus moet geregeld zijn wie wanneer mag.",
+    "bron": "Reader, §1.4.1"
+  },
+  {
+    "id": "infra-211",
+    "les": "1.4",
+    "kennis": [
+      "Netwerksegmentatie en VLAN"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een netwerk dat begint met 10.100 heeft twee subnetten: 10.100.1.X en 10.100.2.X. In welk subnet zit het apparaat met adres 10.100.2.242?",
+    "opties": [
+      "In het tweede subnet, want het derde getal is 2",
+      "In het eerste subnet, want het adres begint met 10.100",
+      "In beide, want het laatste getal is hoger dan 128",
+      "In geen van beide, want 242 valt buiten het bereik"
+    ],
+    "uitleg": "Het eerste deel van het adres is binnen een subnet voor ieder apparaat gelijk; hier bepaalt het derde getal het subnet.",
+    "bron": "Reader, §1.4.2"
+  },
+  {
+    "id": "infra-212",
+    "les": "1.4",
+    "kennis": [
+      "Netwerksegmentatie en VLAN"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Welk performancevoordeel van een eigen netwerk per afdeling noemt de reader?",
+    "opties": [
+      "Een bericht aan een directe collega hoeft niet het hele bedrijf rond",
+      "Elke afdeling krijgt een snellere internetverbinding",
+      "Er zijn minder IP-adressen nodig",
+      "De afdeling heeft geen switch meer nodig"
+    ],
+    "uitleg": "Verkeer blijft binnen het eigen netwerk. Het andere voordeel is security: een andere afdeling kan niet bij jullie printer of bestanden.",
+    "bron": "Reader, §1.4.2"
+  },
+  {
+    "id": "infra-213",
+    "les": "1.4",
+    "kennis": [
+      "Firewall en DMZ"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Vanaf waar zijn servers in een DMZ te bereiken?",
+    "opties": [
+      "Vanaf het internet en vanuit de organisatie",
+      "Alleen vanaf het internet",
+      "Alleen vanuit de organisatie",
+      "Alleen vanaf andere servers in de DMZ"
+    ],
+    "uitleg": "Beide kanten kunnen bij de server, maar vanaf die server kun je niet door naar andere resources in de organisatie.",
+    "bron": "Reader, §1.4.3"
+  },
+  {
+    "id": "infra-214",
+    "les": "1.4",
+    "kennis": [
+      "Netwerksegmentatie en VLAN"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Welke techniek gebruik je binnen een netwerk om virtuele netwerken van elkaar te onderscheiden op basis van het IP-adres?",
+    "opties": [
+      "Subnetting",
+      "Hardening",
+      "Encapsulation",
+      "Virtualisatie met een hypervisor"
+    ],
+    "uitleg": "Bij subnetting is het eerste deel van het IP-adres voor elk apparaat in een deelnetwerk gelijk; het staat allemaal in de IP-tabel.",
+    "bron": "Reader, §1.4.2"
+  },
+  {
+    "id": "infra-215",
+    "les": "2.1",
+    "kennis": [
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe heet de voorloper van het internet, en wie ontwikkelde hem?",
+    "opties": [
+      "ARPAnet, ontwikkeld door DARPA",
+      "Ethernet, ontwikkeld door IEEE",
+      "OSI-net, ontwikkeld door het W3C",
+      "IMPnet, ontwikkeld door IANA"
+    ],
+    "uitleg": "ARPAnet verbond onderzoeksinstituten in de VS. TCP en IP werden er de standaardprotocollen.",
+    "bron": "Reader, §2.1.1"
+  },
+  {
+    "id": "infra-216",
+    "les": "2.1",
+    "kennis": [
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk apparaat uit het ARPAnet is de voorloper van de huidige router?",
+    "opties": [
+      "De interface message processor (IMP)",
+      "De mail transfer agent (MTA)",
+      "De bladeserver",
+      "De unmanaged switch"
+    ],
+    "uitleg": "Elke netwerklocatie had een IMP; de IMP's communiceerden onderling in een afgesproken taal.",
+    "bron": "Reader, §2.1.1"
+  },
+  {
+    "id": "infra-217",
+    "les": "2.1",
+    "kennis": [
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe verhoudt het OSI-model zich volgens de reader tot het TCP/IP-model?",
+    "opties": [
+      "OSI is uitgebreider en abstracter, en minder gebonden aan communicatie over het internet",
+      "OSI is de opvolger van TCP/IP en vervangt het",
+      "OSI beschrijft alleen de fysieke verbindingen",
+      "OSI heeft minder lagen en is daardoor eenvoudiger"
+    ],
+    "uitleg": "TCP/IP beschrijft hoe computers via het internet communiceren; OSI is algemener. OSI heeft juist meer lagen: zeven tegenover vier.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "infra-218",
+    "les": "2.1",
+    "kennis": [
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe heet de netwerklaag van het OSI-model in het TCP/IP-model?",
+    "opties": [
+      "Internetlaag",
+      "Network Access Layer",
+      "Transportlaag",
+      "Sessielaag"
+    ],
+    "uitleg": "OSI-laag 3 heet in TCP/IP de internetlaag. De Network Access Layer is de datalinklaag (met de fysieke laag).",
+    "bron": "Reader, §2.1.2"
+  },
+  {
+    "id": "infra-219",
+    "les": "2.1",
+    "kennis": [
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke drie taken geeft de reader aan de transportlaag?",
+    "opties": [
+      "Informatie bij de juiste applicatie afleveren, de volgorde bewaken en grote berichten opknippen",
+      "De route bepalen, het IP-adres toevoegen en de TTL verlagen",
+      "Tekst coderen, afbeeldingen coderen en versleutelen",
+      "Bits omzetten in een signaal, de klok gelijkzetten en ruis filteren"
+    ],
+    "uitleg": "De route is van de netwerklaag, coderen van de presentatielaag en het signaal van de fysieke laag.",
+    "bron": "Reader, §2.1.2"
+  },
+  {
+    "id": "infra-220",
+    "les": "2.1",
+    "kennis": [
+      "Encapsulation en PDU's"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In het voorbeeld van de pakketdienst wordt een brief bezorgd in een studentenhuis. Welk gegeven op de brief hoort bij de transportlaag?",
+    "opties": [
+      "De naam van de persoon",
+      "De postcode en het huisnummer",
+      "De inhoud van de brief",
+      "Het vluchtnummer op Schiphol"
+    ],
+    "uitleg": "De transportlaag zorgt dat de juiste persoon (applicatie) de brief krijgt. Postcode en huisnummer zijn het adres van de netwerklaag.",
+    "bron": "Reader, §2.1.3"
+  },
+  {
+    "id": "infra-221",
+    "les": "2.1",
+    "kennis": [
+      "Encapsulation en PDU's"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is decapsulation?",
+    "opties": [
+      "De ontvanger pakt het bericht laag voor laag uit, in omgekeerde volgorde",
+      "De verzender voegt per laag een header toe",
+      "Een router vervangt het IP-adres door een MAC-adres",
+      "De transportlaag knipt een bericht op in segmenten"
+    ],
+    "uitleg": "Bij ontvangen loop je van de fysieke laag naar de applicatielaag en haalt elke laag zijn eigen header weg. Headers toevoegen is encapsulation.",
+    "bron": "Reader, §2.1.3"
+  },
+  {
+    "id": "infra-222",
+    "les": "2.1",
+    "kennis": [
+      "HTTP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke soorten requests noemt de reader bij HTTP?",
+    "opties": [
+      "GET, PUT, DELETE, HEAD en POST",
+      "SEQ, ACK en FLAGS",
+      "RIP, OSPF en EIGRP",
+      "SMTP, POP en IMAP"
+    ],
+    "uitleg": "SEQ en ACK zijn velden van TCP; RIP, OSPF en EIGRP zijn routeringsprotocollen.",
+    "bron": "Reader, §2.1.4"
+  },
+  {
+    "id": "infra-223",
+    "les": "2.1",
+    "kennis": [
+      "HTTP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een HTTP-response begint met de regel 'HTTP/1.1 200 OK'. Wat betekent dat?",
+    "opties": [
+      "Het verzoek is geslaagd",
+      "De pagina is niet gevonden",
+      "De verbinding is versleuteld",
+      "Het antwoord is 200 bytes lang"
+    ],
+    "uitleg": "200 OK is de statuscode voor een geslaagd verzoek. De lengte staat in Content-Length; 404 is 'niet gevonden'.",
+    "bron": "Reader, §2.1.4"
+  },
+  {
+    "id": "infra-224",
+    "les": "2.1",
+    "kennis": [
+      "HTTP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat staat er in de regel 'Host:' van een HTTP-request?",
+    "opties": [
+      "Het www-adres van de server waar het verzoek naartoe gaat",
+      "Het IP-adres van de client",
+      "De naam van de browser",
+      "Het poortnummer van de afzender"
+    ],
+    "uitleg": "Host bevat het adres van de server, bijvoorbeeld www.youtube.com. Om daarvan bij de juiste computer te komen zijn weer andere protocollen nodig.",
+    "bron": "Reader, §2.1.4"
+  },
+  {
+    "id": "infra-225",
+    "les": "2.1",
+    "kennis": [
+      "HTTP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een server antwoordt met 'Content-Type: application/json'. Wat stuurt hij terug?",
+    "opties": [
+      "Een dataverzameling in plaats van een HTML-pagina",
+      "Een versleutelde HTML-pagina",
+      "Een foutmelding dat de pagina niet bestaat",
+      "Een pdf-bestand"
+    ],
+    "uitleg": "application/json is een dataverzameling; een webpagina heeft text/html. Zo weet de browser hoe hij het antwoord moet tonen.",
+    "bron": "Reader, §2.1.4"
+  },
+  {
+    "id": "infra-226",
+    "les": "2.1",
+    "kennis": [
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat doet de sessielaag (OSI-laag 5)?",
+    "opties": [
+      "Verbindingen maken en voorkomen dat twee systemen ongewenst tegelijk met dezelfde bron verbinden",
+      "Bepalen in welke codering tekst wordt verstuurd",
+      "Segmenten nummeren en in volgorde afleveren",
+      "De route van een pakket bepalen"
+    ],
+    "uitleg": "De sessielaag heet ook de communicatielaag. Codering is de presentatielaag, nummeren de transportlaag.",
+    "bron": "Reader, §2.1.6"
+  },
+  {
+    "id": "infra-227",
+    "les": "2.1",
+    "kennis": [
+      "HTTP",
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk verschil tussen HTTP en FTP noemt de reader bij de sessielaag?",
+    "opties": [
+      "HTTP houdt geen toestand van een verbinding bij, FTP houdt zelf een sessie bij",
+      "HTTP gebruikt TCP, FTP gebruikt UDP",
+      "HTTP is versleuteld, FTP niet",
+      "HTTP werkt op laag 7, FTP op laag 4"
+    ],
+    "uitleg": "Internetprotocollen pakken de sessie vaak zelf op: HTTP is toestandsloos, FTP houdt een sessie bij.",
+    "bron": "Reader, §2.1.6"
+  },
+  {
+    "id": "infra-228",
+    "les": "2.1",
+    "kennis": [
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is de TCP/IP Protocol Suite?",
+    "opties": [
+      "De verzameling communicatieprotocollen die je in de lagen van het TCP/IP-model tegenkomt",
+      "De hardware waarop het internet draait",
+      "Het deel van het OSI-model boven de transportlaag",
+      "De organisatie die poortnummers toewijst"
+    ],
+    "uitleg": "De suite (of stack) is de set protocollen. Poortnummers worden toegewezen door IANA.",
+    "bron": "Reader, §2.1.1"
+  },
+  {
+    "id": "infra-229",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waar staat UDP voor, en hoe heet een PDU bij UDP?",
+    "opties": [
+      "User Datagram Protocol; datagram",
+      "Universal Data Protocol; segment",
+      "User Data Packet; pakket",
+      "Unreliable Datagram Protocol; frame"
+    ],
+    "uitleg": "Bij UDP spreek je van datagrammen, bij TCP van segmenten. Pakketten horen bij de netwerklaag, frames bij de datalinklaag.",
+    "bron": "Reader, §2.2.1"
+  },
+  {
+    "id": "infra-230",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een UDP-datagram komt corrupt aan bij de ontvanger. Wat gebeurt er?",
+    "opties": [
+      "Niets: het datagram wordt niet opnieuw gestuurd en de zender weet het niet",
+      "De ontvanger vraagt het datagram opnieuw op met een ACK",
+      "De zender stuurt alles na het laatst bevestigde nummer opnieuw",
+      "De router onderweg herstelt het datagram met de checksum"
+    ],
+    "uitleg": "UDP kan met de checksum zien dat iets corrupt is, maar doet er niets mee. Opnieuw sturen na een gemiste bevestiging is TCP.",
+    "bron": "Reader, §2.2.1"
+  },
+  {
+    "id": "infra-231",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke vier velden heeft de header van een UDP-datagram?",
+    "opties": [
+      "Poort afzender, poort ontvanger, lengte en checksum",
+      "Poort afzender, poort ontvanger, SEQ en ACK",
+      "IP-adres afzender, IP-adres ontvanger, TTL en checksum",
+      "MAC-adres afzender, MAC-adres ontvanger, lengte en CRC"
+    ],
+    "uitleg": "SEQ en ACK zijn van TCP, IP-adressen en TTL van het IP-pakket, MAC-adressen en CRC van het ethernetframe.",
+    "bron": "Reader, §2.2.1, figuur 30"
+  },
+  {
+    "id": "infra-232",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe werkt een checksum, 'extreem kort door de bocht' volgens de reader?",
+    "opties": [
+      "De bits worden als getallen opgeteld; de ontvanger rekent de som na en vergelijkt",
+      "Het bericht wordt twee keer verstuurd en de ontvanger vergelijkt beide",
+      "De ontvanger stuurt het bericht terug en de zender vergelijkt",
+      "Elk bit krijgt een volgnummer dat de ontvanger controleert"
+    ],
+    "uitleg": "De som reist mee. Klopt de eigen berekening van de ontvanger ermee, dan is het bericht hoogstwaarschijnlijk niet gewijzigd.",
+    "bron": "Reader, §2.2.1"
+  },
+  {
+    "id": "infra-233",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Voor welk soort toepassingen past UDP volgens de reader?",
+    "opties": [
+      "Toepassingen waar snelheid belangrijker is dan betrouwbaarheid, of met heel kleine berichten",
+      "Toepassingen die grote bestanden compleet moeten overbrengen",
+      "Toepassingen waarbij de volgorde van de berichten vaststaat",
+      "Toepassingen die versleuteld moeten communiceren"
+    ],
+    "uitleg": "Streaming, games en sensordata. Grote hoeveelheden compleet en in volgorde afleveren is het werk van TCP.",
+    "bron": "Reader, §2.2.1"
+  },
+  {
+    "id": "infra-234",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat doet TCP met een grote hoeveelheid data uit de applicatielagen?",
+    "opties": [
+      "Opdelen in segmenten met een volgnummer en zorgen dat ze compleet en in volgorde aankomen",
+      "In één datagram versturen zonder bevestiging",
+      "Opdelen in frames met een MAC-adres",
+      "Versleutelen en comprimeren voordat het verstuurd wordt"
+    ],
+    "uitleg": "Segmenteren en nummeren maakt TCP betrouwbaar. Eén datagram zonder bevestiging is UDP.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "infra-235",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "A stuurt aan B: SEQ = 21, LENGTH = 14, ACK = 11. Alles komt aan. Welk volgnummer en welke bevestiging heeft het volgende bericht van B?",
+    "opties": [
+      "SEQ = 11, ACK = 35",
+      "SEQ = 21, ACK = 35",
+      "SEQ = 11, ACK = 14",
+      "SEQ = 35, ACK = 11"
+    ],
+    "uitleg": "A verwacht van B nummer 11 (de ACK van A). B bevestigt met het volgnummer van A plus de lengte: 21 + 14 = 35.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "infra-236",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe bepaalt een TCP-zender het volgnummer van zijn volgende bericht?",
+    "opties": [
+      "Het vorige volgnummer plus de lengte van het vorige bericht",
+      "Het vorige volgnummer plus één",
+      "Het ACK-nummer dat hij zelf als laatste verstuurde",
+      "Het poortnummer van de ontvanger plus de lengte"
+    ],
+    "uitleg": "SEQ 1 met lengte 20 wordt gevolgd door SEQ 21. Daarom verwacht de ontvanger ook precies dat nummer in zijn ACK.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "infra-237",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een TCP-ontvanger krijgt een bericht dat hij al eerder had ontvangen. Wat weet hij dan?",
+    "opties": [
+      "Dat zijn bevestiging niet is aangekomen en nog een keer verstuurd moet worden",
+      "Dat de verbinding verbroken is",
+      "Dat de zender een nieuw volgnummer is begonnen",
+      "Dat het bericht onderweg gewijzigd is"
+    ],
+    "uitleg": "De zender stuurt opnieuw zolang hij geen bevestiging heeft. Krijgt de ontvanger iets dubbel, dan is zijn ACK kennelijk verloren gegaan.",
+    "bron": "Reader, §2.2.2"
+  },
+  {
+    "id": "infra-238",
+    "les": "2.2",
+    "kennis": [
+      "Poorten"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Tussen welke waarden ligt een poortnummer?",
+    "opties": [
+      "0 en 65535",
+      "0 en 255",
+      "1 en 1024",
+      "0 en 4.294.967.295"
+    ],
+    "uitleg": "Een poort is een nummer van 0 tot en met 65535. 0–255 is het bereik van één getal in een IPv4-adres.",
+    "bron": "Reader, §2.2.3"
+  },
+  {
+    "id": "infra-239",
+    "les": "2.2",
+    "kennis": [
+      "Poorten"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In welke drie deelbereiken zijn de poortnummers verdeeld?",
+    "opties": [
+      "Bekende, geregistreerde en dynamische (particuliere) poorten",
+      "Klasse A-, klasse B- en klasse C-poorten",
+      "TCP-, UDP- en IP-poorten",
+      "Publieke, private en hybride poorten"
+    ],
+    "uitleg": "Klassen A, B en C zijn een indeling van IP-adressen; public, private en hybrid zijn cloudmodellen.",
+    "bron": "Reader, §2.2.3"
+  },
+  {
+    "id": "infra-240",
+    "les": "2.2",
+    "kennis": [
+      "Poorten"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat beheert de IANA?",
+    "opties": [
+      "De toewijzing van poortnummers, de regionale toewijzing van IP-adressen en de DNS-hoofdzones",
+      "De standaard voor ethernet (802.3)",
+      "De afspraken over het HTTP-protocol",
+      "De MAC-adressen van alle fabrikanten"
+    ],
+    "uitleg": "IANA = Internet Assigned Numbers Authority. Ethernet is een standaard van IEEE.",
+    "bron": "Reader, §2.2.3"
+  },
+  {
+    "id": "infra-241",
+    "les": "2.2",
+    "kennis": [
+      "Poorten"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Waarom is Telnet (poort 23) minder geschikt dan SSH (poort 22) om een apparaat op afstand te beheren?",
+    "opties": [
+      "Telnet verstuurt tekst niet-versleuteld",
+      "Telnet werkt alleen binnen het eigen netwerk",
+      "Telnet gebruikt UDP en is dus onbetrouwbaar",
+      "Telnet kan alleen bestanden overdragen"
+    ],
+    "uitleg": "De tabel noemt Telnet voor niet-versleutelde tekstberichten en SSH voor beveiligde verificatie.",
+    "bron": "Reader, §2.2.3, tabel 3"
+  },
+  {
+    "id": "infra-242",
+    "les": "2.2",
+    "kennis": [
+      "Poorten"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "FTP gebruikt twee poorten. Welke, en waarvoor?",
+    "opties": [
+      "20 voor gegevensoverdracht en 21 voor opdrachtbeheer",
+      "21 voor gegevensoverdracht en 22 voor inloggen",
+      "80 voor downloaden en 443 voor uploaden",
+      "25 voor versturen en 110 voor ophalen"
+    ],
+    "uitleg": "Poort 22 is SSH; 25 en 110 zijn de mailprotocollen SMTP en POP.",
+    "bron": "Reader, §2.2.3, tabel 3"
+  },
+  {
+    "id": "infra-243",
+    "les": "2.2",
+    "kennis": [
+      "Poorten"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Een beheerder wil netwerkapparaten uitlezen en beheren met SNMP. Welke poort moet de firewall daarvoor doorlaten?",
+    "opties": [
+      "161",
+      "143",
+      "119",
+      "194"
+    ],
+    "uitleg": "161 is het Simple Network Management Protocol. 143 is IMAP, 119 NNTP en 194 IRC.",
+    "bron": "Reader, §2.2.3, tabel 3"
+  },
+  {
+    "id": "infra-244",
+    "les": "2.2",
+    "kennis": [
+      "Poorten"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Welke poort hoort bij IMAP, het protocol voor het beheer van digitale mail?",
+    "opties": [
+      "143",
+      "110",
+      "25",
+      "123"
+    ],
+    "uitleg": "IMAP gebruikt 143. 110 is POP, 25 is SMTP en 123 is NTP.",
+    "bron": "Reader, §2.2.3, tabel 3"
+  },
+  {
+    "id": "infra-245",
+    "les": "2.2",
+    "kennis": [
+      "TCP en UDP",
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waar gaat de transportlaag van uit als hij een bericht bij de juiste applicatie moet afleveren?",
+    "opties": [
+      "Dat de netwerklaag het pakket al bij de juiste computer heeft gebracht",
+      "Dat de applicatie het bericht zelf nummert",
+      "Dat de datalinklaag de poortnummers controleert",
+      "Dat de fysieke laag het bericht versleutelt"
+    ],
+    "uitleg": "Elke laag bouwt op de laag eronder: de netwerklaag regelt de juiste computer, de transportlaag met poorten de juiste applicatie.",
+    "bron": "Reader, §2.2.1"
+  },
+  {
+    "id": "infra-246",
+    "les": "2.3",
+    "kennis": [
+      "Binaire en hexadecimale getallen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke decimale waarde heeft het binaire getal 00110011?",
+    "opties": [
+      "51",
+      "33",
+      "99",
+      "102"
+    ],
+    "uitleg": "32 + 16 + 2 + 1 = 51.",
+    "bron": "Reader, §2.3.1"
+  },
+  {
+    "id": "infra-247",
+    "les": "2.3",
+    "kennis": [
+      "Binaire en hexadecimale getallen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is de hoogste waarde die je in één byte kunt opslaan, en hoe ziet die er binair uit?",
+    "opties": [
+      "255: acht enen",
+      "256: een één met acht nullen",
+      "128: een één met zeven nullen",
+      "127: een nul met zeven enen"
+    ],
+    "uitleg": "11111111 = 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255. Een byte kent 256 waarden, van 0 tot en met 255.",
+    "bron": "Reader, §2.3.1"
+  },
+  {
+    "id": "infra-248",
+    "les": "2.3",
+    "kennis": [
+      "Binaire en hexadecimale getallen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke decimale waarde heeft het hexadecimale getal 3A?",
+    "opties": [
+      "58",
+      "310",
+      "13",
+      "42"
+    ],
+    "uitleg": "3 × 16 + 10 × 1 = 48 + 10 = 58.",
+    "bron": "Reader, §2.3.2"
+  },
+  {
+    "id": "infra-249",
+    "les": "2.3",
+    "kennis": [
+      "Binaire en hexadecimale getallen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom staat er vaak 0x voor een hexadecimaal getal, zoals in 0x58?",
+    "opties": [
+      "Anders is niet te zien of 58 decimaal of hexadecimaal bedoeld is",
+      "De 0 geeft aan dat het getal positief is",
+      "De x is het scheidingsteken tussen twee nibbles",
+      "Zonder 0x kan een computer het getal niet opslaan"
+    ],
+    "uitleg": "58 kan decimaal 58 zijn of hexadecimaal 58 (= 88). De notatie 0x neemt die twijfel weg.",
+    "bron": "Reader, §2.3.3"
+  },
+  {
+    "id": "infra-250",
+    "les": "2.3",
+    "kennis": [
+      "Binaire en hexadecimale getallen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Je zet een lang binair getal om naar hexadecimaal. Hoe verdeel je de bits?",
+    "opties": [
+      "In groepjes van vier, te beginnen vanaf rechts",
+      "In groepjes van vier, te beginnen vanaf links",
+      "In groepjes van acht, te beginnen vanaf rechts",
+      "In groepjes van twee, te beginnen vanaf links"
+    ],
+    "uitleg": "Eén hexadecimaal cijfer is precies vier bits. Je begint rechts, zodat een onvolledig groepje links komt en met nullen aangevuld kan worden.",
+    "bron": "Reader, §2.3.3"
+  },
+  {
+    "id": "infra-251",
+    "les": "2.3",
+    "kennis": [
+      "Binaire en hexadecimale getallen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke binaire waarde hoort bij het hexadecimale cijfer C?",
+    "opties": [
+      "1100",
+      "1010",
+      "1011",
+      "1110"
+    ],
+    "uitleg": "C = 12 = 8 + 4 = 1100. 1010 is A, 1011 is B en 1110 is E.",
+    "bron": "Reader, §2.3.3, tabel 4"
+  },
+  {
+    "id": "infra-252",
+    "les": "2.3",
+    "kennis": [
+      "Binaire en hexadecimale getallen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe verhouden bit, nibble en byte zich tot elkaar?",
+    "opties": [
+      "Een nibble is 4 bits, een byte is 8 bits, dus 2 nibbles",
+      "Een nibble is 2 bits, een byte is 4 bits",
+      "Een nibble is 8 bits, een byte is 16 bits",
+      "Een byte is 4 bits, een nibble is 8 bits"
+    ],
+    "uitleg": "Twee nibbles vormen een byte; de reader noemt 'byte' een soort afkorting van 'by-eight'.",
+    "bron": "Reader, §2.3.1"
+  },
+  {
+    "id": "infra-253",
+    "les": "2.3",
+    "kennis": [
+      "Binaire en hexadecimale getallen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke afspraak geldt sinds 1998 voor stappen van 1024 bytes?",
+    "opties": [
+      "Ze heten kibibyte, mebibyte, gibibyte en tebibyte",
+      "Ze heten kilobyte, megabyte, gigabyte en terabyte",
+      "Ze worden niet meer gebruikt",
+      "Ze gelden alleen nog voor werkgeheugen"
+    ],
+    "uitleg": "1 KiB = 1024 bytes, 1 kB = 1000 bytes. De stap van 1024 komt van 2 tot de macht 10.",
+    "bron": "Reader, §2.3.1"
+  },
+  {
+    "id": "infra-254",
+    "les": "2.3",
+    "kennis": [
+      "IPv4-adressen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoeveel unieke adressen biedt de 32-bits adresruimte van IPv4 ongeveer, en is dat genoeg?",
+    "opties": [
+      "Ruim 4 miljard; niet genoeg om elk apparaat op het internet een uniek adres te geven",
+      "Ruim 16 miljoen; genoeg voor alle organisaties",
+      "Ruim 65 duizend; alleen genoeg voor één netwerk",
+      "Ruim 4 biljoen; meer dan ooit nodig zal zijn"
+    ],
+    "uitleg": "2 tot de macht 32 is ongeveer 4,3 miljard, en een groot deel is ook nog gereserveerd. Daarom is IPv6 ontwikkeld.",
+    "bron": "Reader, §2.3.1 (Adressering)"
+  },
+  {
+    "id": "infra-255",
+    "les": "2.3",
+    "kennis": [
+      "IPv6"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke organisatie ontwierp IPv6, en met welk doel?",
+    "opties": [
+      "De IETF, om de uitputting van IPv4-adressen aan te pakken",
+      "De IANA, om poortnummers uit te breiden",
+      "De IEEE, om ethernet sneller te maken",
+      "Het W3C, om HTTP veiliger te maken"
+    ],
+    "uitleg": "De Internet Engineering Task Force ontwierp IPv6 als beoogde vervanger van IPv4.",
+    "bron": "Reader, §2.3.2 (IPv6)"
+  },
+  {
+    "id": "infra-256",
+    "les": "2.3",
+    "kennis": [
+      "IPv6"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe noemt de reader één groep van vier hexadecimale cijfers in een IPv6-adres?",
+    "opties": [
+      "Hexadectet",
+      "Nibble",
+      "Octet",
+      "Segment"
+    ],
+    "uitleg": "Een IPv6-adres heeft acht hexadectetten, gescheiden door dubbele punten. Een nibble is vier bits, dus één hexadecimaal cijfer.",
+    "bron": "Reader, §2.3.2 (IPv6)"
+  },
+  {
+    "id": "infra-257",
+    "les": "2.3",
+    "kennis": [
+      "IPv6"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waardoor is de overgang van IPv4 naar IPv6 volgens de reader vertraagd?",
+    "opties": [
+      "De twee versies zijn niet ontworpen om naast elkaar gebruikt te worden",
+      "IPv6-adressen zijn te lang voor routers",
+      "IPv6 is pas in 2023 als standaard erkend",
+      "IPv6 kent geen privéadressen"
+    ],
+    "uitleg": "Omdat ze niet op samenwerking zijn ontworpen, kost overstappen moeite. IPv6 werd in juli 2017 als internetstandaard erkend.",
+    "bron": "Reader, §2.3.2 (IPv6)"
+  },
+  {
+    "id": "infra-258",
+    "les": "2.3",
+    "kennis": [
+      "IPv4-adressen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk gegeven staat NIET in de header van een IP-pakket?",
+    "opties": [
+      "Het poortnummer van de ontvangende applicatie",
+      "Het IP-adres van de afzender",
+      "De versie van het protocol (4 of 6)",
+      "De TTL"
+    ],
+    "uitleg": "Poortnummers horen bij de transportlaag en zitten dus in de header van het segment of datagram, binnen het IP-pakket.",
+    "bron": "Reader, §2.3.3 (Structuur IP-pakket)"
+  },
+  {
+    "id": "infra-259",
+    "les": "2.3",
+    "kennis": [
+      "IPv4-adressen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een IP-pakket vertrekt met een TTL van 7 en is langs drie apparaten gekomen. Wat is de TTL nu?",
+    "opties": [
+      "4",
+      "7",
+      "3",
+      "10"
+    ],
+    "uitleg": "Elk apparaat trekt er 1 af: 7 − 3 = 4. Bij 0 wordt het pakket niet meer doorgestuurd.",
+    "bron": "Reader, §2.3.3 (Structuur IP-pakket)"
+  },
+  {
+    "id": "infra-260",
+    "les": "2.3",
+    "kennis": [
+      "IPv4-adressen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk probleem voorkomt de TTL in een IP-pakket?",
+    "opties": [
+      "Dat een onbezorgbaar pakket oneindig wordt doorgestuurd, bijvoorbeeld in een cirkel",
+      "Dat een pakket onderweg ongemerkt gewijzigd wordt",
+      "Dat pakketten in de verkeerde volgorde aankomen",
+      "Dat een pakket bij de verkeerde applicatie terechtkomt"
+    ],
+    "uitleg": "De TTL begrenst het aantal punten dat een pakket mag passeren. Ongemerkt wijzigen wordt tegengegaan met de checksum.",
+    "bron": "Reader, §2.3.3 (Structuur IP-pakket)"
+  },
+  {
+    "id": "infra-261",
+    "les": "2.4",
+    "kennis": [
+      "Routering"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe noemt de reader een verbindingsgeoriënteerde routering ook wel?",
+    "opties": [
+      "Een virtueel circuit",
+      "Een datagram-routering",
+      "Een default-route",
+      "Een broadcast"
+    ],
+    "uitleg": "Bij een virtueel circuit volgen alle pakketten dezelfde vaste route. Datagram-routering is de verbindingsloze variant.",
+    "bron": "Reader, §2.4.1"
+  },
+  {
+    "id": "infra-262",
+    "les": "2.4",
+    "kennis": [
+      "Routering"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is het grote nadeel van een verbindingsgeoriënteerde routering?",
+    "opties": [
+      "Valt een onderdeel van de route weg, dan is de hele verbinding weg",
+      "Pakketten komen in willekeurige volgorde aan",
+      "Elke router moet voor elk pakket opnieuw een route berekenen",
+      "Er raken meer pakketten verloren dan bij een verbindingsloze routering"
+    ],
+    "uitleg": "Een circuit kan niet om een breuk of plotselinge drukte heen. Volgorde en verlies zijn juist geen probleem.",
+    "bron": "Reader, §2.4.1"
+  },
+  {
+    "id": "infra-263",
+    "les": "2.4",
+    "kennis": [
+      "Routering"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Voor welk soort verbinding is een virtueel circuit volgens de reader vooral geschikt?",
+    "opties": [
+      "Een zeer betrouwbare verbinding of één die volledig voor één sessie beschikbaar is, zoals een telefoongesprek over een landlijn",
+      "Het open internet",
+      "Mobiele telefonie",
+      "Een netwerk waarin aankomen belangrijker is dan snelheid"
+    ],
+    "uitleg": "De andere drie zijn precies de voorbeelden die de reader bij verbindingsloze routering noemt.",
+    "bron": "Reader, §2.4.1"
+  },
+  {
+    "id": "infra-264",
+    "les": "2.4",
+    "kennis": [
+      "Routering"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk nadeel heeft verbindingsloze routering?",
+    "opties": [
+      "De uitvoering is complexer en datagrammen komen niet per se in de juiste volgorde aan",
+      "Een kabelbreuk betekent het einde van de verbinding",
+      "Er kan geen rekening gehouden worden met drukte",
+      "Alle pakketten moeten dezelfde route volgen"
+    ],
+    "uitleg": "Het algoritme moet informatie over drukte en breuken verwerken, en het eindpunt moet slim omgaan met wat binnenkomt.",
+    "bron": "Reader, §2.4.2"
+  },
+  {
+    "id": "infra-265",
+    "les": "2.4",
+    "kennis": [
+      "Routering"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom houdt een router geen lijst bij van alle afzonderlijke IP-adressen op het internet?",
+    "opties": [
+      "Dat zijn er te veel en ze kunnen wijzigen; daarom legt hij groepen van adressen vast",
+      "Een router mag alleen MAC-adressen opslaan",
+      "IP-adressen staan alleen in de transportlaag",
+      "De routeringstabel kan maar vier regels bevatten"
+    ],
+    "uitleg": "De tabel werkt met groepen: 'lijkt een adres op …, dan naar punt …'. Die groepen zijn netwerkadressen met een subnetmasker.",
+    "bron": "Reader, §2.4.3"
+  },
+  {
+    "id": "infra-266",
+    "les": "2.4",
+    "kennis": [
+      "Routering"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een doeladres past bij twee regels in de routeringstabel. Welke regel gebruikt de router?",
+    "opties": [
+      "De meest precieze regel: die met de meeste 1-bits in het subnetmasker",
+      "De regel die het eerst in de tabel staat",
+      "De regel met de uitgang met het laagste nummer",
+      "De default-regel"
+    ],
+    "uitleg": "Hoe meer 1-bits in het masker, hoe kleiner en dus preciezer het netwerk. De default-uitgang is er alleen als geen enkele regel past.",
+    "bron": "Reader, §2.4.6"
+  },
+  {
+    "id": "infra-267",
+    "les": "2.4",
+    "kennis": [
+      "Routering",
+      "Subnetten en CIDR"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een pakket voor 128.75.43.197 wordt vergeleken met de regel 128.75.43.0, subnetmasker 255.255.255.128. Is er een match?",
+    "opties": [
+      "Nee: het 25e bit van het doeladres is 1 en dat van het netwerkadres 0",
+      "Ja: de eerste drie getallen zijn gelijk",
+      "Ja: 197 is kleiner dan 255",
+      "Nee: het subnetmasker eindigt niet op 0"
+    ],
+    "uitleg": "Het masker heeft 25 enen, dus ook het eerste bit van het laatste getal telt mee. 197 begint binair met een 1, 0 met een 0. Het pakket past wel bij 128.75.43.128 met hetzelfde masker.",
+    "bron": "Reader, §2.4.6"
+  },
+  {
+    "id": "infra-268",
+    "les": "2.4",
+    "kennis": [
+      "IP-adresklassen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Met welk bit begint een adres uit een klasse A-netwerk, en hoeveel van die netwerken zijn er?",
+    "opties": [
+      "Met een 0; er zijn 128 netwerken",
+      "Met een 1; er zijn 256 netwerken",
+      "Met 10; er zijn 16.384 netwerken",
+      "Met 110; er zijn ruim 2 miljoen netwerken"
+    ],
+    "uitleg": "Het linker bit is 0, de volgende zeven bits geven 2 tot de macht 7 = 128 netwerken. 10 is klasse B, 110 klasse C.",
+    "bron": "Reader, §2.4.4"
+  },
+  {
+    "id": "infra-269",
+    "les": "2.4",
+    "kennis": [
+      "IP-adresklassen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een IP-adres begint binair met 10. Tot welke klasse hoort het, en in welk bereik ligt het eerste getal?",
+    "opties": [
+      "Klasse B, 128 tot en met 191",
+      "Klasse A, 0 tot en met 127",
+      "Klasse C, 192 tot en met 223",
+      "Klasse D, 224 tot en met 239"
+    ],
+    "uitleg": "10000000 = 128 en 10111111 = 191.",
+    "bron": "Reader, §2.4.4"
+  },
+  {
+    "id": "infra-270",
+    "les": "2.4",
+    "kennis": [
+      "IP-adresklassen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoeveel bits zijn er in een klasse C-netwerk voor de hosts, en hoeveel hosts kun je daarmee een adres geven?",
+    "opties": [
+      "8 bits; 254 hosts",
+      "8 bits; 256 hosts",
+      "16 bits; 65.534 hosts",
+      "24 bits; ruim 16 miljoen hosts"
+    ],
+    "uitleg": "8 bits geven 256 adressen, maar adres 0 (het netwerk) en 255 (iedereen in het netwerk) gebruik je niet voor hosts.",
+    "bron": "Reader, §2.4.4"
+  },
+  {
+    "id": "infra-271",
+    "les": "2.4",
+    "kennis": [
+      "IP-adresklassen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarvoor zijn de klassen D en E bedoeld?",
+    "opties": [
+      "D voor multicasting, E voor onderzoek",
+      "D voor privénetwerken, E voor loopback",
+      "D voor IPv6, E voor broadcast",
+      "D voor datacenters, E voor enterprise netwerken"
+    ],
+    "uitleg": "Klasse D bevat adressen voor een groep apparaten (multicast); klasse E is voor onderzoek en mag niet op openbare netwerken gebruikt worden.",
+    "bron": "Reader, §2.4.4"
+  },
+  {
+    "id": "infra-272",
+    "les": "2.4",
+    "kennis": [
+      "IP-adresklassen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat zegt de reader over adressen die beginnen met 169.254?",
+    "opties": [
+      "Ze zijn voor intern gebruik in het netwerk; routers sturen ze niet door naar buiten",
+      "Ze verwijzen naar het apparaat zelf (loopback)",
+      "Ze zijn gereserveerd voor multicasting",
+      "Ze zijn het broadcastadres van een klasse B-netwerk"
+    ],
+    "uitleg": "Loopback is 127.x.x.x; 169.254 blijft binnen het eigen netwerk.",
+    "bron": "Reader, §2.4.4"
+  },
+  {
+    "id": "infra-273",
+    "les": "2.4",
+    "kennis": [
+      "IP-adresklassen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk van deze adressen ligt NIET in een bereik voor particuliere netwerken?",
+    "opties": [
+      "172.32.0.1",
+      "172.16.0.1",
+      "10.200.3.4",
+      "192.168.255.1"
+    ],
+    "uitleg": "Het privébereik van 172 loopt van 172.16.0.0 tot en met 172.31.255.255. 172.32.0.1 valt daar net buiten.",
+    "bron": "Reader, §2.4.4, tabel 6"
+  },
+  {
+    "id": "infra-274",
+    "les": "2.4",
+    "kennis": [
+      "IP-adresklassen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Apple heeft rechten op IP-adressen die beginnen met 17. Wat voor registratie is dat?",
+    "opties": [
+      "Een klasse A-registratie",
+      "Een klasse B-registratie",
+      "Een klasse C-registratie",
+      "Een privébereik"
+    ],
+    "uitleg": "17 ligt tussen 0 en 127, dus klasse A: 8 bits netwerk en 24 bits voor de hosts.",
+    "bron": "Reader, §2.4.4"
+  },
+  {
+    "id": "infra-275",
+    "les": "2.4",
+    "kennis": [
+      "IP-adresklassen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom was de eerste indeling van IP-adressen, met 8 bits voor het netwerk en 24 voor de hosts, niet houdbaar?",
+    "opties": [
+      "Er waren maar 256 netwerken mogelijk, elk met veel meer adressen dan een organisatie nodig heeft",
+      "Er waren te weinig adressen per netwerk",
+      "Routers konden geen 24 bits vergelijken",
+      "De adressen waren niet uniek"
+    ],
+    "uitleg": "Ruim 16 miljoen adressen per netwerk is verspilling, en 256 netwerken is te weinig. De klassen waren de oplossing.",
+    "bron": "Reader, §2.4.4"
+  },
+  {
+    "id": "infra-276",
+    "les": "2.4",
+    "kennis": [
+      "Subnetten en CIDR"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Je legt de grens in een IP-adres na 27 bits. Hoeveel hostbits houd je over en hoeveel adressen levert dat op?",
+    "opties": [
+      "5 bits, dus 32 adressen",
+      "5 bits, dus 10 adressen",
+      "27 bits, dus 254 adressen",
+      "8 bits, dus 256 adressen"
+    ],
+    "uitleg": "32 − 27 = 5 hostbits en 2 tot de macht 5 = 32. Daar gaan het netwerk- en het broadcastadres nog af.",
+    "bron": "Reader, §2.4.5"
+  },
+  {
+    "id": "infra-277",
+    "les": "2.4",
+    "kennis": [
+      "Subnetten en CIDR"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat betekent een 1 in een subnetmasker?",
+    "opties": [
+      "Neem op deze plek de waarde van het IP-adres over: dit bit hoort bij het netwerkdeel",
+      "Dit bit hoort bij het hostdeel",
+      "Dit bit moet in het IP-adres ook een 1 zijn",
+      "Dit bit wordt bij het routeren overgeslagen"
+    ],
+    "uitleg": "255.255.255.0 is 24 enen en 8 nullen: neem de eerste 24 bits over. Wat daarin gelijk is, zit in hetzelfde netwerk.",
+    "bron": "Reader, §2.4.5"
+  },
+  {
+    "id": "infra-278",
+    "les": "2.4",
+    "kennis": [
+      "Subnetten en CIDR"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waar staat de afkorting CIDR voor?",
+    "opties": [
+      "Classless Inter Domain Routing",
+      "Classful Internet Domain Registry",
+      "Central IP Distribution Routing",
+      "Common Internet Data Range"
+    ],
+    "uitleg": "'Classless': met de /-notatie leg je de grens zelf, los van de klassen A, B en C.",
+    "bron": "Reader, §2.4.5"
+  },
+  {
+    "id": "infra-279",
+    "les": "2.4",
+    "kennis": [
+      "Subnetten en CIDR"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Hoe herken je het netwerkadres en het broadcastadres van een subnet aan de hostbits?",
+    "opties": [
+      "Netwerkadres: alle hostbits 0. Broadcastadres: alle hostbits 1",
+      "Netwerkadres: alle hostbits 1. Broadcastadres: alle hostbits 0",
+      "Netwerkadres: eerste hostbit 1. Broadcastadres: laatste hostbit 1",
+      "Beide hebben alle hostbits op 0; ze verschillen in het netwerkdeel"
+    ],
+    "uitleg": "Daarom heb je altijd twee adressen minder te verdelen dan het aantal dat de hostbits opleveren.",
+    "bron": "Reader, §2.4.7"
+  },
+  {
+    "id": "infra-280",
+    "les": "2.4",
+    "kennis": [
+      "Routering"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Naast het koppelen van netwerken en het kiezen van de route noemt de reader nog een taak van de router. Welke?",
+    "opties": [
+      "Bepalen welke apparaten prioriteit krijgen boven andere",
+      "MAC-adressen toewijzen aan apparaten",
+      "Segmenten in de juiste volgorde zetten",
+      "Bits omzetten in een fysiek signaal"
+    ],
+    "uitleg": "De router regelt het verkeer en geeft apparaten voorrang. Segmenten ordenen is van de transportlaag.",
+    "bron": "Reader, §2.4.3"
+  },
+  {
+    "id": "infra-281",
+    "les": "3.1",
+    "kennis": [
+      "Ethernet"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Onder welke code is de ethernetstandaard vastgelegd?",
+    "opties": [
+      "IEEE 802.3",
+      "ISO 8859-1",
+      "SHA-512",
+      "RFC 1983"
+    ],
+    "uitleg": "IEEE staat voor Institute of Electrical and Electronics Engineers. ISO 8859-1 is een tekstcodering, SHA-512 een hash.",
+    "bron": "Reader, §3.1.1"
+  },
+  {
+    "id": "infra-282",
+    "les": "3.1",
+    "kennis": [
+      "Ethernet"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe weet de ontvanger van een ethernetframe dat de preamble voorbij is en de inhoud begint?",
+    "opties": [
+      "Hij ontvangt twee enen achter elkaar: de Start Frame Delimiter",
+      "Hij ontvangt het MAC-adres van de afzender",
+      "Hij telt 1500 bytes af",
+      "Hij ontvangt de CRC"
+    ],
+    "uitleg": "De preamble wisselt 1 en 0 af; de SFD wijkt daarvan af met twee enen.",
+    "bron": "Reader, §3.1.3"
+  },
+  {
+    "id": "infra-283",
+    "les": "3.1",
+    "kennis": [
+      "Ethernet"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is volgens de reader de maximale lengte die het lengteveld bij standaard ethernet aangeeft?",
+    "opties": [
+      "1500 bytes",
+      "56 bits",
+      "255 bytes",
+      "65.535 bytes"
+    ],
+    "uitleg": "56 bits is de lengte van de preamble; 65.535 is het hoogste poortnummer.",
+    "bron": "Reader, §3.1.5"
+  },
+  {
+    "id": "infra-284",
+    "les": "3.1",
+    "kennis": [
+      "Ethernet"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Over welke delen van een ethernetframe wordt de CRC berekend?",
+    "opties": [
+      "De MAC-adressen, de lengte en de data",
+      "Alleen de data",
+      "De preamble en de SFD",
+      "Alleen de IP-adressen en poortnummers"
+    ],
+    "uitleg": "De ontvanger berekent dezelfde hashwaarde over dezelfde velden en vergelijkt die met de meegestuurde waarde.",
+    "bron": "Reader, §3.1.7"
+  },
+  {
+    "id": "infra-285",
+    "les": "3.1",
+    "kennis": [
+      "Ethernet"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarvoor dient de trailer van een frame, en wat zit erin?",
+    "opties": [
+      "Hij maakt het einde van het bericht duidelijk en bevat de CRC en de afsluiting",
+      "Hij bevat de MAC-adressen van afzender en ontvanger",
+      "Hij zet de klok van de ontvanger gelijk",
+      "Hij bevat het IP-adres van de volgende router"
+    ],
+    "uitleg": "De header (met de MAC-adressen) staat vooraan, de trailer met CRC en afsluiting achteraan. De klok gelijkzetten doet de preamble.",
+    "bron": "Reader, §3.1 en §3.1.8"
+  },
+  {
+    "id": "infra-286",
+    "les": "3.1",
+    "kennis": [
+      "Ethernet"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke volgorde hebben de onderdelen van een ethernetframe?",
+    "opties": [
+      "Preamble, SFD, MAC-adressen, lengte, data, CRC",
+      "SFD, preamble, lengte, MAC-adressen, data, CRC",
+      "MAC-adressen, preamble, SFD, data, lengte, CRC",
+      "Preamble, MAC-adressen, SFD, CRC, lengte, data"
+    ],
+    "uitleg": "Eerst de inleiding en het startsein, dan de adressen en de lengte, dan de inhoud en als laatste de controle.",
+    "bron": "Reader, §3.1.1, figuur 38"
+  },
+  {
+    "id": "infra-287",
+    "les": "3.1",
+    "kennis": [
+      "MAC-adres"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke andere namen noemt de reader voor het MAC-adres?",
+    "opties": [
+      "Ingebrand adres, ethernethardwareadres of fysiek adres",
+      "Logisch adres of hostadres",
+      "Poortadres of socketadres",
+      "Broadcastadres of netwerkadres"
+    ],
+    "uitleg": "Het MAC-adres zit vast aan de hardware. Het logische adres is het IP-adres.",
+    "bron": "Reader, §3.1.4"
+  },
+  {
+    "id": "infra-288",
+    "les": "3.1",
+    "kennis": [
+      "MAC-adres"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wanneer krijgt een apparaat met netwerkondersteuning zijn MAC-adres?",
+    "opties": [
+      "Op het moment van productie",
+      "Bij de eerste verbinding met een switch",
+      "Van de DHCP-server in het netwerk",
+      "Bij het installeren van het besturingssysteem"
+    ],
+    "uitleg": "De fabrikant wijst het toe; de eerste drie paren zijn de OUI van die fabrikant. Een DHCP-server deelt IP-adressen uit.",
+    "bron": "Reader, §3.1.4"
+  },
+  {
+    "id": "infra-289",
+    "les": "3.1",
+    "kennis": [
+      "MAC-adres"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom staat in een ethernetframe ook het MAC-adres van de verzender?",
+    "opties": [
+      "Zodat de ontvanger een bericht terug kan sturen",
+      "Zodat de router de route kan bepalen",
+      "Zodat de CRC berekend kan worden",
+      "Zodat de ontvanger de snelheid van het signaal kent"
+    ],
+    "uitleg": "Dezelfde reden als bij het IP-adres en de poort van de afzender: zonder afzender geen antwoord.",
+    "bron": "Reader, §3.1.4"
+  },
+  {
+    "id": "infra-290",
+    "les": "3.1",
+    "kennis": [
+      "Switch"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat gebeurt er als twee apparaten op één gedeelde kabel tegelijk zenden?",
+    "opties": [
+      "De signalen botsen en gaan verloren",
+      "De kabel stuurt beide signalen na elkaar door",
+      "Het apparaat met het laagste MAC-adres krijgt voorrang",
+      "Beide signalen komen aan, maar met vertraging"
+    ],
+    "uitleg": "Een botsing levert altijd een verloren of vernietigd signaal op. Daarom splits je het netwerk op met een switch.",
+    "bron": "Reader, §3.1.9"
+  },
+  {
+    "id": "infra-291",
+    "les": "3.1",
+    "kennis": [
+      "Switch"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een apparaat op poort 12 van een switch stuurt een frame met als afzender 7845C4B89CA4. Wat doet de switch met die informatie?",
+    "opties": [
+      "Hij onthoudt dat frames voor dat MAC-adres voortaan naar poort 12 moeten",
+      "Hij stuurt het MAC-adres door naar de router",
+      "Hij wijst het apparaat een IP-adres toe",
+      "Hij blokkeert poort 12 voor andere apparaten"
+    ],
+    "uitleg": "Een switch leert zelf welk apparaat aan welke poort zit door naar het adres van de verzender te kijken.",
+    "bron": "Reader, §3.1.9"
+  },
+  {
+    "id": "infra-292",
+    "les": "3.1",
+    "kennis": [
+      "Switch"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Voor welke omgeving is een unmanaged switch ontworpen?",
+    "opties": [
+      "Kleine kantoren of thuis: er valt niets te configureren, alles gaat automatisch",
+      "Datacenters met veel virtuele machines",
+      "Netwerken met gescheiden VLAN's",
+      "Verbindingen tussen twee vestigingen"
+    ],
+    "uitleg": "VLAN's en QoS vragen om een managed switch, waarvan je het gedrag kunt instellen.",
+    "bron": "Reader, §3.1.9"
+  },
+  {
+    "id": "infra-293",
+    "les": "3.1",
+    "kennis": [
+      "Switch"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Op welke manieren kom je bij de configuratie van een managed switch?",
+    "opties": [
+      "Via een opdrachtregel (CLI) met Telnet of SSH, via een externe console of via een webinterface",
+      "Alleen via een knop op het apparaat zelf",
+      "Via een ARP-verzoek vanaf een pc in het netwerk",
+      "Via de routeringstabel van de router"
+    ],
+    "uitleg": "De reader noemt deze drie wegen. SSH heeft de voorkeur boven Telnet, omdat Telnet niet versleutelt.",
+    "bron": "Reader, §3.1.9"
+  },
+  {
+    "id": "infra-294",
+    "les": "3.1",
+    "kennis": [
+      "ARP"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "De reader vergelijkt ARP met in de klas roepen: 'wie is Sasha?'. Waar staat dat roepen voor?",
+    "opties": [
+      "Een bericht naar het broadcastadres, dat iedereen in het netwerk ontvangt",
+      "Een bericht naar de router, die het doorstuurt",
+      "Een bericht naar de switch, die het adres opzoekt",
+      "Een bericht naar elk apparaat apart, één voor één"
+    ],
+    "uitleg": "Iedereen hoort de vraag, alleen het apparaat dat zich herkent antwoordt.",
+    "bron": "Reader, §3.1.10"
+  },
+  {
+    "id": "infra-295",
+    "les": "3.1",
+    "kennis": [
+      "Ethernet"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Van waar naar waar verstuurt de datalinklaag een frame?",
+    "opties": [
+      "Van node naar node, over één enkele verbinding",
+      "Van netwerk naar netwerk, via routers",
+      "Van applicatie naar applicatie, via poorten",
+      "Van zender naar eindontvanger, over het hele internet"
+    ],
+    "uitleg": "Van netwerk naar netwerk is de netwerklaag, van applicatie naar applicatie de transportlaag.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "infra-296",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke media noemt de reader waarover de fysieke laag bits verstuurt?",
+    "opties": [
+      "UTP-kabel, glasvezel of draadloos via de lucht",
+      "Switch, router of firewall",
+      "Ethernet, IP of TCP",
+      "Frame, pakket of segment"
+    ],
+    "uitleg": "Het medium is de fysieke verbinding. De andere rijtjes zijn apparaten, protocollen en PDU's.",
+    "bron": "Reader, §3.2"
+  },
+  {
+    "id": "infra-297",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Je spreekt af dat het meest linker bit aangeeft of een getal positief of negatief is (10000001 = −1). Waarom is dat volgens de reader niet de beste afspraak?",
+    "opties": [
+      "Er zijn dan twee getallen die allebei 0 zijn, en rekenen lukt er niet mee",
+      "Je kunt er geen getallen boven 127 mee weergeven",
+      "De ontvanger kan het teken-bit niet meten",
+      "Het kost twee keer zoveel bits per getal"
+    ],
+    "uitleg": "00000000 en 10000000 zouden allebei nul zijn. Daarom wordt meestal de 2-complementmethode gebruikt.",
+    "bron": "Reader, §3.2.1"
+  },
+  {
+    "id": "infra-298",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk getal is 10000000 in 8 bits volgens de 2-complementmethode?",
+    "opties": [
+      "−128",
+      "128",
+      "−0",
+      "−127"
+    ],
+    "uitleg": "Het eerste bit is 1, dus negatief. Omklappen geeft 01111111 = 127, één erbij is 128: het getal is −128.",
+    "bron": "Reader, §3.2.1"
+  },
+  {
+    "id": "infra-299",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe zet je met de 2-complementmethode een negatief getal om naar bits?",
+    "opties": [
+      "Alle bits omklappen en er één bij optellen",
+      "Alleen het meest linker bit op 1 zetten",
+      "Alle bits omklappen en er één van aftrekken",
+      "De bits in omgekeerde volgorde zetten"
+    ],
+    "uitleg": "Omklappen (0 wordt 1, 1 wordt 0) en dan plus één. Alleen het linker bit zetten is de afspraak die de reader afwijst.",
+    "bron": "Reader, §3.2.1"
+  },
+  {
+    "id": "infra-300",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat valt op aan het meest linker bit van een ASCII-teken?",
+    "opties": [
+      "Het is altijd 0",
+      "Het is altijd 1",
+      "Het geeft aan of het een hoofdletter is",
+      "Het is een controlebit voor de CRC"
+    ],
+    "uitleg": "ASCII gebruikt maar zeven van de acht bits; het linker bit is steeds 0.",
+    "bron": "Reader, §3.2.2"
+  },
+  {
+    "id": "infra-301",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe worden ASCII-tekens in UTF-8 gecodeerd?",
+    "opties": [
+      "Nog steeds met 1 byte, en met dezelfde code als in ASCII",
+      "Altijd met 4 bytes",
+      "Met 2 bytes, waarvan de eerste 0 is",
+      "Ze komen in UTF-8 niet voor"
+    ],
+    "uitleg": "UTF-8 gebruikt 1 tot 4 bytes per teken; de ASCII-tekens houden hun ene byte en hun code.",
+    "bron": "Reader, §3.2.2"
+  },
+  {
+    "id": "infra-302",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waaraan is de snelheid van de klok in figuur 42 gelijk?",
+    "opties": [
+      "Aan de snelheid van de verbinding in bits per seconde",
+      "Aan de latency van de verbinding",
+      "Aan het aantal frames per seconde",
+      "Aan de lengte van de preamble"
+    ],
+    "uitleg": "Bij elke tik van de klok wordt één bit gemeten, dus kloksnelheid = bits per seconde.",
+    "bron": "Reader, §3.2.3"
+  },
+  {
+    "id": "infra-303",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke van deze afspraken noemt de reader als manier om een 0 en een 1 op een kabel te zetten?",
+    "opties": [
+      "Een 0 is −5V en een 1 is +5V",
+      "Een 0 is geen signaal en een 1 is een pakket",
+      "Een 0 is een lange preamble en een 1 een korte",
+      "Een 0 is een even poortnummer en een 1 een oneven"
+    ],
+    "uitleg": "Andere afspraken zijn een hogere frequentie bij een 1, of een overgang van hoog naar laag of andersom. Zender en ontvanger moeten dezelfde afspraak hanteren.",
+    "bron": "Reader, §3.2.3"
+  },
+  {
+    "id": "infra-304",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag",
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een laptop ontvangt een webpagina. Wat bepaalt het poortnummer volgens het scenario in de reader?",
+    "opties": [
+      "In welk tabblad van de browser de website getoond wordt",
+      "Via welke router het antwoord terug moet",
+      "Of het MAC-adres bij de laptop hoort",
+      "Hoe snel het signaal gemeten wordt"
+    ],
+    "uitleg": "De transportlaag gebruikt de poort om het bericht bij de juiste applicatie, hier zelfs het juiste tabblad, af te leveren.",
+    "bron": "Reader, §3.2.4"
+  },
+  {
+    "id": "infra-305",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag",
+      "OSI-model en TCP-IP-model"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In welke volgorde controleert een computer een binnenkomend signaal?",
+    "opties": [
+      "Bits maken, MAC-adres controleren, IP-adres controleren, poortnummer bekijken",
+      "IP-adres controleren, MAC-adres controleren, poortnummer bekijken, bits maken",
+      "Poortnummer bekijken, IP-adres controleren, MAC-adres controleren, bits maken",
+      "Bits maken, poortnummer bekijken, IP-adres controleren, MAC-adres controleren"
+    ],
+    "uitleg": "Van onder naar boven: fysieke laag, datalinklaag, netwerklaag, transportlaag. Dat is decapsulation.",
+    "bron": "Reader, §3.2.4"
+  },
+  {
+    "id": "infra-306",
+    "les": "3.2",
+    "kennis": [
+      "Fysieke laag"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waar leg je volgens de reader afspraken vast over de weergave van negatieve getallen en van tekst in bits?",
+    "opties": [
+      "In een protocol, bijvoorbeeld in de presentatielaag",
+      "In de routeringstabel",
+      "In het MAC-adres van de netwerkkaart",
+      "In de IP-tabel van het ontwerp"
+    ],
+    "uitleg": "Het belangrijkste is dat zender en ontvanger dezelfde taal spreken; dat regel je in een protocol.",
+    "bron": "Reader, §3.2.1 en §3.2.2"
+  },
+  {
+    "id": "infra-307",
+    "les": "3.3",
+    "kennis": [
+      "Cloud en on-premise"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke drie kernaspecten van cloud computing zitten in de definitie van Gartner?",
+    "opties": [
+      "Scalability, elasticity en 'delivered as a service' via het internet",
+      "Beschikbaarheid, integriteit en vertrouwelijkheid",
+      "IaaS, PaaS en SaaS",
+      "Public, private en hybrid"
+    ],
+    "uitleg": "IaaS, PaaS en SaaS zijn de diensten; public, private en hybrid zijn deployment-modellen.",
+    "bron": "Reader, §3.3.1"
+  },
+  {
+    "id": "infra-308",
+    "les": "3.3",
+    "kennis": [
+      "Cloud en on-premise"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat houdt 'delivered as a service' in?",
+    "opties": [
+      "Je neemt een dienst af van een andere partij en betaalt naar de hoeveelheid en de aard van je gebruik",
+      "Je koopt de servers en laat ze door een andere partij installeren",
+      "Je betaalt één keer en mag de software daarna onbeperkt gebruiken",
+      "Je huurt personeel in om je eigen datacenter te beheren"
+    ],
+    "uitleg": "Je betaalt voor gebruik en krijgt steeds de nieuwste versies, zonder zelf in personeel of hardware te investeren.",
+    "bron": "Reader, §3.3.1"
+  },
+  {
+    "id": "infra-309",
+    "les": "3.3",
+    "kennis": [
+      "Cloud en on-premise"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welk probleem van on-premise noemt de reader als aanleiding voor cloud computing?",
+    "opties": [
+      "Zelf opschalen, afschalen en continu updaten maakt een eigen infrastructuur steeds lastiger",
+      "On-premise hardware kan geen virtuele machines draaien",
+      "On-premise netwerken mogen niet op het internet aangesloten worden",
+      "On-premise software kan niet geüpdatet worden"
+    ],
+    "uitleg": "Groei vraagt duurdere hardware, bezuinigen vraagt afschalen en elke nieuwe softwareversie vraagt mensen of hardware.",
+    "bron": "Reader, §3.3.1"
+  },
+  {
+    "id": "infra-310",
+    "les": "3.3",
+    "kennis": [
+      "Virtualisatie en hypervisor"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke twee technologieën maken cloud computing volgens de reader mogelijk?",
+    "opties": [
+      "Virtualisatie en de hypervisor",
+      "Subnetting en CIDR",
+      "Ethernet en ARP",
+      "Hashing en encryptie"
+    ],
+    "uitleg": "Door hardware te virtualiseren kunnen veel klanten dezelfde fysieke servers delen.",
+    "bron": "Reader, §3.3.1"
+  },
+  {
+    "id": "infra-311",
+    "les": "3.3",
+    "kennis": [
+      "Virtualisatie en hypervisor"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke software noemt de reader als voorbeeld van type 2 virtualisatie?",
+    "opties": [
+      "VirtualBox en VMware Workstation",
+      "Microsoft Hyper-V en VMware NSX-T",
+      "Windows Server 2022 en Linux",
+      "Google App Engine en Microsoft Azure"
+    ],
+    "uitleg": "Type 2 installeer je binnen een bestaand besturingssysteem. Hyper-V en NSX-T noemt de reader bij type 1.",
+    "bron": "Reader, §3.3.2"
+  },
+  {
+    "id": "infra-312",
+    "les": "3.3",
+    "kennis": [
+      "Virtualisatie en hypervisor"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat wordt er bij virtualisatie precies gevirtualiseerd?",
+    "opties": [
+      "De hardware: netwerkkaart, harde schijf, geheugen en processor",
+      "Alleen het besturingssysteem",
+      "Alleen de applicaties",
+      "De internetverbinding"
+    ],
+    "uitleg": "De virtuele machines delen dezelfde hardware, die elk als eigen hardware te zien krijgt.",
+    "bron": "Reader, §3.3.2"
+  },
+  {
+    "id": "infra-313",
+    "les": "3.3",
+    "kennis": [
+      "Virtualisatie en hypervisor"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In het datacenter Skylab draaien ongeveer 2200 virtuele machines. Over hoeveel fysieke servers zijn die verdeeld?",
+    "opties": [
+      "10",
+      "220",
+      "600",
+      "2200"
+    ],
+    "uitleg": "De reader noemt dit als voorbeeld van de besparing: vroeger had je er 2200 fysieke servers voor nodig.",
+    "bron": "Reader, §3.3.2"
+  },
+  {
+    "id": "infra-314",
+    "les": "3.3",
+    "kennis": [
+      "Virtualisatie en hypervisor"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Met welke andere naam duidt de reader de hypervisor aan?",
+    "opties": [
+      "Virtual machine monitor",
+      "Guest operating system",
+      "Host operating system",
+      "Interface message processor"
+    ],
+    "uitleg": "De hypervisor of virtual machine monitor zit tussen de hardware (en bij type 2 het host OS) en de virtuele machines.",
+    "bron": "Reader, §3.3.2"
+  },
+  {
+    "id": "infra-315",
+    "les": "3.3",
+    "kennis": [
+      "Clouddiensten"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Met Kinsta host je een WordPress-website: je richt alleen de site in en kiest in welk datacenter hij draait. Van welke clouddienst is dit het voorbeeld in de reader?",
+    "opties": [
+      "PaaS",
+      "IaaS",
+      "SaaS",
+      "On-premise"
+    ],
+    "uitleg": "PaaS levert infrastructuur, besturingssysteem en basissoftware. Bij IaaS installeer je het besturingssysteem zelf.",
+    "bron": "Reader, §3.3.3"
+  },
+  {
+    "id": "infra-316",
+    "les": "3.3",
+    "kennis": [
+      "Clouddiensten"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat moet je bij SaaS lokaal nog installeren?",
+    "opties": [
+      "Niets, behalve een webbrowser",
+      "Het besturingssysteem van de server",
+      "De virtuele machines",
+      "De database van de applicatie"
+    ],
+    "uitleg": "Je gebruikt de software over het internet; updates gaan vanzelf en om de infrastructuur hoef je je niet te bekommeren.",
+    "bron": "Reader, §3.3.3"
+  },
+  {
+    "id": "infra-317",
+    "les": "3.3",
+    "kennis": [
+      "Cloud deployment-modellen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Waarom is een private cloud lastiger te schalen dan een public cloud?",
+    "opties": [
+      "Er zijn minder klanten op aangesloten",
+      "Er mogen geen virtuele machines op draaien",
+      "De hardware staat altijd in het eigen gebouw",
+      "De cloudaanbieder bepaalt de capaciteit"
+    ],
+    "uitleg": "De reader noemt 'minder aangesloten klanten' als reden. Een private cloud kan overigens ook extern staan.",
+    "bron": "Reader, §3.3.4"
+  },
+  {
+    "id": "infra-318",
+    "les": "3.3",
+    "kennis": [
+      "Cloud deployment-modellen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welk voordeel van een private cloud noemt de reader naast meer grip op infrastructuur en beveiliging?",
+    "opties": [
+      "Je kunt er ook verouderde applicaties op onderbrengen",
+      "Je kunt nagenoeg onbeperkt opschalen",
+      "Je hoeft de cloud niet zelf te beheren",
+      "Je deelt de kosten met andere gebruikers"
+    ],
+    "uitleg": "Onbeperkt opschalen en geen onderhoud zijn juist de voordelen van de public cloud.",
+    "bron": "Reader, §3.3.4"
+  },
+  {
+    "id": "infra-319",
+    "les": "3.3",
+    "kennis": [
+      "Cloud deployment-modellen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke voordelen van de public cloud noemt de reader?",
+    "opties": [
+      "Direct kunnen beginnen, geen infrastructuur onderhouden en nagenoeg onbeperkt opschalen",
+      "Volledige grip op data en beveiliging",
+      "Alles naar je eigen hand kunnen zetten",
+      "Geen gedeelde hardware met andere gebruikers"
+    ],
+    "uitleg": "De nadelen zijn een groter veiligheidsrisico, minder maatwerk en gedeelde hardware.",
+    "bron": "Reader, §3.3.4"
+  },
+  {
+    "id": "infra-320",
+    "les": "3.3",
+    "kennis": [
+      "Cloud deployment-modellen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een winkelketen heeft een voorraadsysteem waar alle winkels en eventueel hun toeleveranciers bij kunnen. Van welk deployment-model is dit het voorbeeld in de reader?",
+    "opties": [
+      "Community cloud",
+      "Public cloud",
+      "Multicloud",
+      "Hybrid cloud"
+    ],
+    "uitleg": "Een community cloud is exclusief voor een gemeenschap met gedeelde belangen, zoals missie, beveiligingseisen of beleid.",
+    "bron": "Reader, §3.3.4"
+  },
+  {
+    "id": "infra-321",
+    "les": "3.3",
+    "kennis": [
+      "Cloud deployment-modellen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een bedrijf kiest meerdere cloudaanbieders om zijn platform zo dicht mogelijk bij de doelgroep te plaatsen. Welke twee problemen lost dat volgens de reader op?",
+    "opties": [
+      "Latency en kwesties rond datasoevereiniteit",
+      "Vendor lock-in en hoge licentiekosten",
+      "Verouderde applicaties en gebrek aan personeel",
+      "Botsingen op de kabel en signaalverlies"
+    ],
+    "uitleg": "Dit is de driver 'verbetering van geografische spreiding'. Vendor lock-in is een andere driver voor multicloud.",
+    "bron": "Reader, §3.3.4"
+  },
+  {
+    "id": "infra-322",
+    "les": "3.3",
+    "kennis": [
+      "Cloud deployment-modellen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke driver voor multicloud gaat over disaster recovery?",
+    "opties": [
+      "Continuïteit: resources en data zijn altijd op twee locaties aanwezig",
+      "Kostenreductie: aanbieders een prijsopgave laten doen",
+      "Meerdere oplossingen: voor elk team wat het beste past",
+      "Geografische spreiding: dicht bij de doelgroep"
+    ],
+    "uitleg": "Met meerdere aanbieders komt een leveranciersonafhankelijke disaster recovery binnen bereik.",
+    "bron": "Reader, §3.3.4"
+  },
+  {
+    "id": "infra-323",
+    "les": "3.3",
+    "kennis": [
+      "Cloud en on-premise"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke reden noemt de reader waarom overstappen naar de cloud voor een organisatie lastig kan zijn?",
+    "opties": [
+      "Ze heeft al veel geïnvesteerd in het eigen datacentrum en personeel",
+      "De cloud ondersteunt geen virtualisatie",
+      "In de cloud is geen back-up mogelijk",
+      "Cloudaanbieders leveren alleen aan grote bedrijven"
+    ],
+    "uitleg": "Daarnaast kan niet elke applicatie verplaatst worden, bijvoorbeeld door specifieke hardware-eisen.",
+    "bron": "Reader, §3.3.4"
+  }
+]

@@ -1,0 +1,1037 @@
+[
+  {
+    "id": "gi-021",
+    "les": "1.1",
+    "kennis": [
+      "HCD en UCD"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een team ontwerpt een bezorgapp en let alleen op het gemak van de bestellende klant. Welke aanpak is dat, en wat mist er vergeleken met de bredere variant?",
+    "opties": [
+      "UCD; de mensen die indirect geraakt worden, zoals bezorgers en omwonenden, blijven buiten beeld",
+      "HCD; de eindgebruiker blijft buiten beeld",
+      "Service design; de touchpoints blijven buiten beeld",
+      "UI design; de toegankelijkheid blijft buiten beeld"
+    ],
+    "uitleg": "UCD richt zich specifiek op de gebruikers van het product. HCD kijkt naar de mens in de breedste zin, ook wie indirect geraakt wordt.",
+    "bron": "Reader, les 1.1"
+  },
+  {
+    "id": "gi-022",
+    "les": "1.1",
+    "kennis": [
+      "HCD en UCD"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Op welke momenten in het ontwerpproces houd je bij HCD rekening met wensen en pijnpunten van gebruikers?",
+    "opties": [
+      "In elke fase, met voortdurend feedback ophalen en verwerken",
+      "Alleen aan het begin, tijdens de analyse",
+      "Alleen aan het eind, bij de usability test",
+      "Alleen wanneer de opdrachtgever erom vraagt"
+    ],
+    "uitleg": "De kern van HCD is dat je in elke fase rekening houdt met gebruikers en steeds feedback ophaalt en verwerkt.",
+    "bron": "Reader, les 1.1"
+  },
+  {
+    "id": "gi-023",
+    "les": "1.1",
+    "kennis": [
+      "HCD en UCD"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Uit welke vakgebieden put HCD volgens de reader, waardoor het multidisciplinair heet?",
+    "opties": [
+      "Ergonomie, psychologie en industrieel ontwerp",
+      "Economie, statistiek en recht",
+      "Marketing, verkoop en logistiek",
+      "Wiskunde, natuurkunde en informatica"
+    ],
+    "uitleg": "De reader noemt HCD multidisciplinair en geeft ergonomie, psychologie en industrieel ontwerp als voorbeelden.",
+    "bron": "Reader, les 1.1"
+  },
+  {
+    "id": "gi-024",
+    "les": "1.1",
+    "kennis": [
+      "UX - User Experience",
+      "UI - User Interface"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een app heeft duidelijke knoppen en een mooie lay-out, maar gebruikers voelen zich na afloop gefrustreerd omdat alles traag laadt. Op welk niveau zit het probleem?",
+    "opties": [
+      "UX design",
+      "UI design",
+      "Service design",
+      "Mindmapping"
+    ],
+    "uitleg": "UI gaat over de buitenkant. UX is breder: gebruiksgemak, toegankelijkheid, performance en hoe de gebruiker zich voelt tijdens en na gebruik.",
+    "bron": "Reader, les 1.1"
+  },
+  {
+    "id": "gi-025",
+    "les": "1.1",
+    "kennis": [
+      "UI - User Interface"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Welke set hoort volledig bij UI design?",
+    "opties": [
+      "Knoppen, iconen, kleuren, typografie en lay-out",
+      "Klantenservice, fysieke omgeving en merkbeleving",
+      "Journey mapping en service blueprints",
+      "Performance, gevoel na gebruik en toegankelijkheid"
+    ],
+    "uitleg": "UI design is de buitenkant van het product. De andere rijen horen bij experience design, service design en UX design.",
+    "bron": "Reader, les 1.1"
+  },
+  {
+    "id": "gi-026",
+    "les": "1.1",
+    "kennis": [
+      "Methodologie UX-UI-Experience-Service Design"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Een pretpark verbetert niet alleen de app, maar ook de bewegwijzering, de rij bij de kassa en het contact met de klantenservice als één geheel aan ervaring met het merk. Welk niveau van ontwerp is dit?",
+    "opties": [
+      "Experience design",
+      "UI design",
+      "UX design",
+      "Wireframing"
+    ],
+    "uitleg": "Experience design gaat voorbij de digitale interface: de algehele ervaring met merk, product of dienst, inclusief fysieke interacties, omgeving en klantenservice.",
+    "bron": "Reader, les 1.1"
+  },
+  {
+    "id": "gi-027",
+    "les": "1.1",
+    "kennis": [
+      "Methodologie UX-UI-Experience-Service Design"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke twee methoden noemt de reader bij service design?",
+    "opties": [
+      "Journey mapping en service blueprints",
+      "Dotmocracy en PPZO",
+      "Think aloud en eye-tracking",
+      "FURPS en MoSCoW"
+    ],
+    "uitleg": "Service design kijkt naar de volledige dienst en alle touchpoints, met journey mapping en service blueprints als methoden.",
+    "bron": "Reader, les 1.1"
+  },
+  {
+    "id": "gi-028",
+    "les": "1.1",
+    "kennis": [
+      "Design Thinking"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Je hebt de gebruiker geïnterviewd en zijn situatie begrepen. Wat is in design thinking de eerstvolgende stap?",
+    "opties": [
+      "Definiëren: scherp krijgen wat het probleem precies is",
+      "Prototypen: een eerste, simpele versie maken",
+      "Ideeën bedenken: zoveel mogelijk oplossingen verkennen",
+      "Testen: kijken hoe gebruikers reageren"
+    ],
+    "uitleg": "De vijf stappen zijn empathiseren, definiëren, ideeën bedenken, prototypen en testen.",
+    "bron": "Reader, les 1.1"
+  },
+  {
+    "id": "gi-029",
+    "les": "1.1",
+    "kennis": [
+      "Design Thinking"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Design thinking heet iteratief. Wat betekent dat?",
+    "opties": [
+      "Je gaat steeds terug, stelt bij en probeert opnieuw",
+      "Je doorloopt elke stap precies één keer, in vaste volgorde",
+      "Je werkt alle oplossingen tegelijk volledig uit",
+      "Je test pas als het product af is"
+    ],
+    "uitleg": "Iteratief betekent dat je telkens terugkeert naar eerdere stappen en bijstelt op wat je leert.",
+    "bron": "Reader, les 1.1"
+  },
+  {
+    "id": "gi-030",
+    "les": "1.1",
+    "kennis": [
+      "Design Thinking"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Welke houding noemt de reader het belangrijkste kenmerk van design thinking?",
+    "opties": [
+      "Een open houding: meerdere oplossingen zijn mogelijk en je durft te experimenteren",
+      "Een kritische houding: elk idee wordt direct beoordeeld",
+      "Een zakelijke houding: de goedkoopste oplossing wint",
+      "Een technische houding: de techniek bepaalt de oplossing"
+    ],
+    "uitleg": "Het belangrijkste kenmerk is de open houding. Er is niet één juiste oplossing.",
+    "bron": "Reader, les 1.1"
+  },
+  {
+    "id": "gi-031",
+    "les": "1.1",
+    "kennis": [
+      "Systems Thinking",
+      "Design Thinking"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke vraag past bij design thinking, en niet bij systems thinking?",
+    "opties": [
+      "Hoe maken we het melden van een storing fijner en sneller voor de monteur?",
+      "Hoe hangen de regels, systemen en processen rond storingen samen?",
+      "Welke langetermijneffecten heeft een nieuw meldsysteem op de organisatie?",
+      "Waarom ontstaan er in het hele park zo veel storingen?"
+    ],
+    "uitleg": "Design thinking vertrekt vanuit de eindgebruiker en zijn ervaring. De andere vragen kijken naar het geheel en de samenhang.",
+    "bron": "Reader, les 1.1"
+  },
+  {
+    "id": "gi-032",
+    "les": "1.1",
+    "kennis": [
+      "Mindmapping"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe bouw je een mindmap op?",
+    "opties": [
+      "Je start met een centraal idee en groepeert gerelateerde elementen eromheen, verbonden met lijnen",
+      "Je zet alle ideeën onder elkaar in een genummerde lijst",
+      "Je plaatst ideeën in een tabel met kolommen voor voor- en nadelen",
+      "Je tekent de schermen van de app en verbindt ze met pijlen"
+    ],
+    "uitleg": "Een mindmap structureert ideeën visueel rond één centraal concept.",
+    "bron": "Reader, les 1.1"
+  },
+  {
+    "id": "gi-033",
+    "les": "1.1",
+    "kennis": [
+      "Mindmapping"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Het team hoeft na een mindmapsessie geen dik interviewrapport door te ploegen, maar praat aan de hand van één plaat. Welk voordeel van mindmapping is dit?",
+    "opties": [
+      "Samenwerking versterken",
+      "Prioriteiten stellen",
+      "Creatief denken stimuleren",
+      "Patronen en verbanden ontdekken"
+    ],
+    "uitleg": "De mindmap werkt als gezamenlijke praatplaat. Dat is het voordeel samenwerking versterken.",
+    "bron": "Reader, les 1.1"
+  },
+  {
+    "id": "gi-034",
+    "les": "1.2",
+    "kennis": [
+      "LSD"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waar staan de drie letters van LSD voor?",
+    "opties": [
+      "Luisteren, samenvatten, doorvragen",
+      "Luisteren, sturen, doorpakken",
+      "Lezen, schrijven, discussiëren",
+      "Loslaten, samenvatten, delen"
+    ],
+    "uitleg": "LSD is het ezelsbruggetje voor luisteren, samenvatten en doorvragen.",
+    "bron": "Reader, les 1.2"
+  },
+  {
+    "id": "gi-035",
+    "les": "1.2",
+    "kennis": [
+      "LSD"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Je laat tijdens een interview bewust een stilte vallen en knikt de ander bemoedigend toe met \"ga verder\". Onder welk deel van LSD valt dit?",
+    "opties": [
+      "Luisteren",
+      "Samenvatten",
+      "Doorvragen",
+      "Geen van de drie; dit is feedback geven"
+    ],
+    "uitleg": "Luisteren is meer dan horen. Het heeft een non-verbale kant (knikken, oogcontact) en een verbale kant (aanmoedigen, stiltes laten vallen).",
+    "bron": "Reader, les 1.2"
+  },
+  {
+    "id": "gi-036",
+    "les": "1.2",
+    "kennis": [
+      "LSD"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "\"Hoe bedoel je?\" Wat voor doorvraag is dit?",
+    "opties": [
+      "Een ongerichte doorvraag",
+      "Een gerichte doorvraag",
+      "Een gesloten vraag",
+      "Een samenvatting"
+    ],
+    "uitleg": "Ongericht doorvragen laat open waar de ander op ingaat. Gericht is bijvoorbeeld \"Hoe kwam dat?\" of \"En toen?\".",
+    "bron": "Reader, les 1.2"
+  },
+  {
+    "id": "gi-037",
+    "les": "1.2",
+    "kennis": [
+      "LSD"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke opbrengst hoort níet bij samenvatten?",
+    "opties": [
+      "Je vertelt de ander wat hij beter anders had kunnen doen",
+      "Je laat merken dat je luistert",
+      "Je krijgt terug of je het goed begrepen hebt",
+      "Je brengt ordening aan in het gesprek"
+    ],
+    "uitleg": "Samenvatten is de hoofdpunten in eigen woorden weergeven. Een oordeel of advies hoort daar niet bij.",
+    "bron": "Reader, les 1.2"
+  },
+  {
+    "id": "gi-038",
+    "les": "1.2",
+    "kennis": [
+      "Open en gesloten vragen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waaraan herken je een gesloten vraag aan het begin van de zin?",
+    "opties": [
+      "Hij begint met een persoonsvorm",
+      "Hij begint met een vraagwoord",
+      "Hij begint met een bijvoeglijk naamwoord",
+      "Hij begint met een samenvatting"
+    ],
+    "uitleg": "Een gesloten vraag begint met een persoonsvorm (Heb je, Wil je, Gebruik je). Een open vraag begint met een vraagwoord.",
+    "bron": "Reader, les 1.2"
+  },
+  {
+    "id": "gi-039",
+    "les": "1.2",
+    "kennis": [
+      "Open en gesloten vragen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Je wilt in een interview ontdekken wat je zelf nog niet bedacht had. Welke vraag levert dat het best op?",
+    "opties": [
+      "Hoe verloopt een dienst waarin er een storing binnenkomt?",
+      "Komen er tijdens je dienst vaak storingen binnen?",
+      "Meld je een storing via de portofoon?",
+      "Vind je het huidige systeem goed?"
+    ],
+    "uitleg": "Open vragen leggen het antwoord niet vast en leveren de meeste informatie op, soms dingen die je zelf niet had bedacht.",
+    "bron": "Reader, les 1.2"
+  },
+  {
+    "id": "gi-040",
+    "les": "1.2",
+    "kennis": [
+      "LSD",
+      "Open en gesloten vragen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat doe je bij empathisch luisteren?",
+    "opties": [
+      "Je koppelt de gevoelens achter de woorden terug, zonder eigen oordeel of inbreng",
+      "Je vertelt een vergelijkbare ervaring van jezelf",
+      "Je geeft meteen een oplossing voor het probleem",
+      "Je schrijft woordelijk mee wat de ander zegt"
+    ],
+    "uitleg": "Empathie is je inleven in de gevoelens en situatie van de ander. Door die terug te koppelen voelt de ander zich veilig en begrepen.",
+    "bron": "Reader, les 1.2"
+  },
+  {
+    "id": "gi-041",
+    "les": "1.2",
+    "kennis": [
+      "Feedback geven en ontvangen"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Waaruit bestaat het bovenste broodje van de hamburgertechniek?",
+    "opties": [
+      "Een compliment of iets positiefs",
+      "De constructieve kritiek",
+      "Een samenvatting van het gesprek",
+      "Een open vraag"
+    ],
+    "uitleg": "De kritiek zit als vulling tussen twee positieve opmerkingen: boven een compliment, onder een positieve noot of aanmoediging.",
+    "bron": "Reader, les 1.2"
+  },
+  {
+    "id": "gi-042",
+    "les": "1.2",
+    "kennis": [
+      "Feedback geven en ontvangen"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Je krijgt feedback waar je na goed nadenken echt niets mee kunt. Wat is volgens de reader een juiste reactie?",
+    "opties": [
+      "Je bedankt de ander en legt de feedback gemotiveerd naast je neer",
+      "Je legt direct uit waarom de ander ongelijk heeft",
+      "Je verwerkt de feedback toch, om de ander niet te kwetsen",
+      "Je negeert de feedback zonder iets te zeggen"
+    ],
+    "uitleg": "Bij feedback ontvangen luister je, vraag je door en bedank je. Daarna doe je er iets mee, of je legt het gemotiveerd naast je neer.",
+    "bron": "Reader, les 1.2"
+  },
+  {
+    "id": "gi-043",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk onderdeel van een persona beschrijft concrete situaties waarin de persona het product gebruikt?",
+    "opties": [
+      "Scenario's en gebruikscases",
+      "Demografische informatie",
+      "Doelen en motivaties",
+      "Uitdagingen en pijnpunten"
+    ],
+    "uitleg": "Scenario's en gebruikscases laten de persona in actie zien. Demografie gaat over leeftijd, locatie, opleiding en beroep.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-044",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een persona is fictief. Waarom is hij toch bruikbaar om ontwerpkeuzes op te baseren?",
+    "opties": [
+      "Omdat hij gebaseerd is op onderzoek, interviews of observaties",
+      "Omdat hij precies één echte gebruiker beschrijft",
+      "Omdat de opdrachtgever hem heeft goedgekeurd",
+      "Omdat hij zo algemeen is dat iedereen erin past"
+    ],
+    "uitleg": "Een persona is geen echt persoon, maar wel een realistisch profiel dat op onderzoek rust.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-045",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "\"De snelle klikker, die geen geduld heeft voor lange teksten.\" Wat voor persona is dit?",
+    "opties": [
+      "Een archetype: een patroon in gedrag dat uit onderzoek komt",
+      "Een stereotype: een cliché over een groep",
+      "Een secondary persona",
+      "Een customer journey"
+    ],
+    "uitleg": "Een archetype legt patronen in gedrag, doelen en motivaties bloot. Een stereotype is een oppervlakkige aanname, zoals \"ouderen snappen niets van technologie\".",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-046",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In het stappenplan cluster je inzichten in thema's. Welke rij bevat zulke thema's?",
+    "opties": [
+      "Veiligheid, gemak, controle en kostenbewustzijn",
+      "Naam, leeftijd, foto en quote",
+      "Interviews, enquêtes en observaties",
+      "Strategy, scope en structure"
+    ],
+    "uitleg": "Thema's zijn inhoudelijke clusters, zoals veiligheid, gemak, controle, kostenbewustzijn en snelle toegang.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-047",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat doe je in de laatste stap van het stappenplan, toets en verbeter?",
+    "opties": [
+      "Je laat anderen beoordelen of de persona herkenbaar, bruikbaar en op echte inzichten gebaseerd is",
+      "Je voert een usability test uit met vijf gebruikers",
+      "Je schrijft de user stories bij de persona",
+      "Je kiest de kleuren en het lettertype van de persona"
+    ],
+    "uitleg": "De persona wordt gereviewd door anderen: is hij herkenbaar, bruikbaar en gebaseerd op echte inzichten?",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-048",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke bronnen noemt de reader voor de eerste stap, het verzamelen van gebruikersinzichten?",
+    "opties": [
+      "Interviews, enquêtes, observaties en desk research",
+      "Wireframes, wireflows en prototypes",
+      "De product backlog en de acceptatiecriteria",
+      "De heuristieken van Nielsen"
+    ],
+    "uitleg": "Stap 1 is gebruikersinzichten verzamelen via interviews, enquêtes, observaties en desk research.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-049",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk deel van de ervaring beslaat een customer journey?",
+    "opties": [
+      "Het hele pad, van het allereerste contact tot en met de nazorg",
+      "Alleen het moment van aankoop",
+      "Alleen het gebruik van de app",
+      "Alleen de momenten waarop het misgaat"
+    ],
+    "uitleg": "Een customer journey volgt het hele pad dat iemand aflegt, niet alleen het koopmoment.",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-050",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Je legt per fase vast wat de gebruiker denkt en voelt. Welk hulpmiddel noemt de reader daarvoor?",
+    "opties": [
+      "Een emotielijn of symbolen",
+      "Een relatiematrix",
+      "Een evaluatiematrix",
+      "Een risicomatrix"
+    ],
+    "uitleg": "Gedachten en emoties leg je vast per fase, eventueel met een emotielijn of symbolen.",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-051",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In welke volgorde staan deze stappen in de customer journey?",
+    "opties": [
+      "Fasen bepalen, activiteiten per fase beschrijven, gedachten en emoties vastleggen, knelpunten benoemen",
+      "Knelpunten benoemen, fasen bepalen, activiteiten beschrijven, emoties vastleggen",
+      "Emoties vastleggen, knelpunten benoemen, fasen bepalen, activiteiten beschrijven",
+      "Activiteiten beschrijven, fasen bepalen, knelpunten benoemen, emoties vastleggen"
+    ],
+    "uitleg": "Na het onderzoek bepaal je de fasen, beschrijf je de activiteiten, leg je gedachten en emoties vast en benoem je daarna knelpunten en verbeterpunten.",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-052",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey",
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wie is de hoofdpersoon van de reis in een customer journey?",
+    "opties": [
+      "De user persona",
+      "De opdrachtgever",
+      "De ontwerper",
+      "De product owner"
+    ],
+    "uitleg": "Je gebruikt je user persona als hoofdpersoon van de reis.",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-053",
+    "les": "2.1",
+    "kennis": [
+      "Vijf lagen van Garrett"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Met welke vergelijking legt de reader uit waarom je de lagen van Garrett van onder naar boven doorloopt?",
+    "opties": [
+      "Het bouwen van een huis: je begint met de fundering, niet met het interieur",
+      "Het koken van een maaltijd: je begint met het toetje",
+      "Het schrijven van een boek: je begint met de kaft",
+      "Het maken van een reis: je begint bij de bestemming"
+    ],
+    "uitleg": "De lagen lopen van abstract naar concreet. Net als bij een huis begin je met de fundering.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-054",
+    "les": "2.1",
+    "kennis": [
+      "Vijf lagen van Garrett"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Welke laag van Garrett beantwoordt de vraag hoe knoppen, teksten en indicatoren er daadwerkelijk uitzien?",
+    "opties": [
+      "Surface",
+      "Skeleton",
+      "Structure",
+      "Scope"
+    ],
+    "uitleg": "Surface is de lay-out zoals de gebruiker hem ziet. Skeleton is de basisopzet van interface, navigatie en informatie.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-055",
+    "les": "2.1",
+    "kennis": [
+      "Vijf lagen van Garrett"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Vanuit welke twee perspectieven bepaal je de strategie-laag?",
+    "opties": [
+      "Wat de organisatie wil bereiken en wat de gebruikers willen",
+      "Wat technisch kan en wat het budget toelaat",
+      "Wat de concurrent doet en wat de wet eist",
+      "Wat de ontwerper mooi vindt en wat de ontwikkelaar kan bouwen"
+    ],
+    "uitleg": "De strategie heeft twee perspectieven: de doelen van de organisatie en de behoeften van de gebruikers.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-056",
+    "les": "2.1",
+    "kennis": [
+      "Vijf lagen van Garrett"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke les trekt de reader uit het voorbeeld van Instagram Reels?",
+    "opties": [
+      "Valideer je strategie voordat je verder bouwt",
+      "Kopieer nooit een functie van een concurrent",
+      "Video werkt niet op een fotoplatform",
+      "Verander het uiterlijk van een app zo weinig mogelijk"
+    ],
+    "uitleg": "Een misstap in de strategie werkt als een domino-effect door in scope, structure, skeleton en surface.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-057",
+    "les": "2.1",
+    "kennis": [
+      "Vijf lagen van Garrett"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bij Instagram namen video's veel schermruimte in en werden foto's minder prominent. In welke laag van Garrett plaatst de reader dit gevolg?",
+    "opties": [
+      "Skeleton",
+      "Strategy",
+      "Scope",
+      "Surface"
+    ],
+    "uitleg": "Skeleton gaat over hoe interface, navigatie en informatie in de basis zijn opgezet, zoals de ruimteverdeling op het scherm.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-058",
+    "les": "2.1",
+    "kennis": [
+      "Brainstormen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "De figuur toont de twee fasen van een brainstorm. Wat doe je in de linkerhelft?",
+    "opties": [
+      "Zoveel mogelijk ideeën verzamelen, zonder te oordelen",
+      "De ideeën beoordelen en het beste kiezen",
+      "De gekozen ideeën uitwerken tot wireframes",
+      "De requirements prioriteren"
+    ],
+    "uitleg": "Divergeren is breed denken en gaan voor kwantiteit. Pas bij convergeren ga je verkennen, combineren en kiezen.",
+    "beeld": "divergeren-convergeren.png",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-059",
+    "les": "2.1",
+    "kennis": [
+      "Brainstormen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Hoe stel je volgens de reader een brainstormgroep samen?",
+    "opties": [
+      "Domeinspecialisten, generalisten en enkele creatievelingen die weinig van het onderwerp weten",
+      "Alleen specialisten, zodat er geen tijd verloren gaat aan uitleg",
+      "Alleen de opdrachtgever en de projectleider",
+      "Zo veel mogelijk mensen, minimaal twintig"
+    ],
+    "uitleg": "Een groep van ongeveer 4 tot 12 deelnemers met een mix van specialisten, generalisten en creatievelingen (of denkers en doeners).",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-060",
+    "les": "2.1",
+    "kennis": [
+      "Brainstormen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat doe je bij convergeren voordat je een idee kiest?",
+    "opties": [
+      "Verkennen, verdiepen, combineren en concretiseren",
+      "Alle ideeën schrappen die niet meteen uitvoerbaar zijn",
+      "Het idee met de meeste voorstanders direct uitwerken",
+      "Een nieuwe ronde divergeren starten"
+    ],
+    "uitleg": "Bij convergeren ga je eerst verkennen, verdiepen, combineren en concretiseren. Pas daarna kies je.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-061",
+    "les": "2.1",
+    "kennis": [
+      "Brainstormen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Bekijk de COCD-box. Een idee is makkelijk uit te voeren, heeft weinig risico en er bestaan al voorbeelden van. In welk vak hoort het?",
+    "opties": [
+      "Blauw (NOW)",
+      "Rood (WOW)",
+      "Geel (HOW)",
+      "Het lege vak linksboven"
+    ],
+    "uitleg": "Blauwe ideeën zijn bekend en doenbaar: makkelijk uit te voeren, weinig risico en een hoge aanvaardbaarheid.",
+    "beeld": "cocd-box.png",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-062",
+    "les": "2.1",
+    "kennis": [
+      "Brainstormen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Bekijk de COCD-box. Wat onderscheidt de gele ideeën van de rode?",
+    "opties": [
+      "Gele ideeën zijn nu nog niet realiseerbaar; rode zijn nieuw én doenbaar",
+      "Gele ideeën zijn bekend; rode zijn nieuw",
+      "Gele ideeën hebben weinig risico; rode veel",
+      "Gele ideeën zijn goedkoper dan rode"
+    ],
+    "uitleg": "Geel (HOW) is een idee voor de toekomst, een droom of uitdaging. Rood (WOW) is een innovatief idee dat uitvoerbaar is.",
+    "beeld": "cocd-box.png",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-063",
+    "les": "2.1",
+    "kennis": [
+      "Brainstormen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Bij PPZO benoem je in één van de stappen wat er met het idee bereikt kan worden. Welke stap is dat?",
+    "opties": [
+      "Potentie",
+      "Positief",
+      "Zorg",
+      "Ombuigen"
+    ],
+    "uitleg": "PPZO staat voor positief (waarom is het goed), potentie (wat kan ermee bereikt worden), zorg (de nadelen) en ombuigen (de nadelen kleiner maken).",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-064",
+    "les": "2.1",
+    "kennis": [
+      "Brainstormen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Welke eigenschappen hebben goede ideeën volgens de reader?",
+    "opties": [
+      "Simpel, onverwacht, concreet, geloofwaardig en emotioneel",
+      "Veilig, bekend, goedkoop en snel",
+      "Complex, technisch, uitgebreid en volledig",
+      "Groot, duur, opvallend en nieuw"
+    ],
+    "uitleg": "Goede ideeën zijn simpel, onverwacht, concreet, geloofwaardig en emotioneel, en vertellen vaak een verhaal.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-065",
+    "les": "2.1",
+    "kennis": [
+      "Requirements"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Met welke woordsoort beschrijf je een niet-functionele requirement meestal?",
+    "opties": [
+      "Bijvoeglijke naamwoorden, zoals snel, betrouwbaar en toegankelijk",
+      "Werkwoorden, zoals zoeken, opslaan en verwijderen",
+      "Eigennamen, zoals de naam van de persona",
+      "Telwoorden, zoals één, twee en drie"
+    ],
+    "uitleg": "Functionele requirements beschrijf je met werkwoorden (wat het systeem doet), niet-functionele met bijvoeglijke naamwoorden (hoe goed).",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-066",
+    "les": "2.1",
+    "kennis": [
+      "Requirements"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "De reader noemt requirements een brug. Tussen welke twee partijen?",
+    "opties": [
+      "De business en het ontwikkelteam",
+      "De ontwerper en de testpersoon",
+      "De primary en de secondary persona",
+      "De product owner en de concurrent"
+    ],
+    "uitleg": "Requirements zijn de eisen waaraan het product moet voldoen en verbinden de business met het ontwikkelteam.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-067",
+    "les": "2.1",
+    "kennis": [
+      "Requirements"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke rij bevat de drie succesfactoren voor requirements uit de reader?",
+    "opties": [
+      "Goede specificaties, het managen van wijzigingen en voldoende gebruikersinbreng",
+      "Een groot budget, veel tijd en een ervaren team",
+      "Mooie schermen, snelle servers en weinig bugs",
+      "Een lange lijst, veel details en vaste eisen"
+    ],
+    "uitleg": "De reader noemt kwalitatief goede specificaties, het managen van wijzigingen en voldoende gebruikersinbreng.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-068",
+    "les": "2.1",
+    "kennis": [
+      "Requirements",
+      "FURPS"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "\"De app is 99,9% van de tijd beschikbaar en geeft bij elke storing dezelfde melding.\" Bij welke letter van FURPS hoort deze eis?",
+    "opties": [
+      "Reliability",
+      "Functionality",
+      "Usability",
+      "Supportability"
+    ],
+    "uitleg": "Reliability gaat over faalfrequentie, betrouwbaarheid, voorspelbaarheid en nauwkeurigheid.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-069",
+    "les": "2.1",
+    "kennis": [
+      "Wireflows"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat teken je in een wireflow nog níet?",
+    "opties": [
+      "De losse componenten en het uiterlijk van elk scherm",
+      "De schermen waar de gebruiker langskomt",
+      "De overgangen van het ene scherm naar het andere",
+      "De weg terug naar een eerder scherm"
+    ],
+    "uitleg": "Een wireflow visualiseert de user flow: hoe je van scherm naar scherm komt. De losse componenten komen later.",
+    "bron": "Reader, les 2.1"
+  },
+  {
+    "id": "gi-070",
+    "les": "2.2",
+    "kennis": [
+      "Wireframes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Welk soort wireframes toont deze figuur?",
+    "opties": [
+      "Low-fidelity: schetsachtig, zwart-wit en met basisvormen",
+      "Medium-fidelity: met definitieve typografie en echte labels",
+      "High-fidelity: met kleuren, afbeeldingen en echte tekst",
+      "Een klikbaar prototype"
+    ],
+    "uitleg": "De schermen zijn met de hand geschetst, zwart-wit, met kruisvlakken in plaats van afbeeldingen. Dat is low-fidelity.",
+    "beeld": "wireframe-lowfi.png",
+    "bron": "Reader, les 2.2"
+  },
+  {
+    "id": "gi-071",
+    "les": "2.2",
+    "kennis": [
+      "Wireframes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "De figuur toont twee versies van dezelfde pagina. Wat is er aan de rechterversie toegevoegd?",
+    "opties": [
+      "Visuele details: kleuren, afbeeldingen en echte inhoud",
+      "De navigatie tussen de schermen",
+      "De functionele requirements",
+      "De acceptatiecriteria"
+    ],
+    "uitleg": "Links staat een medium-fidelity wireframe, rechts de high-fidelity versie. Die is bijna definitief, met kleur, beeld en echte tekst.",
+    "beeld": "wireframe-medium-high.png",
+    "bron": "Reader, les 2.2"
+  },
+  {
+    "id": "gi-072",
+    "les": "2.2",
+    "kennis": [
+      "Wireframes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Voor welke activiteiten gebruik je high-fidelity wireframes volgens de reader?",
+    "opties": [
+      "Gebruikerstests, klantfeedback en afstemming met stakeholders, vlak voor ontwikkeling",
+      "Brainstormen en snel lay-outopties verkennen",
+      "Het clusteren van interviewresultaten",
+      "Het bepalen van de strategie"
+    ],
+    "uitleg": "High-fidelity hoort bij de late ontwerpfase. Brainstormen en snel verkennen doe je met low-fidelity.",
+    "bron": "Reader, les 2.2"
+  },
+  {
+    "id": "gi-073",
+    "les": "2.2",
+    "kennis": [
+      "Wireframes",
+      "Vijf lagen van Garrett"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Tussen welke twee lagen van Garrett bewegen wireframes zich, van low- naar high-fidelity?",
+    "opties": [
+      "Van skeleton naar surface",
+      "Van strategy naar scope",
+      "Van scope naar structure",
+      "Van surface naar strategy"
+    ],
+    "uitleg": "Low-fidelity wireframes horen bij de skeleton-laag, high-fidelity bij surface. Wireflows horen bij structure.",
+    "bron": "Reader, les 2.2"
+  },
+  {
+    "id": "gi-074",
+    "les": "2.3",
+    "kennis": [
+      "Design patterns"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat is een design pattern?",
+    "opties": [
+      "Een standaardoplossing voor een veelvoorkomend probleem",
+      "Een unieke oplossing die speciaal voor één product bedacht is",
+      "Een fout die veel ontwerpers maken",
+      "Een huisstijl met vaste kleuren en lettertypen"
+    ],
+    "uitleg": "Een design pattern is een bewezen, herbruikbare oplossing. De reader noemt zelfs de draaideur als voorbeeld.",
+    "bron": "Reader, les 2.3"
+  },
+  {
+    "id": "gi-075",
+    "les": "2.3",
+    "kennis": [
+      "Design patterns"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Bekijk de webpagina. Welk persuasive pattern wijzen de rode pijlen aan?",
+    "opties": [
+      "Urgency: de aanbiedingen gelden alleen vandaag of tot een einddatum",
+      "Social proof: andere klanten bevelen het product aan",
+      "Decoy effect: een dummy-optie maakt de middelste aantrekkelijk",
+      "Bevestigingsschaamte: de weigerknop is kleinerend geformuleerd"
+    ],
+    "uitleg": "\"Today only\" en \"Ends April 6\" zetten tijdsdruk op de aankoop. Dat is urgency.",
+    "beeld": "pattern-urgency.png",
+    "bron": "Reader, les 2.3"
+  },
+  {
+    "id": "gi-076",
+    "les": "2.3",
+    "kennis": [
+      "Dark patterns"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Op deze downloadpagina staat een grote groene knop die naar een andere aanbieder leidt dan de software waarvoor je kwam. Welk dark pattern is dit?",
+    "opties": [
+      "Vermomde advertentie",
+      "Bevestigingsschaamte",
+      "Urgency and scarcity",
+      "Social proof"
+    ],
+    "uitleg": "De opvallendste knop is een advertentie die eruitziet als de echte downloadknop.",
+    "beeld": "pattern-download.png",
+    "bron": "Reader, les 2.3"
+  },
+  {
+    "id": "gi-077",
+    "les": "2.3",
+    "kennis": [
+      "Dark patterns"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Bekijk de melding. Wat maakt dit tot een dark pattern?",
+    "opties": [
+      "De weigeroptie is zo geformuleerd dat je je schuldig of dom voelt als je nee kiest",
+      "De knop Allow is een vermomde advertentie",
+      "Er staat een timer bij die tijdsdruk geeft",
+      "Er worden beoordelingen van andere gebruikers getoond"
+    ],
+    "uitleg": "Dit is bevestigingsschaamte: de opt-out (\"no, I don't want to stay alive\") is kleinerend geformuleerd.",
+    "beeld": "pattern-notificaties.png",
+    "bron": "Reader, les 2.3"
+  },
+  {
+    "id": "gi-078",
+    "les": "2.3",
+    "kennis": [
+      "Design patterns",
+      "Dark patterns"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat is het wezenlijke verschil tussen een persuasive pattern en een dark pattern?",
+    "opties": [
+      "Een dark pattern laat gebruikers opzettelijk iets doen wat ze eigenlijk niet willen",
+      "Een persuasive pattern is verboden en een dark pattern niet",
+      "Een dark pattern komt alleen voor in apps, een persuasive pattern alleen op websites",
+      "Er is geen verschil; het zijn twee namen voor hetzelfde"
+    ],
+    "uitleg": "Persuasive patterns beïnvloeden gedrag met psychologische principes. Dark patterns misleiden opzettelijk, bijvoorbeeld met onvindbare afmeldopties.",
+    "bron": "Reader, les 2.3"
+  },
+  {
+    "id": "gi-079",
+    "les": "2.3",
+    "kennis": [
+      "WCAG"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Een site werkt ook goed met een schermlezer en blijft bruikbaar als browsers en hulpmiddelen veranderen. Welk WCAG-principe is dit?",
+    "opties": [
+      "Robuust",
+      "Waarneembaar",
+      "Bedienbaar",
+      "Begrijpelijk"
+    ],
+    "uitleg": "Robuust betekent toegankelijk blijven bij veranderende technologie, zoals schermlezers.",
+    "bron": "Reader, les 2.3"
+  },
+  {
+    "id": "gi-080",
+    "les": "2.3",
+    "kennis": [
+      "WCAG"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Eenvoudige taal en een navigatie die op elke pagina hetzelfde werkt, vallen onder welk WCAG-principe?",
+    "opties": [
+      "Begrijpelijk",
+      "Waarneembaar",
+      "Bedienbaar",
+      "Robuust"
+    ],
+    "uitleg": "Begrijpelijk gaat over duidelijke inhoud, eenvoudige taal en consistente navigatie.",
+    "bron": "Reader, les 2.3"
+  }
+]

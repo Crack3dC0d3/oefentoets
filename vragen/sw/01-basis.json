@@ -1,0 +1,346 @@
+[
+  {
+    "id": "sw-001",
+    "les": "1.1",
+    "kennis": [
+      "Input en output",
+      "Variabelen en datatypes"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "De gebruiker typt `18` bij `leeftijd = input(\"Leeftijd: \")`. Daarna staat er `print(leeftijd + 1)`. Wat gebeurt er?",
+    "opties": [
+      "Er komt een `TypeError`",
+      "Er wordt `19` geprint",
+      "Er wordt `181` geprint",
+      "Er wordt `18.0` geprint"
+    ],
+    "uitleg": "`input()` geeft altijd een string terug. Een string en een getal optellen kan niet; je moet eerst typecasten met `int()`.",
+    "bron": "Reader, §1.1"
+  },
+  {
+    "id": "sw-002",
+    "les": "1.2",
+    "kennis": [
+      "Operatoren"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat leveren `65 // 4` en `65 % 4` op?",
+    "opties": [
+      "`16` en `1`",
+      "`16.25` en `1`",
+      "`17` en `0.25`",
+      "`1` en `16`"
+    ],
+    "uitleg": "`//` is vloerdeling (hoe vaak past het, zonder afronding), `%` is modulo (de rest). Een gewone `/` geeft altijd een float.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-003",
+    "les": "1.3",
+    "kennis": [
+      "Lussen"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Over welke waarden loopt `range(2, 8, 2)`?",
+    "opties": [
+      "2, 4, 6",
+      "2, 4, 6, 8",
+      "2, 3, 4, 5, 6, 7",
+      "0, 2, 4, 6"
+    ],
+    "uitleg": "De eindwaarde doet niet mee; het derde getal is de stapgrootte.",
+    "bron": "Reader, §1.3"
+  },
+  {
+    "id": "sw-004",
+    "les": "1.2",
+    "kennis": [
+      "Operatoren"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat is de uitkomst van `True or False and False`?",
+    "opties": [
+      "`True`, want `and` gaat voor `or`",
+      "`False`, want Python rekent van links naar rechts",
+      "Een foutmelding, want haakjes zijn verplicht",
+      "`None`"
+    ],
+    "uitleg": "Eerst `False and False` → `False`, daarna `True or False` → `True`. Gebruik haakjes voor de duidelijkheid.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-005",
+    "les": "2.3",
+    "kennis": [
+      "Lists"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Gegeven `attracties = [\"Python\", \"Draak\", \"Vortex\"]`. Wat geeft `attracties[-1]`?",
+    "opties": [
+      "`\"Vortex\"`",
+      "`\"Python\"`",
+      "`\"Draak\"`",
+      "Een foutmelding, want een index kan niet negatief zijn"
+    ],
+    "uitleg": "De index begint bij 0; `-1` is het laatste element en `-2` het een-na-laatste.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "sw-006",
+    "les": "2.3",
+    "kennis": [
+      "Lists"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Welke list-functie verwijdert een element op index én geeft de verwijderde waarde terug?",
+    "opties": [
+      "`pop`",
+      "`remove`",
+      "`clear`",
+      "`index`"
+    ],
+    "uitleg": "`remove` verwijdert op waarde, `clear` maakt de hele lijst leeg en `index` zoekt alleen op.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "sw-007",
+    "les": "2.3",
+    "kennis": [
+      "Dictionaries"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Je wilt in één for-lus over een dictionary zowel de key als de value hebben. Waarover loop je?",
+    "opties": [
+      "Over `.items()`",
+      "Over de dictionary zelf",
+      "Over `.values()`",
+      "Over `.get()`"
+    ],
+    "uitleg": "Loop je over de dictionary zelf, dan krijg je alleen de keys; `.values()` geeft alleen de values.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "sw-008",
+    "les": "2.3",
+    "kennis": [
+      "JSON"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Waarin wordt de Python-waarde `None` vertaald in JSON?",
+    "opties": [
+      "`null`",
+      "`\"None\"`",
+      "`false`",
+      "`0`"
+    ],
+    "uitleg": "Verder: `dict` → object, `list` → array, `True`/`False` → `true`/`false`.",
+    "bron": "Reader, §2.3"
+  },
+  {
+    "id": "sw-009",
+    "les": "2.4",
+    "kennis": [
+      "Scope",
+      "Trace and Explain"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat print dit programma?",
+    "code": "x = 5\n\ndef verander():\n    x = 10\n    return x\n\nverander()\nprint(x)",
+    "opties": [
+      "`5`",
+      "`10`",
+      "`15`",
+      "Een foutmelding, want `x` bestaat twee keer"
+    ],
+    "uitleg": "De `x` in de functie is lokaal en bestaat alleen daarbinnen. De globale `x` blijft 5; de teruggegeven 10 wordt nergens opgevangen.",
+    "bron": "Reader, §2.4"
+  },
+  {
+    "id": "sw-010",
+    "les": "1.2",
+    "kennis": [
+      "MoSCoW"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een requirement wordt alleen gebouwd \"als er tijd over is\". Welke MoSCoW-prioriteit is dat?",
+    "opties": [
+      "Could have",
+      "Must have",
+      "Should have",
+      "Won't have"
+    ],
+    "uitleg": "Should have is belangrijk maar niet essentieel; Won't have doe je nu niet, misschien later.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-011",
+    "les": "1.2",
+    "kennis": [
+      "Testplan"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "De minimumleeftijd is 18. Je test met de leeftijden 17, 18 en 19. Welk soort testscenario is dit?",
+    "opties": [
+      "Edge cases",
+      "Happy flow",
+      "Niet-happy flow",
+      "Regressietest"
+    ],
+    "uitleg": "Edge cases testen de grenswaarden. De niet-happy flow test fouten van de gebruiker, zoals een leeg verplicht veld.",
+    "bron": "Reader, §1.2"
+  },
+  {
+    "id": "sw-012",
+    "les": "2.2",
+    "kennis": [
+      "Testsoorten"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Na een wijziging in de code herhaal je eerdere tests om te zien of de niet-gewijzigde delen nog werken. Welke test is dit?",
+    "opties": [
+      "Regressietest",
+      "Unittest",
+      "Functionele acceptatietest",
+      "Usability test"
+    ],
+    "uitleg": "Een unittest controleert de kleinste eenheid (een functie); de functionele acceptatietest toetst het hele systeem aan de functionele eisen met testscenario's.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "sw-013",
+    "les": "2.1",
+    "kennis": [
+      "SQL - SELECT"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Je wilt alle taken waarvan het veld `afgerond_op` leeg is. Welke WHERE-clausule is juist?",
+    "opties": [
+      "`WHERE afgerond_op IS NULL`",
+      "`WHERE afgerond_op = NULL`",
+      "`WHERE afgerond_op = ''`",
+      "`WHERE afgerond_op == NULL`"
+    ],
+    "uitleg": "Vergelijk nooit met `= NULL`. En `==` is Python; SQL vergelijkt met één `=`.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "sw-014",
+    "les": "2.1",
+    "kennis": [
+      "SQL - SELECT"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat vindt `WHERE naam LIKE '_m%'`?",
+    "opties": [
+      "Namen met een `m` als tweede teken",
+      "Namen die met een `m` beginnen",
+      "Namen die ergens een `m` bevatten",
+      "Namen van precies twee tekens"
+    ],
+    "uitleg": "`_` staat voor precies één teken, `%` voor nul of meer willekeurige tekens.",
+    "bron": "Reader, §2.1"
+  },
+  {
+    "id": "sw-015",
+    "les": "3.1",
+    "kennis": [
+      "SQL - INSERT, UPDATE en DELETE"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Je voert `UPDATE Taak SET status = 'klaar';` uit, zonder WHERE. Wat gebeurt er?",
+    "opties": [
+      "Elke rij in de tabel krijgt status 'klaar'",
+      "Het DBMS weigert de query",
+      "Alleen de eerste rij wordt gewijzigd",
+      "Er wordt een nieuwe rij toegevoegd"
+    ],
+    "uitleg": "`UPDATE` en `DELETE` gebruik je vrijwel altijd met `WHERE`; zonder raken ze elke rij. Terug kan alleen via een back-up.",
+    "bron": "Reader, §3.1"
+  },
+  {
+    "id": "sw-016",
+    "les": "2.2",
+    "kennis": [
+      "OTAP en Git"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "In welke OTAP-omgeving testen eindgebruikers (UAT) in een productie-achtige omgeving?",
+    "opties": [
+      "Acceptatie",
+      "Ontwikkeling",
+      "Test",
+      "Productie"
+    ],
+    "uitleg": "In Test draaien unit-, integratie- en systeemtests. Productie is de uitrol naar echte gebruikers.",
+    "bron": "Reader, §2.2"
+  },
+  {
+    "id": "sw-017",
+    "les": "1.4",
+    "kennis": [
+      "Domeinmodel"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat betekent de multipliciteit `1..*` in een domeinmodel?",
+    "opties": [
+      "Eén of meer",
+      "Nul of meer",
+      "Precies één",
+      "Nul of één"
+    ],
+    "uitleg": "`0..*` is nul of meer, `0..1` nul of één. De multipliciteit staat aan beide kanten van de associatie.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "sw-018",
+    "les": "1.4",
+    "kennis": [
+      "Use-casediagram"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Welke use case heeft de juiste granulariteit?",
+    "opties": [
+      "Reserveren hotelkamer",
+      "Controleren pincode",
+      "Invoeren selectiecriteria",
+      "Klikken op de zoekknop"
+    ],
+    "uitleg": "Een use case is een procestaak die in één keer wordt uitgevoerd. Te kleine use cases zijn de meest gemaakte fout en maken het diagram onoverzichtelijk.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "sw-019",
+    "les": "1.4",
+    "kennis": [
+      "Technisch ontwerp",
+      "Functioneel ontwerp"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "In welk document staan de technologiestack, de architectuur en het databaseontwerp?",
+    "opties": [
+      "Technisch ontwerp",
+      "Functioneel ontwerp",
+      "Testplan",
+      "Domeinmodel"
+    ],
+    "uitleg": "Het FO beschrijft wát de software doet (requirements, domeinmodel, use cases, schermontwerpen); het TO hoe het gebouwd wordt.",
+    "bron": "Reader, §1.4"
+  },
+  {
+    "id": "sw-020",
+    "les": "2.1",
+    "kennis": [
+      "SQL in Python"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "In welke vorm krijg je het resultaat van een SELECT-query terug via `database_wrapper`?",
+    "opties": [
+      "Als een list van dictionaries, met de kolomnamen als keys",
+      "Als één lange string",
+      "Als een dictionary met per kolom een list",
+      "Als een JSON-bestand op schijf"
+    ],
+    "uitleg": "Elk record is één dictionary. Vergeet niet de verbinding altijd te sluiten met `close()`.",
+    "bron": "Reader, §2.1"
+  }
+]

@@ -1,0 +1,1147 @@
+[
+  {
+    "id": "gi-096",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Uit welke kernpunten bestaat een persona volgens de reader vaak, naast een foto en een pakkende naam?",
+    "opties": [
+      "Doelen, behoeften, frustraties en gewoontes",
+      "Schermen, knoppen, kleuren en lettertypen",
+      "Fasen, activiteiten, emoties en touchpoints",
+      "Kernzin, acceptatiecriteria, prioriteit en schatting"
+    ],
+    "uitleg": "Het tweede rijtje hoort bij een ontwerp, het derde bij een customer journey en het vierde bij user stories en de backlog.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-097",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom worden persona's bij ICT-bedrijven vaak uitgeprint en opgehangen in de projectruimte?",
+    "opties": [
+      "Zo blijft de gebruiker in beeld en wordt het project niet alleen vanuit technische logica vormgegeven",
+      "Zo kan de opdrachtgever zien hoeveel onderzoek er is gedaan",
+      "Zo hoeft er geen gebruikersonderzoek meer gedaan te worden",
+      "Zo weten nieuwe teamleden wie hun collega's zijn"
+    ],
+    "uitleg": "Tijdens een overleg kan iemand naar de muur wijzen en vragen: 'Zou dit voor Sanne duidelijk zijn?'",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-098",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom is het visuele aspect van een persona belangrijk?",
+    "opties": [
+      "Iedereen in het team heeft meteen een beeld van de gebruiker, zonder lappen tekst te lezen",
+      "Een persona zonder foto is niet geldig",
+      "De foto bewijst dat de persona een echt persoon is",
+      "Met een foto hoef je geen doelen en frustraties te beschrijven"
+    ],
+    "uitleg": "De reader vergelijkt het met een profielkaart of 'paspoort' van je gebruiker. Een persona is juist géén echt persoon.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-099",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welk onderdeel van een persona geeft de basiscontext met leeftijd, locatie, opleidingsniveau en beroep?",
+    "opties": [
+      "Demografische informatie",
+      "Achtergrond",
+      "Gedrag en voorkeuren",
+      "Doelen en motivaties"
+    ],
+    "uitleg": "Achtergrond gaat dieper: professionele achtergrond, persoonlijke geschiedenis en levensstijl.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-100",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Bij welk onderdeel van een persona beschrijf je hoe iemand technologie gebruikt en welke producten hij verkiest?",
+    "opties": [
+      "Gedrag en voorkeuren",
+      "Uitdagingen en pijnpunten",
+      "Demografische informatie",
+      "Scenario's en gebruikscases"
+    ],
+    "uitleg": "Pijnpunten zijn de obstakels bij het bereiken van doelen; scenario's zijn concrete situaties met het product.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-101",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Een team gaat ervan uit dat oudere gebruikers slecht zijn met technologie en ontwerpt daarom een heel simpele app. Wat is volgens de reader het risico?",
+    "opties": [
+      "De oplossing past niet bij wat mensen echt nodig hebben, bijvoorbeeld hulp bij ingewikkelde wachtwoordprocedures",
+      "De app wordt te duur om te bouwen",
+      "Jongere gebruikers kunnen de app niet meer vinden",
+      "De app voldoet niet aan de huisstijl"
+    ],
+    "uitleg": "Een stereotype persona leunt op aannames en clichés. Veel ouderen kunnen prima met een smartphone overweg, maar lopen ergens anders op vast.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-102",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is het kernprobleem van een stereotype persona?",
+    "opties": [
+      "Hij is niet gebaseerd op onderzoek of echte ervaringen en versterkt vooroordelen",
+      "Hij bevat te veel details over één echte gebruiker",
+      "Hij past niet op één pagina",
+      "Hij beschrijft alleen de secondary gebruikers"
+    ],
+    "uitleg": "Hij klinkt herkenbaar, maar helpt je niet verder. Alleen persona's op basis van echte data sluiten aan bij de werkelijkheid.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-103",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat begrijp je dankzij een archetype persona, behalve wát gebruikers doen?",
+    "opties": [
+      "Waarom ze dat doen: hun drijfveren en emoties",
+      "Hoeveel gebruikers er in totaal zijn",
+      "Welke techniek er nodig is om het product te bouwen",
+      "Hoeveel het product mag kosten"
+    ],
+    "uitleg": "Een archetype legt patronen in gedrag, doelen en motivaties bloot, gevonden met interviews, observaties en data-analyse.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-104",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Hoe ga je om met een secondary persona?",
+    "opties": [
+      "Je houdt hem in gedachten, maar hoeft niet alles volledig op hem af te stemmen",
+      "Je negeert hem tot de primary persona tevreden is",
+      "Je ontwerpt een apart product voor hem",
+      "Je geeft zijn wensen dezelfde prioriteit als die van de primary persona"
+    ],
+    "uitleg": "Secondary persona's zijn ook belangrijk, maar sommige wensen krijgen net wat minder prioriteit.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-105",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is de eis in stap 5 van het stappenplan, 'maak de persona visueel en overzichtelijk'?",
+    "opties": [
+      "De persona past op één pagina, met een duidelijke lay-out en goed leesbare kernpunten",
+      "De persona heeft minstens drie pagina's met onderbouwing",
+      "De persona bevat een foto van een echte gebruiker",
+      "De persona is uitgewerkt als klikbaar prototype"
+    ],
+    "uitleg": "Gebruik iconen en een stock- of fictieve profielfoto: de persona is geen echt persoon.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-106",
+    "les": "1.3",
+    "kennis": [
+      "User persona"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat doe je in stap 2 van het stappenplan, 'analyseer het gedrag en de motivaties'?",
+    "opties": [
+      "Patronen zoeken in wat gebruikers zeggen, doen, denken en voelen",
+      "Interviews en enquêtes afnemen",
+      "De persona een naam en een quote geven",
+      "De persona laten reviewen door anderen"
+    ],
+    "uitleg": "Interviews afnemen is stap 1, een naam geven stap 4 en laten reviewen stap 6.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-107",
+    "les": "1.3",
+    "kennis": [
+      "User persona",
+      "HCD en UCD"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waar draait het om bij human centered design, volgens de inleiding van les 1.3?",
+    "opties": [
+      "Om de mens die met het product gaat werken: je ontwerpt voor de gebruiker, niet voor de techniek",
+      "Om de nieuwste techniek zo goed mogelijk te benutten",
+      "Om zoveel mogelijk features in het product te krijgen",
+      "Om de lay-out van de schermen als eerste vast te leggen"
+    ],
+    "uitleg": "Features en lay-out zijn waar je misschien als eerste aan denkt, maar HCD begint bij de gebruiker.",
+    "bron": "Reader, les 1.3"
+  },
+  {
+    "id": "gi-108",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is het uiteindelijke doel van het opstellen van een customer journey?",
+    "opties": [
+      "Inzicht krijgen in hoe je de beleving van je klant kunt verbeteren",
+      "Vastleggen welke schermen de app krijgt",
+      "Bepalen welke gebruiker de primary persona is",
+      "Een adviesrapport schrijven voor de opdrachtgever"
+    ],
+    "uitleg": "De reader zegt uitdrukkelijk dat een customer journey geen adviesrapport is; verbeterpunten houd je beknopt.",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-109",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom geef je een customer journey zo visueel mogelijk weer, met kleuren, symbolen en iconen?",
+    "opties": [
+      "Om het pad overzichtelijk en aantrekkelijk te maken",
+      "Omdat tekst in een customer journey niet is toegestaan",
+      "Omdat de journey als wireframe dient",
+      "Omdat de opdrachtgever anders de persona niet herkent"
+    ],
+    "uitleg": "Het is niet alleen tekst, maar tekst mag er wel in.",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-110",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waar baseer je de customer journey op, net als bij de user persona?",
+    "opties": [
+      "Op onderzoek: interviews, klachten en observatie van het proces",
+      "Op je eigen ervaring met het product",
+      "Op wat de opdrachtgever verwacht",
+      "Op de journey van een concurrent"
+    ],
+    "uitleg": "Niet op je eigen aannames of onderbuikgevoel.",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-111",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "In het voorbeeld van Ravi staat: 'bladeren door de website → systeem niet gevonden → zoeken via de zoekbalk → systeem gevonden'. Welk onderdeel van de journey is dit?",
+    "opties": [
+      "De activiteiten binnen een fase",
+      "De fasen van de journey",
+      "De emoties van de gebruiker",
+      "De verbeterpunten"
+    ],
+    "uitleg": "De fase is hier 'zoeken naar het juiste systeem'; binnen die fase beschrijf je wat de gebruiker concreet doet en via welke kanalen.",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-112",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Ravi denkt: 'het is mij totaal niet duidelijk waar ik dit systeem moet zoeken'. Welke emotie koppelt de reader daaraan?",
+    "opties": [
+      "Frustratie",
+      "Hoop",
+      "Opluchting",
+      "Verveling"
+    ],
+    "uitleg": "Daarna volgt 'ik probeer het eens via de zoekbalk' (hoopvol) en 'ah, dit zal het wel zijn' (opluchting).",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-113",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Knelpunten blijken vaak al uit de activiteiten, gedachten en emoties. Wat raadt de reader toch aan?",
+    "opties": [
+      "Ze expliciet noteren, bijvoorbeeld in een eigen rij in de journey",
+      "Ze weglaten om de journey kort te houden",
+      "Ze in een apart rapport uitwerken",
+      "Ze vervangen door touchpoints"
+    ],
+    "uitleg": "Expliciet noteren werkt verhelderend. Het voorbeeld van Spotify in de reader doet dat overigens niet.",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-114",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is een touchpoint?",
+    "opties": [
+      "Een contactmoment tussen de persona en het product, de dienst of de organisatie",
+      "Een fase waarin de gebruiker vastloopt",
+      "Een knop in de app die de gebruiker aanraakt",
+      "Het moment waarop de gebruiker iets koopt"
+    ],
+    "uitleg": "Elk touchpoint beïnvloedt hoe iemand de organisatie ervaart, positief of negatief.",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-115",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom zijn touchpoints voor ICT'ers belangrijk?",
+    "opties": [
+      "Veel contactmomenten worden digitaal ontworpen of ondersteund, zoals websites en apps",
+      "Touchpoints bepalen welke programmeertaal je gebruikt",
+      "Elk touchpoint moet een eigen database krijgen",
+      "Alleen digitale contactmomenten tellen als touchpoint"
+    ],
+    "uitleg": "Een goed touchpoint geeft duidelijkheid en gebruiksgemak, een slecht touchpoint frustratie. Het contact hoeft niet digitaal te zijn.",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-116",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Welke fasen onderscheidt de reader in het voorbeeld van Ravi die zich inschrijft voor een projectgroep?",
+    "opties": [
+      "Ontdekken, zoeken naar het systeem, inloggen, projectgroep kiezen en bevestiging ontvangen",
+      "Analyseren, ontwerpen, realiseren en testen",
+      "Strategy, scope, structure, skeleton en surface",
+      "Planning, voorbereiding, uitvoering en afronding"
+    ],
+    "uitleg": "Welke fasen je kiest hangt af van de context. Het derde rijtje zijn de vijf lagen van Garrett.",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-117",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat staat er in het laatste stap, 'visualiseer de reis', bij elkaar in één overzicht?",
+    "opties": [
+      "Fasen, activiteiten, gedachten, emoties, knel- en verbeterpunten en touchpoints",
+      "Alleen de fasen en de emotielijn",
+      "De wireframes van alle schermen",
+      "De user stories met hun acceptatiecriteria"
+    ],
+    "uitleg": "Dat kan op papier, in een digitale tool of met post-its.",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-118",
+    "les": "1.4",
+    "kennis": [
+      "Customer journey"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Waarom heet het een 'customer' journey, terwijl ICT'ers meestal over een gebruiker spreken?",
+    "opties": [
+      "Organisaties gebruiken het vaak om in kaart te brengen hoe 'de klant' hun product of dienst beleeft",
+      "Het model geldt alleen voor webshops",
+      "Alleen betalende gebruikers worden meegenomen",
+      "De term is bedacht voor de afdeling klantenservice"
+    ],
+    "uitleg": "In de ICT stel je de journey op voor de gebruiker van je site of app, in de vorm van je user persona.",
+    "bron": "Reader, les 1.4"
+  },
+  {
+    "id": "gi-119",
+    "les": "2.2",
+    "kennis": [
+      "Wireframes",
+      "Vijf lagen van Garrett"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waarom noemt de reader de skeletlaag cruciaal?",
+    "opties": [
+      "Hij slaat de brug tussen abstracte plannen en een tastbaar ontwerp",
+      "Hij bepaalt de kleuren en lettertypen van het product",
+      "Hij legt de doelen van de organisatie vast",
+      "Hij is de laag die de gebruiker als enige ziet"
+    ],
+    "uitleg": "Kleuren en lettertypen horen bij de surface; de doelen bij strategy.",
+    "bron": "Reader, les 2.2"
+  },
+  {
+    "id": "gi-120",
+    "les": "2.2",
+    "kennis": [
+      "Wireframes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat laat een low-fidelity wireframe bewust weg?",
+    "opties": [
+      "Precieze afmetingen, typografie en visuele elementen",
+      "De basisstructuur van het scherm",
+      "De plaats van de onderdelen op het scherm",
+      "De functionaliteit van het scherm"
+    ],
+    "uitleg": "De focus ligt juist op basisstructuur, lay-out en functionaliteit, zonder visuele afleiding.",
+    "bron": "Reader, les 2.2"
+  },
+  {
+    "id": "gi-121",
+    "les": "2.2",
+    "kennis": [
+      "Wireframes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat is er in een medium-fidelity wireframe al wel uitgewerkt, en wat nog niet?",
+    "opties": [
+      "Wel lay-out, typografie en knoppen; nog geen definitieve kleuren of visuele stijlen",
+      "Wel kleuren en afbeeldingen; nog geen knoppen",
+      "Wel werkelijke teksten en animaties; nog geen lay-out",
+      "Wel de visuele stijl; nog geen navigatie"
+    ],
+    "uitleg": "Soms staan er al werkelijke labels in, maar de inhoud is vaak nog placeholder.",
+    "bron": "Reader, les 2.2"
+  },
+  {
+    "id": "gi-122",
+    "les": "2.2",
+    "kennis": [
+      "Wireframes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "In een wireframe staat 'Lorem ipsum' op de plek van de tekst. Wat is dat, en bij welk niveau noemt de reader het?",
+    "opties": [
+      "Placeholder-inhoud; bij medium-fidelity",
+      "De definitieve tekst; bij high-fidelity",
+      "Een foutmelding; bij low-fidelity",
+      "Een design pattern; bij de surfacelaag"
+    ],
+    "uitleg": "High-fidelity gebruikt werkelijke tekst.",
+    "bron": "Reader, les 2.2"
+  },
+  {
+    "id": "gi-123",
+    "les": "2.2",
+    "kennis": [
+      "Wireframes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "In welke fase van het ontwerptraject gebruik je medium-fidelity wireframes?",
+    "opties": [
+      "In de middenfase, om gebruiksscenario's af te stemmen en interacties te verhelderen",
+      "Helemaal aan het begin, om te brainstormen",
+      "In de late fase, net voor de ontwikkeling",
+      "Na de oplevering, om het product te documenteren"
+    ],
+    "uitleg": "Brainstormen doe je met low-fidelity; net voor de ontwikkeling gebruik je high-fidelity.",
+    "bron": "Reader, les 2.2"
+  },
+  {
+    "id": "gi-124",
+    "les": "2.2",
+    "kennis": [
+      "Wireframes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wat heeft een ontwikkelaar aan high-fidelity wireframes?",
+    "opties": [
+      "Een gedetailleerde en nauwkeurige specificatie van het ontwerp en de interacties",
+      "Een snelle schets om over te brainstormen",
+      "Een overzicht van de requirements met prioriteit",
+      "Een lijst met user stories voor de backlog"
+    ],
+    "uitleg": "Ze laten zien hoe het eindproduct er visueel en functioneel uit gaat zien, inclusief knoppen, links en animaties.",
+    "bron": "Reader, les 2.2"
+  },
+  {
+    "id": "gi-125",
+    "les": "2.2",
+    "kennis": [
+      "Wireframes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Welke tools noemt de reader om wireframes te maken?",
+    "opties": [
+      "Balsamiq Wireframes en draw.io, of uitgebreider Figma en Adobe XD",
+      "Trello en Jira",
+      "Teams en Discord",
+      "Excel en Word"
+    ],
+    "uitleg": "Trello en Jira noemt de reader voor het bijhouden van user stories; Teams en Discord voor testen op afstand.",
+    "bron": "Reader, les 2.2"
+  },
+  {
+    "id": "gi-126",
+    "les": "2.2",
+    "kennis": [
+      "Wireframes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waarom zet je grofmazige wireframes en wireflows juist in voor vroege tests met klanten?",
+    "opties": [
+      "Ze zijn 'goedkoop' om mee te testen, zodat je fundamentele fouten vroeg kunt corrigeren",
+      "Ze lijken het meest op het eindproduct",
+      "Klanten begrijpen alleen zwart-witte schetsen",
+      "Ze zijn verplicht in elk project"
+    ],
+    "uitleg": "Hoe later je een fundamentele fout vindt, hoe meer werk je weggooit.",
+    "bron": "Reader, les 2.2"
+  },
+  {
+    "id": "gi-127",
+    "les": "2.2",
+    "kennis": [
+      "Wireframes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Krijgt elk project precies één set low-, medium- én high-fidelity wireframes?",
+    "opties": [
+      "Nee: je kiest als professional bewust welke versies je in een project toepast",
+      "Ja: de drie niveaus bouwen altijd op elkaar voort",
+      "Ja, maar alleen bij agile projecten",
+      "Nee: high-fidelity wordt in de praktijk nooit gemaakt"
+    ],
+    "uitleg": "De reader vraagt om een bewuste keuze per project.",
+    "bron": "Reader, les 2.2"
+  },
+  {
+    "id": "gi-128",
+    "les": "2.2",
+    "kennis": [
+      "Wireframes",
+      "Vijf lagen van Garrett"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Op welke laag van het vijflagenmodel zit je eigenlijk al bij high-fidelity wireframes?",
+    "opties": [
+      "Surface",
+      "Skeleton",
+      "Structure",
+      "Scope"
+    ],
+    "uitleg": "Met kleuren, afbeeldingen en werkelijke tekst ben je bij de zichtbare buitenkant. Low-fidelity hoort bij skeleton.",
+    "bron": "Reader, les 2.2"
+  },
+  {
+    "id": "gi-129",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Waar draait usability om volgens de reader?",
+    "opties": [
+      "Bruikbaarheid: het werkt makkelijk en prettig voor alle beoogde gebruikers, liefst zonder moeite",
+      "Uiterlijk: het product ziet er modern uit",
+      "Volledigheid: het product heeft alle denkbare functies",
+      "Snelheid: de pagina's laden binnen een seconde"
+    ],
+    "uitleg": "Er bestaat niet zoiets als een gebruiker die een websitehandleiding leest.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-130",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Analyseren",
+    "vraag": "Wat is volgens de reader de 'eerste verdedigingslinie' van een gebruiker die een frustrerende omgeving tegenkomt?",
+    "opties": [
+      "Vertrekken: er zijn genoeg andere websites",
+      "De helpsectie openen",
+      "Een klacht indienen",
+      "Het opnieuw proberen"
+    ],
+    "uitleg": "En de eerste commerciële wet: als gebruikers het product niet kunnen vinden, kunnen ze het ook niet kopen.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-131",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Tijdens het uploaden van foto's laat een voortgangsbalk zien hoe ver het is. Welke heuristiek is dit?",
+    "opties": [
+      "Zichtbaarheid van systeemstatus",
+      "Foutpreventie",
+      "Flexibiliteit en efficiëntie van gebruik",
+      "Herkenning in plaats van herinnering"
+    ],
+    "uitleg": "Het systeem houdt de gebruiker op de hoogte met tijdige feedback.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-132",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Je verwijdert een bestand door het naar een prullenbak op het bureaublad te slepen. Van welke heuristiek is dit het voorbeeld in de reader?",
+    "opties": [
+      "Overeenstemming tussen systeem en de echte wereld",
+      "Consistentie en standaarden",
+      "Gebruikerscontrole en vrijheid",
+      "Esthetisch en minimalistisch ontwerp"
+    ],
+    "uitleg": "Het systeem gebruikt een concept dat de gebruiker uit het echte leven kent.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-133",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een webshop gebruikt het bekende winkelwagen-icoon voor de winkelmand. Welke heuristiek volgt hij daarmee?",
+    "opties": [
+      "Consistentie en standaarden",
+      "Overeenstemming tussen systeem en de echte wereld",
+      "Zichtbaarheid van systeemstatus",
+      "Hulp en documentatie"
+    ],
+    "uitleg": "De reader noemt dit bij consistentie: gebruikers hoeven niet te raden, omdat het zo werkt als bij de meeste webshops. Ook dezelfde kleuren en lettertypen op elk scherm vallen hieronder.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-134",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Je wilt een formulier verzenden en krijgt een waarschuwing dat er nog verplichte velden leeg zijn. Welke heuristiek is dit volgens de reader?",
+    "opties": [
+      "Foutpreventie",
+      "Helpen bij het herkennen en herstellen van fouten",
+      "Gebruikerscontrole en vrijheid",
+      "Zichtbaarheid van systeemstatus"
+    ],
+    "uitleg": "De waarschuwing voorkomt dat de fout gemaakt wordt. Bij 'herstellen van fouten' gaat het om een duidelijke melding nadat het is misgegaan.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-135",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een tekstverwerker ondersteunt Ctrl+C en Ctrl+V. Welke heuristiek hoort daarbij?",
+    "opties": [
+      "Flexibiliteit en efficiëntie van gebruik",
+      "Herkenning in plaats van herinnering",
+      "Consistentie en standaarden",
+      "Gebruikerscontrole en vrijheid"
+    ],
+    "uitleg": "Sneltoetsen maken ervaren gebruikers sneller, terwijl beginners de menu's kunnen blijven gebruiken.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-136",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Een betaalpagina toont alleen naam, kaartnummer en vervaldatum. Waarom verhoogt dat de bruikbaarheid?",
+    "opties": [
+      "Elke extra informatie-eenheid concurreert met de relevante informatie",
+      "Minder velden laden sneller",
+      "Gebruikers vertrouwen korte pagina's meer",
+      "Extra velden zijn in strijd met de privacywet"
+    ],
+    "uitleg": "Dit is esthetisch en minimalistisch ontwerp: vermijd onnodige informatie of elementen.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-137",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Aan welke drie eisen moet een foutmelding voldoen volgens de heuristiek over het herstellen van fouten?",
+    "opties": [
+      "Eenvoudige taal, precies aangeven wat het probleem is, en een suggestie voor de oplossing",
+      "Een foutcode, een tijdstip en de naam van de module",
+      "Rode kleur, hoofdletters en een geluidssignaal",
+      "Kort, technisch en zonder vervolgstap"
+    ],
+    "uitleg": "'Uw wachtwoord moet minstens 8 tekens bevatten' in plaats van alleen 'Fout'.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-138",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat is het doel van de heuristiek 'herkenning in plaats van herinnering'?",
+    "opties": [
+      "De cognitieve belasting verlagen door objecten, acties en opties zichtbaar te maken",
+      "Gebruikers trainen om de functies te onthouden",
+      "Het aantal schermen in een product verkleinen",
+      "Foutmeldingen in gewone taal schrijven"
+    ],
+    "uitleg": "Wie kan kiezen uit wat hij ziet, hoeft niets te onthouden of zelf te bedenken.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-139",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wie stelde de tien usability-heuristieken op, en wanneer?",
+    "opties": [
+      "Jakob Nielsen, in 1994",
+      "Jesse James Garrett, in 2011",
+      "Don Norman, in 1988",
+      "Tim Berners-Lee, in 1989"
+    ],
+    "uitleg": "Garrett is van de vijf lagen van ontwerp.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-140",
+    "les": "3.1",
+    "kennis": [
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Aan welke eisen moet documentatie voldoen volgens de heuristiek 'hulp en documentatie'?",
+    "opties": [
+      "Makkelijk te doorzoeken en gericht op de taak van de gebruiker",
+      "Zo volledig mogelijk en op alfabetische volgorde",
+      "Alleen beschikbaar als pdf-handleiding",
+      "Geschreven voor ontwikkelaars"
+    ],
+    "uitleg": "Bijvoorbeeld een zoekbalk in de helpsectie waar je 'Hoe wijzig ik mijn wachtwoord?' kunt intypen.",
+    "bron": "Reader, les 3.1"
+  },
+  {
+    "id": "gi-141",
+    "les": "3.2",
+    "kennis": [
+      "Usability testing"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Wanneer test je je ontwerpkeuzes volgens de reader bij voorkeur?",
+    "opties": [
+      "Voordat je de applicatie helemaal gaat of laat maken",
+      "Nadat de applicatie in productie staat",
+      "Alleen als gebruikers klagen",
+      "Tijdens het schrijven van de requirements"
+    ],
+    "uitleg": "Testen kan al op schetsen. Ook bij aanpassingen aan bestaande producten blijft het relevant.",
+    "bron": "Reader, les 3.2"
+  },
+  {
+    "id": "gi-142",
+    "les": "3.2",
+    "kennis": [
+      "Usability testing"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Wat is het doel van een usability test?",
+    "opties": [
+      "Ontdekken waar gebruikers vastlopen en wat beter kan, of vaststellen dat het ontwerp aansluit bij de doelgroep",
+      "Controleren of de code geen bugs bevat",
+      "Meten hoe snel de server reageert",
+      "De opdrachtgever laten zien hoe het product werkt"
+    ],
+    "uitleg": "Je observeert echte of representatieve gebruikers die realistische taken uitvoeren.",
+    "bron": "Reader, les 3.2"
+  },
+  {
+    "id": "gi-143",
+    "les": "3.2",
+    "kennis": [
+      "Usability testing"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Met wie test je volgens de reader, en met hoeveel per ronde?",
+    "opties": [
+      "Met representatieve eindgebruikers; vijf of meer levert vaak al het leeuwendeel van de problemen op",
+      "Met de ontwerpers en ontwikkelaars; twee is genoeg",
+      "Met de opdrachtgever; één is genoeg",
+      "Met minstens vijftig willekeurige mensen"
+    ],
+    "uitleg": "Ontwerpers en ontwikkelaars kennen het product te goed om te zien waar een gebruiker vastloopt.",
+    "bron": "Reader, les 3.2"
+  },
+  {
+    "id": "gi-144",
+    "les": "3.2",
+    "kennis": [
+      "Usability testing"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Waarom laat je deelnemers realistische scenario's uitvoeren in plaats van losse handelingen?",
+    "opties": [
+      "Mensen gebruiken een app altijd met een achterliggend doel",
+      "Losse handelingen duren te lang",
+      "Scenario's zijn makkelijker na te kijken",
+      "Deelnemers mogen de app anders niet zien"
+    ],
+    "uitleg": "Je installeert geen app om alleen een product te zoeken zonder dat je er iets mee wilt.",
+    "bron": "Reader, les 3.2"
+  },
+  {
+    "id": "gi-145",
+    "les": "3.2",
+    "kennis": [
+      "Usability testing",
+      "Wireframes"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "Op welke niveaus van uitwerking kun je een usability test doen?",
+    "opties": [
+      "Op low-fidelity (schetsen), medium-fidelity (klikbare wireframes) en high-fidelity (bijna-af product)",
+      "Alleen op een werkend eindproduct",
+      "Alleen op high-fidelity wireframes",
+      "Alleen op papier"
+    ],
+    "uitleg": "Hoe hoger het niveau, hoe meer tijd het kost om het ontwerp eerst te maken.",
+    "bron": "Reader, les 3.2"
+  },
+  {
+    "id": "gi-146",
+    "les": "3.2",
+    "kennis": [
+      "Usability testing"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Welk risico noemt de reader bij de think-aloudmethode?",
+    "opties": [
+      "De testpersoon wil slim overkomen en is meer bezig met de opname dan met de test",
+      "De test duurt twee keer zo lang",
+      "De facilitator kan niet meer observeren",
+      "De testpersoon onthoudt de taken niet"
+    ],
+    "uitleg": "Daarom bereid je de gebruiker in de introductie voor: hardop denken voelt onnatuurlijk.",
+    "bron": "Reader, les 3.2"
+  },
+  {
+    "id": "gi-147",
+    "les": "3.2",
+    "kennis": [
+      "Usability testing"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Waarom is think aloud een goedkope methode?",
+    "opties": [
+      "Je hebt er weinig extra middelen voor nodig",
+      "Je hebt geen testpersonen nodig",
+      "Je hoeft geen taken voor te bereiden",
+      "Je kunt het zonder ontwerp doen"
+    ],
+    "uitleg": "De testpersoon vertelt tijdens de taken wat hij denkt, verwacht of probeert. Meer dan dat vraagt het niet.",
+    "bron": "Reader, les 3.2"
+  },
+  {
+    "id": "gi-148",
+    "les": "3.2",
+    "kennis": [
+      "Usability testing"
+    ],
+    "activiteit": "Realiseren",
+    "vraag": "Welk deel van een testtaak lees je voor aan de testpersoon?",
+    "opties": [
+      "Het scenario",
+      "De succescriteria",
+      "De verwachte stappen",
+      "De te valideren heuristiek"
+    ],
+    "uitleg": "Succescriteria en verwachte stappen zijn alleen voor de facilitator; anders zeg je het antwoord voor.",
+    "bron": "Reader, les 3.2"
+  },
+  {
+    "id": "gi-149",
+    "les": "3.2",
+    "kennis": [
+      "Usability testing",
+      "Heuristieken van Nielsen"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "In het testscenario van de treinreis-app wordt bij de stap 'Zoeken' één heuristiek gevalideerd. Welke, en waar let je dan op?",
+    "opties": [
+      "Zichtbaarheid van systeemstatus: laat de app de voortgang zien, zodat de gebruiker niet meerdere keren op Zoeken tikt?",
+      "Foutpreventie: voorkomt de app dat je een verkeerd station kiest?",
+      "Consistentie: ziet de knop Zoeken er op elk scherm hetzelfde uit?",
+      "Minimalisme: staan er niet te veel filters op het scherm?"
+    ],
+    "uitleg": "Een test koppelt verwachte stappen aan de heuristieken die je ermee wilt valideren.",
+    "bron": "Reader, les 3.2"
+  },
+  {
+    "id": "gi-150",
+    "les": "3.2",
+    "kennis": [
+      "Usability testing"
+    ],
+    "activiteit": "Ontwerpen",
+    "vraag": "De reader raadt aan het testscenario als sjabloon in een spreadsheet te zetten. Welke gegevens neem je per test op om later terug te kunnen vinden wat er getest is?",
+    "opties": [
+      "De facilitator, de testpersoon en datum en tijdstip",
+      "Het budget en de planning",
+      "De versie van het besturingssysteem",
+      "De naam van de opdrachtgever"
+    ],
+    "uitleg": "Verwachte stappen en testresultaat zet je in kolommen naast elkaar, met per test een eigen kolom.",
+    "bron": "Reader, les 3.2"
+  },
+  {
+    "id": "gi-151",
+    "les": "3.3",
+    "kennis": [
+      "User stories en acceptatiecriteria"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "In welk standaardformat schrijf je de kernzin van een user story?",
+    "opties": [
+      "Als een … wil ik …, zodat ik …",
+      "Het systeem moet … kunnen …",
+      "Gegeven … wanneer … dan …",
+      "Wie … wat … waar … wanneer … waarom …"
+    ],
+    "uitleg": "Wie de gebruiker is, wat hij wil en waarom.",
+    "bron": "Reader, les 3.3"
+  },
+  {
+    "id": "gi-152",
+    "les": "3.3",
+    "kennis": [
+      "User stories en acceptatiecriteria"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Wat doe je met het deel 'zodat ik …' van de kernzin?",
+    "opties": [
+      "Je beargumenteert kort de meerwaarde van de aanpassing",
+      "Je beschrijft hoe het technisch gebouwd wordt",
+      "Je noemt de acceptatiecriteria",
+      "Je geeft de prioriteit aan"
+    ],
+    "uitleg": "Het 'waarom' maakt duidelijk wat de gebruiker eraan heeft.",
+    "bron": "Reader, les 3.3"
+  },
+  {
+    "id": "gi-153",
+    "les": "3.3",
+    "kennis": [
+      "User stories en acceptatiecriteria"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Waarvoor kun je acceptatiecriteria gebruiken, behalve om de story toetsbaar te maken?",
+    "opties": [
+      "Als leidraad bij een demonstratie aan belanghebbenden wanneer het punt wordt opgeleverd",
+      "Als vervanging van de kernzin",
+      "Als planning voor de sprint",
+      "Als persona voor het ontwerp"
+    ],
+    "uitleg": "Je loopt de criteria één voor één langs om te laten zien dat de story af is.",
+    "bron": "Reader, les 3.3"
+  },
+  {
+    "id": "gi-154",
+    "les": "3.3",
+    "kennis": [
+      "User stories en acceptatiecriteria"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Hoe moeten user stories geschreven zijn?",
+    "opties": [
+      "Eenvoudig en beknopt, zodat ontwikkelteam en klanten ze allebei begrijpen",
+      "Zo technisch mogelijk, zodat het ontwikkelteam direct kan bouwen",
+      "Zo uitgebreid mogelijk, zodat niets vergeten wordt",
+      "In de taal van de opdrachtgever, ongeacht wie ze leest"
+    ],
+    "uitleg": "Concentreer je op wat belangrijk is.",
+    "bron": "Reader, les 3.3"
+  },
+  {
+    "id": "gi-155",
+    "les": "3.3",
+    "kennis": [
+      "User stories en acceptatiecriteria"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Waarom zorg je dat user stories zichtbaar zijn, bijvoorbeeld op een whiteboard of in Trello of Jira?",
+    "opties": [
+      "Het bevordert de samenwerking, geeft transparantie en laat zien wanneer je te snel te veel verhalen toevoegt",
+      "Anders zijn ze niet rechtsgeldig",
+      "Zo kan de klant de code inzien",
+      "Zo hoeven er geen acceptatiecriteria meer bij"
+    ],
+    "uitleg": "Digitale tools houden bovendien de voortgang bij.",
+    "bron": "Reader, les 3.3"
+  },
+  {
+    "id": "gi-156",
+    "les": "3.3",
+    "kennis": [
+      "User stories en acceptatiecriteria"
+    ],
+    "activiteit": "Adviseren",
+    "vraag": "Zijn user stories alleen bruikbaar om aanbevelingen uit een usability test vast te leggen?",
+    "opties": [
+      "Nee: je kunt ze ook gebruiken voor nieuwe functionaliteit",
+      "Ja: ze beschrijven altijd een verbetering van iets bestaands",
+      "Ja: zonder testresultaat is er geen gebruiker",
+      "Nee: ze zijn alleen bedoeld voor nieuwe producten"
+    ],
+    "uitleg": "Het format werkt voor beide: een aanbeveling na een test én een nieuwe functie.",
+    "bron": "Reader, les 3.3"
+  },
+  {
+    "id": "gi-157",
+    "les": "3.3",
+    "kennis": [
+      "Product backlog"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wat is een product backlog?",
+    "opties": [
+      "Een lijst met werk voor het ontwikkelteam, gesorteerd op prioriteit",
+      "Een overzicht van alle bugs in het product",
+      "Een planning met vaste deadlines per taak",
+      "Een archief van afgeronde user stories"
+    ],
+    "uitleg": "De belangrijkste items staan bovenaan, zodat het team weet wat het eerst moet leveren.",
+    "bron": "Reader, les 3.3"
+  },
+  {
+    "id": "gi-158",
+    "les": "3.3",
+    "kennis": [
+      "Product backlog"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Hoe komt werk van de product backlog bij het ontwikkelteam terecht?",
+    "opties": [
+      "Het team haalt zelf werk op wanneer er capaciteit voor is",
+      "De producteigenaar wijst het werk toe aan teamleden",
+      "Het werk wordt op vaste data naar het team gepusht",
+      "De klant kiest wie wat oppakt"
+    ],
+    "uitleg": "De producteigenaar pusht geen werk; het team trekt het uit de backlog.",
+    "bron": "Reader, les 3.3"
+  },
+  {
+    "id": "gi-159",
+    "les": "3.3",
+    "kennis": [
+      "Product backlog"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wanneer bekijkt de product owner de backlog volgens de reader?",
+    "opties": [
+      "Vóór elke planningsmeeting, om te zien of de prioritering nog klopt",
+      "Alleen aan het begin van het project",
+      "Na elke afgeronde user story",
+      "Eén keer per jaar"
+    ],
+    "uitleg": "Daarbij wordt ook de feedback van de laatste iteratie verwerkt. Dit heet backlog-grooming of backlogverfijning.",
+    "bron": "Reader, les 3.3"
+  },
+  {
+    "id": "gi-160",
+    "les": "3.3",
+    "kennis": [
+      "Product backlog"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Waarom beperk je wijzigingen aan werk dat al aan de gang is tot een minimum?",
+    "opties": [
+      "Ze verstoren het ontwikkelteam en raken de focus, de flow en het moreel",
+      "Ze zijn niet toegestaan in Scrum",
+      "Ze maken de backlog ongeldig",
+      "Ze moeten door de klant worden goedgekeurd"
+    ],
+    "uitleg": "De backlog zelf mag de producteigenaar op elk moment herprioriteren; het gaat om werk dat al loopt.",
+    "bron": "Reader, les 3.3"
+  },
+  {
+    "id": "gi-161",
+    "les": "3.3",
+    "kennis": [
+      "Product backlog"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "Wat zegt de reader over schattingen van items op de lange termijn?",
+    "opties": [
+      "Een ruwe schatting helpt bij het prioriteren, en ze verandert zodra het team het item echt begrijpt",
+      "Ze moeten even nauwkeurig zijn als die van kortetermijnitems",
+      "Ze worden pas gemaakt als het item bovenaan staat",
+      "Ze worden door de producteigenaar gemaakt"
+    ],
+    "uitleg": "Het sleutelwoord is 'ruw'. Kortetermijnitems zijn volledig uitgewerkt, met complete user story en schatting.",
+    "bron": "Reader, les 3.3"
+  },
+  {
+    "id": "gi-162",
+    "les": "3.3",
+    "kennis": [
+      "Product backlog",
+      "User stories en acceptatiecriteria"
+    ],
+    "activiteit": "Manage & control",
+    "vraag": "In welk format staan de items op een product backlog geschreven?",
+    "opties": [
+      "Als user stories",
+      "Als wireframes",
+      "Als testscenario's",
+      "Als persona's"
+    ],
+    "uitleg": "Samen behalen de items de maximale waarde voor het product.",
+    "bron": "Reader, les 3.3"
+  }
+]
